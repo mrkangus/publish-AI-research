@@ -8,6 +8,7 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [West Fraser Timber Co. Ltd. (NYSE / TSX: WFG) — 3-Month, 1-Year & 3-Year Bull/Bear Investment Thesis (Dossiers, No Deep Research)](reports/west-fraser-timber-wfg-3-1-3-bull-bear-thesis-dossiers-no-deep-research.md) — **WFG** — 2026-12-15
 - [Alimentation Couche-Tard Inc. (TSX: ATD) — 3M / 1Y / 3Y Bull/Bear Analysis](reports/alimentation-couche-tard-atd-3-1-3-bull-bear-analysis-2026-12-15.md) — **ATD** — 2026-12-15
 - [TerraVest Industries Inc. (TSX: TVK) — Institutional Investment Primer](reports/terravest-tvk-institutional-investment-primer.html) — **TVK** — 2026-12-15
 - [Spin Master Corp. (TSX: TOY) — Institutional Equity Research Primer](reports/spin-master-toy-institutional-equity-research-primer.html) — **TOY** — 2026-12-15
