@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spin Master Corp. (TSX: TOY) — Institutional Equity Research Primer</title>
+
+  <!-- Typography: Inter + JetBrains Mono for tabular institutional figures -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace']
+          },
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              500: '#2563eb',
+              600: '#1d4ed8',
+              700: '#1e40af',
+              900: '#1e3a8a'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Tabular numerals for financial tables and metrics */
+    .tabular-nums-data {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Clean scrollbar for wide financial tables on desktop/tablet */
+    .table-scroll::-webkit-scrollbar {
+      height: 8px;
+      width: 8px;
+    }
+    .table-scroll::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .table-scroll::-webkit-scrollbar-thumb {
+      background: rgba(148, 163, 184, 0.45);
+      border-radius: 9999px;
+    }
+    .table-scroll::-webkit-scrollbar-thumb:hover {
+      background: rgba(100, 116, 139, 0.65);
+    }
+
+    /* Smooth accordion transition for optional compact/expand mode */
+    .section-body {
+      transition: opacity 0.2s ease;
+    }
+
+    /* Active TOC indicator */
+    .toc-link[aria-current="true"] {
+      font-weight: 600;
+      color: #1d4ed8;
+      border-left-color: #1d4ed8;
+      background-color: rgba(37, 99, 235, 0.07);
+    }
+    .dark .toc-link[aria-current="true"] {
+      color: #93c5fd;
+      border-left-color: #60a5fa;
+      background-color: rgba(96, 165, 250, 0.12);
+    }
+
+    /* Print-friendly institutional styling */
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      .print-expand .section-body {
+        display: block !important;
+      }
+      section, table, blockquote {
+        break-inside: avoid;
+      }
+    }
+  </style>
+
+  <!-- Initialize theme before first paint to prevent light/dark flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('toy_primer_theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.classList.add('dark');
+        } else {
+          document.documentElement.classList.remove('dark');
+        }
+      } catch (e) {
+        // Ignore storage restrictions
+      }
+    })();
+  </script>
+</head>
+
+<body class="min-h-screen bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-200 antialiased selection:bg-blue-600/15 selection:text-blue-700 dark:selection:bg-blue-400/20 dark:selection:text-blue-200">
+
+  <!-- Top Utility Header Bar -->
+  <header class="no-print sticky top-0 z-30 border-b border-slate-200/90 dark:border-slate-800/90 bg-white/95 dark:bg-slate-900/95 backdrop-blur-sm">
+    <div class="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3 min-w-0">
+        <span class="inline-flex items-center rounded-md bg-blue-600 px-2.5 py-1 text-xs font-semibold tracking-wider text-white uppercase shrink-0">
+          TSX: TOY
+        </span>
+        <div class="truncate">
+          <span class="text-sm sm:text-base font-semibold text-slate-900 dark:text-white tracking-tight">
+            Spin Master Corp. — Institutional Equity Research Primer
+          </span>
+          <span class="hidden xl:inline text-xs text-slate-500 dark:text-slate-400 ml-2">
+            Benchmarked vs. S&amp;P/TSX Composite Index
+          </span>
+        </div>
+      </div>
+
+      <!-- Action Controls -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button
+          id="btn-toggle-all"
+          type="button"
+          class="hidden sm:inline-flex items-center gap-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700/70 transition cursor-pointer"
+          title="Collapse or expand all section bodies"
+        >
+          <span id="toggle-all-label">Collapse All</span>
+        </button>
+
+        <button
+          id="btn-copy-md"
+          type="button"
+          class="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700/70 transition cursor-pointer"
+          title="Copy clean Markdown version of this primer to clipboard"
+        >
+          <svg class="w-3.5 h-3.5 text-slate-500 dark:text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+          </svg>
+          <span id="copy-md-label">Copy Markdown</span>
+        </button>
+
+        <button
+          id="btn-print"
+          type="button"
+          class="hidden md:inline-flex items-center gap-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700/70 transition cursor-pointer"
+          title="Print or save as PDF"
+        >
+          <svg class="w-3.5 h-3.5 text-slate-500 dark:text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+          </svg>
+          <span>Print</span>
+        </button>
+
+        <button
+          id="btn-theme"
+          type="button"
+          class="inline-flex items-center justify-center rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 p-2 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700/70 transition cursor-pointer"
+          aria-label="Toggle light or dark theme"
+          title="Toggle light/dark theme"
+        >
+          <!-- Sun icon (shown in dark mode) -->
+          <svg id="icon-sun" class="hidden dark:block w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
+          <!-- Moon icon (shown in light mode) -->
+          <svg id="icon-moon" class="block dark:hidden w-4 h-4 text-slate-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Non-blocking Notification Toast (replaces alert()) -->
+  <div
+    id="toast-banner"
+    role="status"
+    aria-live="polite"
+    class="no-print fixed bottom-5 right-5 z-50 hidden max-w-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-900 dark:bg-slate-800 px-4 py-3 text-xs font-medium text-white shadow-xl"
+  >
+    <span id="toast-message">Copied to clipboard.</span>
+  </div>
+
+  <!-- Mobile / Tablet Collapsible TOC Bar -->
+  <div class="no-print lg:hidden border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+    <div class="mx-auto max-w-[1440px] px-4 py-2.5">
+      <button
+        id="mobile-toc-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-toc-panel"
+        class="w-full flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300 py-1 cursor-pointer"
+      >
+        <span>Table of Contents (Sections 1–7 &amp; Signposts)</span>
+        <svg id="mobile-toc-chevron" class="w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+        </svg>
+      </button>
+      <nav id="mobile-toc-panel" aria-label="Mobile Table of Contents" class="hidden pt-2 pb-1 space-y-1 text-sm">
+        <a href="#section-1" class="block rounded-md px-2.5 py-1.5 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">1. Corporate Evolution &amp; Business Engine</a>
+        <a href="#section-2" class="block rounded-md px-2.5 py-1.5 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">2. Industry Structure, Value Chain &amp; Tariffs</a>
+        <a href="#section-3" class="block rounded-md px-2.5 py-1.5 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">3. Pure Organic Business Quality</a>
+        <a href="#section-4" class="block rounded-md px-2.5 py-1.5 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">4. Governance, Balance Sheet &amp; Capital</a>
+        <a href="#section-5" class="block rounded-md px-2.5 py-1.5 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">5. TSX Benchmark, Base Rates &amp; Valuation</a>
+        <a href="#section-6" class="block rounded-md px-2.5 py-1.5 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">6. Forensic: Melissa &amp; Doug &amp; Hapiko/Stickerbox</a>
+        <a href="#section-7" class="block rounded-md px-2.5 py-1.5 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">7. Forensic: <em>PAW Patrol</em> &amp; Digital Games</a>
+        <a href="#key-signposts" class="block rounded-md px-2.5 py-1.5 font-medium text-blue-700 dark:text-blue-300 hover:bg-blue-50 dark:hover:bg-blue-950/50">Key Signposts to Watch</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Main Desktop-First Two-Column Shell -->
+  <div class="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8 py-8 lg:py-10">
+    <div class="lg:grid lg:grid-cols-[270px_minmax(0,1fr)] lg:gap-10 items-start">
+
+      <!-- Sticky Left Sidebar Table of Contents (Desktop) -->
+      <aside class="no-print hidden lg:block sticky top-24">
+        <div class="rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm">
+          <div class="text-[11px] font-semibold uppercase tracking-widest text-slate-400 dark:text-slate-500 px-3 pb-2.5 border-b border-slate-100 dark:border-slate-800">
+            Contents
+          </div>
+          <nav id="desktop-toc" aria-label="Table of Contents" class="mt-2 space-y-0.5 text-[13px] leading-snug">
+            <a href="#section-1" data-target="section-1" class="toc-link block border-l-2 border-transparent py-2 pl-3 pr-2 rounded-r-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-800/60 transition">
+              1. Corporate Evolution &amp; Business Engine
+            </a>
+            <a href="#section-2" data-target="section-2" class="toc-link block border-l-2 border-transparent py-2 pl-3 pr-2 rounded-r-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-800/60 transition">
+              2. Industry Structure, Value Chain &amp; Tariffs
+            </a>
+            <a href="#section-3" data-target="section-3" class="toc-link block border-l-2 border-transparent py-2 pl-3 pr-2 rounded-r-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-800/60 transition">
+              3. Pure Organic Business Quality
+            </a>
+            <a href="#section-4" data-target="section-4" class="toc-link block border-l-2 border-transparent py-2 pl-3 pr-2 rounded-r-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-800/60 transition">
+              4. Governance, Balance Sheet &amp; Capital
+            </a>
+            <a href="#section-5" data-target="section-5" class="toc-link block border-l-2 border-transparent py-2 pl-3 pr-2 rounded-r-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-800/60 transition">
+              5. TSX Benchmark, Base Rates &amp; Valuation
+            </a>
+            <a href="#section-6" data-target="section-6" class="toc-link block border-l-2 border-transparent py-2 pl-3 pr-2 rounded-r-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-800/60 transition">
+              6. Forensic: <em>Melissa &amp; Doug</em> &amp; <em>Stickerbox</em>
+            </a>
+            <a href="#section-7" data-target="section-7" class="toc-link block border-l-2 border-transparent py-2 pl-3 pr-2 rounded-r-md text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-800/60 transition">
+              7. Forensic: <em>PAW Patrol</em> &amp; Digital Games
+            </a>
+            <div class="pt-2 mt-2 border-t border-slate-100 dark:border-slate-800">
+              <a href="#key-signposts" data-target="key-signposts" class="toc-link block border-l-2 border-transparent py-2 pl-3 pr-2 rounded-r-md font-medium text-blue-700 dark:text-blue-300 hover:bg-blue-50 dark:hover:bg-blue-950/50 transition">
+                Key Signposts to Watch
+              </a>
+            </div>
+          </nav>
+        </div>
+
+        <!-- Quick Reference Snapshot Card -->
+        <div class="mt-4 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm text-xs space-y-2.5 tabular-nums-data">
+          <div class="text-[11px] font-semibold uppercase tracking-widest text-slate-400 dark:text-slate-500">
+            LTM Q3 2026 / Market Snapshot
+          </div>
+          <div class="flex justify-between gap-2">
+            <span class="text-slate-500 dark:text-slate-400">LTM Revenue</span>
+            <span class="font-mono font-medium text-slate-900 dark:text-white">US$2,115.8M</span>
+          </div>
+          <div class="flex justify-between gap-2">
+            <span class="text-slate-500 dark:text-slate-400">LTM Adj. EBITDA</span>
+            <span class="font-mono font-medium text-slate-900 dark:text-white">US$374.8M (17.7%)</span>
+          </div>
+          <div class="flex justify-between gap-2">
+            <span class="text-slate-500 dark:text-slate-400">Net Leverage (ex/inc lease)</span>
+            <span class="font-mono font-medium text-slate-900 dark:text-white">0.31x / 0.81x</span>
+          </div>
+          <div class="flex justify-between gap-2">
+            <span class="text-slate-500 dark:text-slate-400">TSX Composite Wt.</span>
+            <span class="font-mono font-medium text-amber-700 dark:text-amber-400">0.00% (Exited Jun 25)</span>
+          </div>
+          <div class="flex justify-between gap-2">
+            <span class="text-slate-500 dark:text-slate-400">Ref. Price (Dec 11, 2026)</span>
+            <span class="font-mono font-medium text-slate-900 dark:text-white">C$22.37</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Primary Research Document Column -->
+      <main id="primer-content" class="min-w-0 space-y-8">
+
+        <!-- Document Title Banner -->
+        <div class="rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-sm">
+          <div class="flex flex-wrap items-center gap-2 text-xs font-medium text-blue-700 dark:text-blue-300 mb-3">
+            <span class="rounded-full bg-blue-50 dark:bg-blue-950/70 border border-blue-200/80 dark:border-blue-800/70 px-3 py-0.5">
+              Institutional Buy-Side Investment Primer
+            </span>
+            <span class="rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 px-3 py-0.5">
+              Reporting Currency: US$ &bull; Trading: TSX (C$)
+            </span>
+          </div>
+          <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
+            Spin Master Corp. (TSX: TOY)
+          </h1>
+          <p class="mt-2 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed max-w-4xl">
+            Synthesized buy-side research primer benchmarked against the S&amp;P/TSX Composite Index, isolating standalone organic business quality from capital redeployment, balance sheet durability, governance, valuation bands, and forensic segment inflections.
+          </p>
+        </div>
+
+        <!-- SECTION 1 -->
+        <section id="section-1" class="scroll-mt-24 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-4 px-6 sm:px-8 py-5 border-b border-slate-100 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900/60">
+            <h2 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white">
+              Section 1: Corporate Evolution &amp; Simplified Business Engine
+            </h2>
+            <button
+              type="button"
+              data-collapse-btn
+              aria-expanded="true"
+              class="no-print shrink-0 rounded-lg border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer"
+            >
+              Hide
+            </button>
+          </div>
+
+          <div class="section-body p-6 sm:px-8 sm:py-6 space-y-5 text-[15px] leading-[1.7] text-slate-700 dark:text-slate-300">
+            <p>
+              Spin Master Corp. (TSX: TOY; reporting in US$, trading in C$) evolved over 32 years from a Toronto novelty toy startup into a founder-controlled, three-platform global children’s entertainment operator generating US$2,115.8 million in LTM Q3 2026 revenue and US$374.8 million in Adjusted EBITDA (17.7% margin) across 100+ countries. Founded in 1994 by Ronnen Harary, Anton Rabie, and Ben Varadi (<em>Earth Buddy</em>), the company built its core edge around an open global inventor network (<em>Air Hogs</em>, 1998; <em>Bakugan</em>, 2007) before founding Spin Master Entertainment in 2008 to own 360-degree IP outright. That studio bet produced <em>PAW Patrol</em> (August 2013; &gt;$15 billion cumulative retail sales through 2025), creating a high-margin annuity ahead of its July 2015 TSX IPO (C$18.00/share, dual-class structure) and the 2016–2018 <em>Hatchimals</em> supercycle ($1 billion+ GPS) alongside tuck-in deals (<em>Toca Boca</em>/<em>Sago Mini</em>, <em>SwimWays</em>, <em>GUND</em>).
+            </p>
+
+            <p>
+              Four strategic inflections left lasting institutional scar tissue:
+            </p>
+
+            <ul class="list-disc pl-6 space-y-2.5 marker:text-blue-600 dark:marker:text-blue-400">
+              <li>
+                <strong class="font-semibold text-slate-900 dark:text-white">2019–2020 ERP &amp; U.S. DC Crisis:</strong> Simultaneously upgrading ERP software and consolidating four acquired warehouses into one East Coast 3PL in July 2019 triggered severe fulfillment failures, spiking Q4 2019 Sales Allowances to 19.8% of GPS and slashing Adjusted EBITDA from $303.6 million (FY2018) to $180.6 million (FY2020). Remediation consolidated 18 North American DCs to 4, cut SKUs &gt;40%, and replaced COO Ben Gadbois and the Co-CEOs with SC Johnson veteran Max Rangel (CEO April 2021).
+              </li>
+              <li>
+                <strong class="font-semibold text-slate-900 dark:text-white">Pandemic Boom/Bust (2020–2023):</strong> Stimulus demand and <em>Toca Boca</em> virality propelled FY2021 revenue +30.0% to $2,042.4 million ($340 million FCF) before 2022–2023 retail overstocking cut FY2023 Toy revenue -11.3%, partially cushioned by <em>PAW Patrol: The Mighty Movie</em>.
+              </li>
+              <li>
+                <strong class="font-semibold text-slate-900 dark:text-white">Melissa &amp; Doug Deal &amp; Write-Down (2024–2025):</strong> The January 2, 2024 buyout ($950.0 million base / $952.9 million net cash) added $374.7 million of FY2024 revenue, but 93% China sourcing exposure collided with 2025 U.S. tariffs, driving $247.1 million in FY2025 goodwill and intangible impairments—including $229.1 million in Q4 2025 that wiped out 100% of <em>Melissa &amp; Doug</em>’s $215.4 million goodwill.
+              </li>
+              <li>
+                <strong class="font-semibold text-slate-900 dark:text-white">2025 C-Suite Reset:</strong> CFO Jonathan Roiter (May 2025) and CEO Christina Miller (July 2025) replaced Mark Segal and Max Rangel, pruning Digital Games to two studios, recording $23.8 million in Q3 2026 intangible impairments, accelerating China sourcing exits, and restoring cash conversion.
+              </li>
+            </ul>
+
+            <div class="pt-2">
+              <h3 class="text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white mb-3">
+                How Spin Master Makes Money (LTM Q3 2026 &amp; Normalized Context, US$ Millions)
+              </h3>
+              <div class="table-scroll overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
+                <table class="w-full text-left border-collapse text-xs sm:text-[13px] tabular-nums-data">
+                  <thead>
+                    <tr class="bg-slate-100/90 dark:bg-slate-800/90 text-slate-700 dark:text-slate-200 border-b border-slate-200 dark:border-slate-700">
+                      <th class="py-3 px-3.5 font-semibold">Creative Centre / Sub-Category</th>
+                      <th class="py-3 px-3.5 font-semibold text-right">LTM Q3 2026 Revenue ($M / % Share)</th>
+                      <th class="py-3 px-3.5 font-semibold text-right">LTM Adj. EBITDA ($M / Margin)</th>
+                      <th class="py-3 px-3.5 font-semibold text-right">LTM Adj. EBIT ($M / Margin)</th>
+                      <th class="py-3 px-3.5 font-semibold">Primary Geographic / Customer Mix</th>
+                      <th class="py-3 px-3.5 font-semibold">Core Economic Driver</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+                    <tr class="bg-blue-50/40 dark:bg-blue-950/20 font-medium text-slate-900 dark:text-white">
+                      <td class="py-2.5 px-3.5 font-semibold">Toys (Segment Total)</td>
+                      <td class="py-2.5 px-3.5 text-right font-mono">$1,755.3 (83.0%)</td>
+                      <td class="py-2.5 px-3.5 text-right font-mono">$212.6 (12.1%)</td>
+                      <td class="py-2.5 px-3.5 text-right font-mono">$132.7 (7.6%)</td>
+                      <td class="py-2.5 px-3.5">63.3% NA, 25.1% Eur, 11.6% RoW (GPS); Top 3 = 55.6% FY25 GPS</td>
+                      <td class="py-2.5 px-3.5">100% outsourced wholesale; ~71% owned IP (FY24), ~29% licensed; heavy H2 leverage</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-800/40">
+                      <td class="py-2 px-3.5 pl-6 text-slate-600 dark:text-slate-400">&mdash; Preschool, Infant, Toddler &amp; Plush (GPS)</td>
+                      <td class="py-2 px-3.5 text-right font-mono">$1,025.0 (50.1% GPS)</td>
+                      <td class="py-2 px-3.5 text-right italic text-slate-400">Not disclosed</td>
+                      <td class="py-2 px-3.5 text-right italic text-slate-400">Not disclosed</td>
+                      <td class="py-2 px-3.5">NA-heavy (<em>Melissa &amp; Doug</em>, <em>PAW Patrol</em>)</td>
+                      <td class="py-2 px-3.5">Evergreen anchors (<em>PAW Patrol</em>, M&amp;D, <em>GUND</em>, Ms. Rachel, Gabby’s)</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-800/40">
+                      <td class="py-2 px-3.5 pl-6 text-slate-600 dark:text-slate-400">&mdash; Activities, Games, Puzzles &amp; Dolls/Int. (GPS)</td>
+                      <td class="py-2 px-3.5 text-right font-mono">$535.6 (26.2% GPS)</td>
+                      <td class="py-2 px-3.5 text-right italic text-slate-400">Not disclosed</td>
+                      <td class="py-2 px-3.5 text-right italic text-slate-400">Not disclosed</td>
+                      <td class="py-2 px-3.5">Global mass &amp; e-commerce</td>
+                      <td class="py-2 px-3.5">Staples (Kinetic Sand, Rubik’s) + hits (<em>Bitzee</em>, <em>Hatchimals</em>, <em>Stickerbox</em>)</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-800/40">
+                      <td class="py-2 px-3.5 pl-6 text-slate-600 dark:text-slate-400">&mdash; Wheels &amp; Action (GPS)</td>
+                      <td class="py-2 px-3.5 text-right font-mono">$435.6 (21.3% GPS)</td>
+                      <td class="py-2 px-3.5 text-right italic text-slate-400">Not disclosed</td>
+                      <td class="py-2 px-3.5 text-right italic text-slate-400">Not disclosed</td>
+                      <td class="py-2 px-3.5">Global mass &amp; specialty</td>
+                      <td class="py-2 px-3.5">Monster Jam, Tech Deck, <em>Bakugan</em>, outgoing DC (<em>Supercell</em> Summer 2027)</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-800/40">
+                      <td class="py-2 px-3.5 pl-6 text-slate-600 dark:text-slate-400">&mdash; Outdoor (GPS)</td>
+                      <td class="py-2 px-3.5 text-right font-mono">$47.7 (2.3% GPS)</td>
+                      <td class="py-2 px-3.5 text-right italic text-slate-400">Not disclosed</td>
+                      <td class="py-2 px-3.5 text-right italic text-slate-400">Not disclosed</td>
+                      <td class="py-2 px-3.5">H1-weighted North America</td>
+                      <td class="py-2 px-3.5">Subscale weather-sensitive water/yard (<em>SwimWays</em>, Aerobie)</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-800/40">
+                      <td class="py-2 px-3.5 pl-6 text-slate-600 dark:text-slate-400">&mdash; Sales Allowances / Toy-Other</td>
+                      <td class="py-2 px-3.5 text-right font-mono">$(294.8) / +$6.2</td>
+                      <td class="py-2 px-3.5 text-right text-slate-400">&mdash;</td>
+                      <td class="py-2 px-3.5 text-right text-slate-400">&mdash;</td>
+                      <td class="py-2 px-3.5">14.4% LTM Sales Allowances (% GPS)</td>
+                      <td class="py-2 px-3.5">Big-box co-op ads, volume rebates, markdowns &amp; compliance fines</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-800/40">
+                      <td class="py-2.5 px-3.5 font-semibold text-slate-900 dark:text-white">Entertainment</td>
+                      <td class="py-2.5 px-3.5 text-right font-mono">$167.3 (7.9%) <span class="font-sans text-[11px] text-slate-500 dark:text-slate-400">(Norm. ex-movie: $140–$155)</span></td>
+                      <td class="py-2.5 px-3.5 text-right font-mono">$135.5 (81.0%) <span class="font-sans text-[11px] text-slate-500 dark:text-slate-400">(Distorted by amort. add-back)</span></td>
+                      <td class="py-2.5 px-3.5 text-right font-mono">$67.6 (40.4%) <span class="font-sans text-[11px] text-slate-500 dark:text-slate-400">(Norm. ex-movie: $65–$80)</span></td>
+                      <td class="py-2.5 px-3.5">Global broadcasters, streamers (Paramount, Netflix) &amp; L&amp;M licensees</td>
+                      <td class="py-2.5 px-3.5">Lumpy TV/film delivery fees + high-margin <em>PAW Patrol</em> non-toy L&amp;M royalties</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-800/40">
+                      <td class="py-2.5 px-3.5 font-semibold text-slate-900 dark:text-white">Digital Games</td>
+                      <td class="py-2.5 px-3.5 text-right font-mono">$193.2 (9.1%)</td>
+                      <td class="py-2.5 px-3.5 text-right font-mono">$50.6 (26.2%)</td>
+                      <td class="py-2.5 px-3.5 text-right font-mono">$33.8 (17.5%) <span class="font-sans text-[11px] text-slate-500 dark:text-slate-400">(9M26: 13.9%)</span></td>
+                      <td class="py-2.5 px-3.5">Global iOS/Android (~60M MAUs) &amp; B2B (Apple Arcade, Netflix)</td>
+                      <td class="py-2.5 px-3.5">~67% gross-margin IAP (<em>Toca Boca World</em>), <em>Piknik</em> subs &amp; lumpy B2B deals</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-800/40">
+                      <td class="py-2.5 px-3.5 font-semibold text-slate-900 dark:text-white">Corporate &amp; Other</td>
+                      <td class="py-2.5 px-3.5 text-right font-mono">$0.0 (0.0%)</td>
+                      <td class="py-2.5 px-3.5 text-right font-mono">$(23.9)</td>
+                      <td class="py-2.5 px-3.5 text-right font-mono">$(23.9)</td>
+                      <td class="py-2.5 px-3.5">Global HQ (Toronto)</td>
+                      <td class="py-2.5 px-3.5">Unallocated corporate G&amp;A, FX revaluation (excl. from Adj.), SMV</td>
+                    </tr>
+                    <tr class="bg-slate-100/80 dark:bg-slate-800/80 font-semibold text-slate-900 dark:text-white border-t-2 border-slate-300 dark:border-slate-600">
+                      <td class="py-3 px-3.5">Consolidated Total</td>
+                      <td class="py-3 px-3.5 text-right font-mono">$2,115.8 (100.0%)</td>
+                      <td class="py-3 px-3.5 text-right font-mono">$374.8 (17.7%)</td>
+                      <td class="py-3 px-3.5 text-right font-mono">$210.2 (9.9%)</td>
+                      <td class="py-3 px-3.5">56.2% U.S., 3.9% Canada, 39.9% Other (FY25 rev)</td>
+                      <td class="py-3 px-3.5">Barbell: 83% toy sales vs. 43.3% segment Adj. EBIT from Ent. &amp; Digital</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="mt-2.5 text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+                <em>Note:</em> LTM Activities and Wheels &amp; Action GPS blend pre-reclassification Q4 2025 with restated 9M 2026 ($17.7M 9M25 shift); consolidated Toy GPS ($2,043.9M) is exact. Entertainment Adj. EBITDA overstates cash earnings by 28–41 percentage points because recurring capitalized content production is amortized into COGS and added back to EBITDA.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 2 -->
+        <section id="section-2" class="scroll-mt-24 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-4 px-6 sm:px-8 py-5 border-b border-slate-100 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900/60">
+            <h2 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white">
+              Section 2: Industry Structure, Value Chain &amp; Tariff/Retail Mechanics
+            </h2>
+            <button
+              type="button"
+              data-collapse-btn
+              aria-expanded="true"
+              class="no-print shrink-0 rounded-lg border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer"
+            >
+              Hide
+            </button>
+          </div>
+
+          <div class="section-body p-6 sm:px-8 sm:py-6 space-y-5 text-[15px] leading-[1.7] text-slate-700 dark:text-slate-300">
+            <p>
+              Global toy retail reached $123.0 billion in 2025 (+8% YoY; 4.46% 2020–2025 CAGR per Circana), with U.S. tracked sales rising +6% to $30.3 billion in 2025 and +20% through 9M 2026. Yet industry growth is sharply bifurcated against Spin Master’s core mix. Ninety-two percent of 2025 U.S. growth came from older-demo "kidult" fandoms—Games &amp; Puzzles (+37%, led by Pokémon), Building Sets (+15%, LEGO), and Explorative Toys (+20%)—with adult-only households accounting for 55% of H1 2026 U.S. dollars. Conversely, Spin Master’s largest category (Preschool/Plush, 49.9% of FY2025 Toy GPS) sits squarely in the path of Western birth-rate contraction (U.S. births -9.2% over a decade to 3.61 million; EU27 TFR 1.34; U.S. preschool toys -15% from 2021–2025) and digital age compression (40% of U.S. toddlers own a tablet by age 2; Roblox hit 138 million DAUs in Q3 2026; Minecraft reached 155 million MAUs). Spin Master remains #1 globally in Preschool (7.4% share YTD 2026) yet ceded 40–70 bps of POS share across all three core toy categories in 2026 while pivoting toward older demos via <em>Hellbreak</em> (horror TCG) and <em>Supercell</em> (Summer 2027).
+            </p>
+
+            <p>
+              Four value-chain mechanics govern earnings volatility:
+            </p>
+
+            <ul class="list-disc pl-6 space-y-2.5 marker:text-blue-600 dark:marker:text-blue-400">
+              <li>
+                <strong class="font-semibold text-slate-900 dark:text-white">Mass-Retailer Oligopsony &amp; Sales Allowances:</strong> Post-Toys "R" Us, Spin Master carries the highest big-box concentration among scaled peers—55.6% of FY2025 Toy GPS across its top three accounts (anonymized as Customers 1–3; widely understood as Walmart, Target, and Amazon) vs. Mattel (42%) and Hasbro (20%). Mass merchants defend 45%–50% keystone margins and extract rising off-invoice concessions (co-op ads, volume rebates, defectives, markdowns), pushing Sales Allowances up +252 bps from 11.62% of Toy GPS (FY2018) to 14.14% (FY2025) and 14.4% (LTM Q3 2026), with Q4 markdown cliffs reaching 17.1%–19.8%.
+              </li>
+              <li>
+                <strong class="font-semibold text-slate-900 dark:text-white">POS vs. Wholesale Bullwhip &amp; FOB/DOM Shifts:</strong> Wholesale shipments lead consumer POS by 60–120 days, and orders remain cancelable up to 30 days pre-shipment for top-three accounts. During the 2025 tariff shock, U.S. retailers halted FOB Direct Import orders (~52% in 2024; exact 2025–2026 split Not disclosed) to avoid Importer-of-Record (IOR) liability and shifted to Domestic Warehouse (DOM) replenishment—crashing Q3 2025 Toy GPS -19.5%, elevating Spin Master’s working-capital risk, and pushing revenue later into Q4. Conversely, retailers pulled ~$40 million of <em>PAW Patrol</em> orders from Q3 into Q2 2026 ahead of <em>The Dino Movie</em>.
+              </li>
+              <li>
+                <strong class="font-semibold text-slate-900 dark:text-white">Owned vs. Licensed IP &amp; Linear TV Decay:</strong> Owned IP carries 0% inbound royalties—delivering an estimated ~1,000 bps net brand contribution edge over major studio licenses (10%–20% royalties on net sales) plus outbound L&amp;M upside (inventor concepts carry ~3%–5%; Spin Master’s standalone royalty expense and FY2025–2026 owned/licensed split are Not disclosed). Under IFRS, Spin Master books royalties in SG&amp;A (Selling) rather than COGS, structurally inflating Gross Margin ~600–800 bps above U.S. GAAP peers Mattel and JAKKS. Meanwhile, Nickelodeon’s ~95% two-decade daily viewership decline dismantled the 2013 <em>PAW Patrol</em> launch funnel, forcing costlier multi-platform marketing and content impairments.
+              </li>
+              <li>
+                <strong class="font-semibold text-slate-900 dark:text-white">2025–2026 U.S. Tariffs &amp; Supply-Chain Reality:</strong> Spin Master outsources 100% of production across 172 third-party factories in 15 countries. Management cut U.S.-bound China COGS from 64% (FY2024) to 37% (YE2025), targeting ~30% in FY2026 (~25% legacy Spin Master by YE2026 via Vietnam, India, Indonesia, and Mexico; exact non-China country weights and standalone 2026 M&amp;D China % are Not disclosed, though M&amp;D remains structurally elevated due to Chinese wooden-toy milling). While the February 20, 2026 U.S. Supreme Court invalidation of IEEPA tariffs (<em>Learning Resources v. Trump</em>) yielded a one-time $37.9 million COGS refund ($39.3 million cash) in Q2 2026—used to cancel H2 price hikes given acute sub-$20 demand elasticity (~50% of SKUs &lt;$19.99)—USTR’s July 24, 2026 Forced-Labor Section 301 levied <strong class="font-semibold text-slate-900 dark:text-white">12.5% on both China and Vietnam</strong> on HTS 9503 toys (10% India/Indonesia/non-USMCA Mexico; 0% USMCA-qualifying Mexico). That eliminates China-to-Vietnam tariff arbitrage, embedding a <strong class="font-semibold text-slate-900 dark:text-white">~$30 million annual tariff run-rate</strong> (~8.4% of FY2025 Adjusted EBITDA), with November 2026 Excess-Capacity Section 301 proposals (up to 35% Vietnam, 20% China) posing $37M–$50M+ 2027 IOR risk absent Annex B toy relief.
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- SECTION 3 -->
+        <section id="section-3" class="scroll-mt-24 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-4 px-6 sm:px-8 py-5 border-b border-slate-100 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900/60">
+            <h2 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white">
+              Section 3: Pure Organic Business Quality (Ex-Capital Redeployment)
+            </h2>
+            <button
+              type="button"
+              data-collapse-btn
+              aria-expanded="true"
+              class="no-print shrink-0 rounded-lg border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer"
+            >
+              Hide
+            </button>
+          </div>
+
+          <div class="section-body p-6 sm:px-8 sm:py-6 space-y-5 text-[15px] leading-[1.7] text-slate-700 dark:text-slate-300">
+            <p>
+              Evaluated strictly as a standalone operating engine on sustaining capital expenditure only—excluding M&amp;A, buybacks, debt, and balance-sheet credit—Spin Master earns a <strong class="font-semibold text-slate-900 dark:text-white">B- / C+ ("Good Asset-Light Tangible Engine, Mediocre Organic Compounder")</strong>. Headline revenue compounded at 8.5% from FY2015 ($879.4 million) to LTM Q3 2026 ($2,115.8 million), yet stripping out the 2015–2017 <em>PAW Patrol</em>/<em>Hatchimals</em> breakout, <em>Melissa &amp; Doug</em> ($374.7 million FY2024), and movie spikes shows standalone Toys grew just <strong class="font-semibold text-slate-900 dark:text-white">~0.6% annually from FY2018–FY2024</strong> before contracting -8.8% (FY2025) and -1.1% (9M 2026). Realistic <strong class="font-semibold text-slate-900 dark:text-white">10-year standalone organic compounding</strong> (zero M&amp;A) sits at <strong class="font-semibold text-slate-900 dark:text-white">+1.5%–2.5% revenue CAGR</strong> (Toys +1%–2%, Entertainment +2.5%–4%, Digital Games +3%–5%) and <strong class="font-semibold text-slate-900 dark:text-white">+2.5%–4.5% EBIT CAGR</strong> (Base terminal Adjusted EBIT margin 11.5%–12.5%; ~10% Economic).
+            </p>
+
+            <p>
+              <strong class="font-semibold text-slate-900 dark:text-white">Asset-Level Moats vs. Structural Drags:</strong> Genuine advantages—external inventor discovery (140 Toy of the Year nominations, 36 wins), owned multi-platform IP (<em>PAW Patrol</em>, <em>Kinetic Sand</em>, <em>Toca Boca</em>), 100+ country reach, and asset-light outsourced manufacturing ($84.3 million Net PP&amp;E, 3.5% of assets; top-tier 6.46x FY2025 inventory turns)—are continually taxed by severe toy-line decay (<em>Hatchimals</em> fell 66% over three years; <em>Bitzee</em> faded in H2 2025), retail gatekeeper power (14.4% Sales Allowances; 87.8-day DSO vs. Mattel’s 56 days and LEGO’s 51 days), a ~18%–19% Marketing/Selling/Product Development treadmill, and extreme H2 operating leverage (H1 2025 and H1 2026 posted Adjusted Operating Losses of $(6.8)M and $(4.6)M).
+            </p>
+
+            <p>
+              <strong class="font-semibold text-slate-900 dark:text-white">Sustaining Capital Intensity &amp; Earnings Quality:</strong> Adjusted EBITDA severely overstates cash profitability because IFRS capitalizes mandatory recurring spend—moulds/dies ($26.2M FY2025), TV/film production, and game development ($84.1M combined FY2025)—while IFRS 16 shifts operating rent out of EBITDA. Normalized sustaining capex runs <strong class="font-semibold text-slate-900 dark:text-white">$110M–$120M/year</strong> (5.2%–5.7% of revenue); adding ~$26M–$38M of mandatory cash lease principal brings total sustaining capital outflow to <strong class="font-semibold text-slate-900 dark:text-white">$138M–$150M/year</strong> (6.5%–7.1% of revenue vs. $142.1M FY2025 D&amp;A). Across FY2021–FY2025, total cash capex plus lease principal ($699.8M) equaled <strong class="font-semibold text-slate-900 dark:text-white">118.8% of D&amp;A</strong>, capping True Organic FCF conversion at just <strong class="font-semibold text-slate-900 dark:text-white">40.7% of Adjusted EBITDA</strong> (~$145M–$185M normalized annual sustaining unlevered FCF). Non-GAAP quality deteriorated sharply from FY2021–FY2025: cumulative Adjusted EBIT ($1,467.9M) exceeded IFRS EBIT ($882.7M) by +66.3%, routinely excluding recurring SBC (~$18M–$19M/year, 10/10 years), restructuring (10/10 years), and asymmetric capitalized-then-impaired game/content write-offs ($75.7M across FY2023–9M 2026). Expensing normalized SBC and routine impairments trims LTM Q3 2026 Adjusted EBIT ($210.2M, 9.9%) to <strong class="font-semibold text-slate-900 dark:text-white">~$170M–$175M Economic EBIT (~8.0%–8.3% margin)</strong>.
+            </p>
+
+            <p>
+              <strong class="font-semibold text-slate-900 dark:text-white">Through-Cycle Unlevered Organic ROIC vs. WACC &amp; Peers:</strong> Against an analyst-estimated <strong class="font-semibold text-slate-900 dark:text-white">9.0%–10.0% unlevered WACC (9.5% midpoint;</strong> internal CGU WACCs Not disclosed in Dossier 3), Spin Master splits starkly by capital base. <strong class="font-semibold text-slate-900 dark:text-white">Tangible Operating Adjusted ROIC</strong> (retaining organically developed content/game/software intangibles) hit <strong class="font-semibold text-slate-900 dark:text-white">24.9% in FY2025 and 22.9% in LTM Q3 2026</strong> (~18.6%–20.6% economic after SBC/impairments)—clearing WACC by +910 to +1,540 bps. Conversely, <strong class="font-semibold text-slate-900 dark:text-white">All-In Unlevered Adjusted ROIC</strong> compressed from 36%–48% (2016–2018) to <strong class="font-semibold text-slate-900 dark:text-white">10.1%</strong> in FY2025–LTM Q3 2026 (8.9%–9.5% pre-goodwill impairment; -4.0% / -1.9% IFRS; <strong class="font-semibold text-slate-900 dark:text-white">~7.2%–8.4% economic</strong>, destroying 110–230 bps vs. WACC), as Toys all-in ROIC (~6.2%–7.4%) diluted Entertainment (&gt;50%) and Digital Games (~25%–45% Adj. / 4%–10% IFRS). On FY2025 Adjusted Operating Margin and All-In ROIC, Spin Master (10.5% OM / 10.1% ROIC) sits solidly middle-tier: well ahead of licensed-heavy JAKKS Pacific (2.5% / 4.7%), slightly behind Mattel (11.6% / 13.1%), and far below Hasbro (24.2% Adj. OM via <em>Wizards</em> 46%; exact ROIC Not disclosed) and LEGO (26.4% / 51.1%).
+            </p>
+          </div>
+        </section>
+
+        <!-- SECTION 4 -->
+        <section id="section-4" class="scroll-mt-24 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-4 px-6 sm:px-8 py-5 border-b border-slate-100 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900/60">
+            <h2 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white">
+              Section 4: Leadership, Dual-Class Governance, Balance Sheet Durability &amp; Capital Allocation
+            </h2>
+            <button
+              type="button"
+              data-collapse-btn
+              aria-expanded="true"
+              class="no-print shrink-0 rounded-lg border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer"
+            >
+              Hide
+            </button>
+          </div>
+
+          <div class="section-body p-6 sm:px-8 sm:py-6 space-y-5 text-[15px] leading-[1.7] text-slate-700 dark:text-slate-300">
+            <p>
+              <strong class="font-semibold text-slate-900 dark:text-white">Balance Sheet Durability &amp; Trough Survivability:</strong> Following the January 2024 <em>Melissa &amp; Doug</em> buyout ($466.7M cash + $525.0M bank debt), new CFO Jonathan Roiter rapidly restored balance-sheet resilience. Bank debt principal fell -$362.0 million to <strong class="font-semibold text-slate-900 dark:text-white">$163.0 million</strong> ($160.5 million carrying) by Q3 2026, compressing net leverage to <strong class="font-semibold text-slate-900 dark:text-white">0.31x excluding leases</strong> ($115.5 million net debt) and <strong class="font-semibold text-slate-900 dark:text-white">0.81x including $189.3 million of IFRS 16 leases</strong> (up 3x from $62.1 million at YE2023 due to M&amp;D and LA office commitments). On May 26, 2026, Spin Master refinanced into $735.0 million of unsecured committed revolvers ($510M due May 2031; $225M due May 2029; zero debt maturities before 2029), establishing <strong class="font-semibold text-slate-900 dark:text-white">$615.0 million in committed liquidity</strong> ($635.0 million including uncommitted overdrafts), with 42.9% of bank principal hedged via $70 million of swaps (fixed rates Not disclosed). Working-capital discipline flipped 9M 2026 FCF to $155.2 million (vs. -$4.4 million in 9M 2025). Spin Master remained covenant-compliant through Q3 2026 (post-2020 ceilings Not disclosed; historical limits were &le;3.50x leverage and &ge;3.00x interest coverage vs. 10.33x LTM coverage). Stress tests confirm survivability through a -35% EBITDA recession or an $88 million uninsured top-3 retailer default; only a compound tail crisis (-56% EBITDA + uninsured default + $50M guarantee shortfall) pressures a 3.50x lease-inclusive ceiling (3.61x net). One off-balance-sheet watchpoint: <strong class="font-semibold text-slate-900 dark:text-white">minimum licensor guarantees surged +277% YTD to $179.8 million</strong> at Q3 2026 (from $47.7M at YE2025) amid license transitions.
+            </p>
+
+            <p>
+              <strong class="font-semibold text-slate-900 dark:text-white">Capital Redeployment Audit:</strong> Post-IPO M&amp;A splits into two regimes: ~$374 million+ across 14+ pre-2024 tuck-ins (ex-Cardinal undisclosed) delivered strong value led by <em>Toca Boca</em>/<em>Sago Mini</em> ($32.1M; &gt;100% ROIC) and <em>Rubik’s</em> ($56.4M), but <em>Melissa &amp; Doug</em> ($952.9M net cash, ~two-thirds of post-IPO M&amp;A capital) posted ~4.65% Year-1 ROIC (~3.5% FY2025 trough) and anchored <strong class="font-semibold text-slate-900 dark:text-white">$330.7 million in FY2023–Q3 2026 non-current asset impairments</strong>. Via four NCIB programs since 2023, Spin Master retired 7.30 million SVS (TSX notice basis; 7.41 million calendar basis for US$138.7 million) at C$25.92 blended (-14.9% mark-to-market vs. C$22.05)—pivoting from pro-cyclical repurchases (C$36.51 in 2023/24; C$30.76 in 2024/25) to disciplined counter-cyclical execution (~C$19.65 in 2026/27 YTD). However, SVS-only cancellations shrunk tradable float to ~29.5–30.5 million shares, worsening illiquidity. Dividends (C$0.12/quarter, ~2.18% yield; ~$34.6M–$34.9M/year, ~28% of FY2025 trough FCF, sending ~$24M/year to founders) are well covered, while guided FY2026 CapEx ($150M vs. $184.2M FY2025) provides a ~$25M–$30M ERP CapEx roll-off tailwind in FY2027.
+            </p>
+
+            <p>
+              <strong class="font-semibold text-slate-900 dark:text-white">Leadership Reset, Dual-Class Control &amp; Proxy Alignment:</strong> Between 2024 and July 2026, Spin Master turned over its CEO, CFO, General Counsel, and all three Creative Centre Presidents (Jennifer Dodge departed for Paramount Animation, succeeded by Warner veteran Vishnu Athreya; Fredrik Loving left for LEGO Game, succeeded internally by Marc De Vellis; Doug Wadleigh leads Toys). CEO Christina Miller (ex-WarnerMedia/Turner Kids President, 5-year director; first public CEO role) and CFO Jonathan Roiter (ex-Softchoice/Gildan/McKinsey) have visibly rebuilt guidance credibility—reiterating FY2026 targets across Q1–Q3 2026 and pre-flagging 2027’s -$25M movie cliff. Yet governance remains a structural valuation ceiling: co-founders Harary (30.7%), Rabie (28.7%), and Varadi (10.1%) hold <strong class="font-semibold text-slate-900 dark:text-white">69.5% of economic equity (~70.1% post-2026 NCIB)</strong> and <strong class="font-semibold text-slate-900 dark:text-white">95.7%–95.8% of voting power</strong> via 10-vote MVS (Harary and Rabie jointly vote 100% of founder shares under the PSA), with <strong class="font-semibold text-slate-900 dark:text-white">no time-based sunset</strong> (15% ownership collapse trigger; TSX Coattail protects SVS in takeovers). Even after Kate Rouch’s October 2026 appointment, the Board is <strong class="font-semibold text-slate-900 dark:text-white">minority-independent (45.5%, 5 of 11)</strong> and approved ~$6.0 million (~C$8.2M) in FY2025 vendor fees to two non-independent directors’ firms (VaynerMedia US$4.22M; Torkin Manes C$2.39M), prompting 57.9% and 53.0% implied public minority SVS rejection at the April 2026 AGM. Crucially, <strong class="font-semibold text-slate-900 dark:text-white">neither STIP nor LTIP includes an ROIC/ROE hurdle</strong> (LTIP is 60% PSUs on 3-year FCF/Revenue + relative TSR, 40% RSUs); in FY2025, missing the "mandatory" EBITDA hurdle still paid a 50% capped Company STIP bonus, while Miller was insulated by a contractual 100% first-year STIP floor.
+            </p>
+          </div>
+        </section>
+
+        <!-- SECTION 5 -->
+        <section id="section-5" class="scroll-mt-24 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-4 px-6 sm:px-8 py-5 border-b border-slate-100 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900/60">
+            <h2 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white">
+              Section 5: S&amp;P/TSX Benchmark Context, Stock Base Rates &amp; Valuation Playbook
+            </h2>
+            <button
+              type="button"
+              data-collapse-btn
+              aria-expanded="true"
+              class="no-print shrink-0 rounded-lg border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer"
+            >
+              Hide
+            </button>
+          </div>
+
+          <div class="section-body p-6 sm:px-8 sm:py-6 space-y-5 text-[15px] leading-[1.7] text-slate-700 dark:text-slate-300">
+            <p>
+              <strong class="font-semibold text-slate-900 dark:text-white">Benchmark Status, Liquidity &amp; Base Rates:</strong> Effective June 23, 2025, S&amp;P Dow Jones Indices <strong class="font-semibold text-slate-900 dark:text-white">deleted Spin Master from the S&amp;P/TSX Composite, Completion, and Capped Consumer Discretionary indices (0.00% weight)</strong> after dual-class concentration and equity de-rating compressed float (~C$661M, or ~0.012% of the C$5.49T Composite) far below the 0.05% entry hurdle (~C$2.75B float required). Remaining in the S&amp;P/TSX SmallCap Index (~0.26%–0.29% est.; exact weight Not disclosed), TOY trades as a 100% off-benchmark SMID deep-value satellite with C$2.72 million 3-month median daily turnover (~46 trading days to build/exit C$25M at 20% volume), CIRO short interest of 3.3%–3.4% of float (6.74 days to cover), low annual correlation to the TSX (+0.31) and USD/CAD (-0.35 empirically), and 40.6% annual return volatility (3.1x TSX).
+            </p>
+
+            <p>
+              Base rates enforce strict entry-valuation discipline: from its July 2015 IPO (C$18.00) through December 11, 2026 (C$22.37), TOY returned <strong class="font-semibold text-slate-900 dark:text-white">+32.5% TSR (+2.5%/year)</strong> vs. <strong class="font-semibold text-slate-900 dark:text-white">+243.7% (+11.5%/year)</strong> for the TSX (-211.2 pp lag; 10-year calendar TSR -22.7% vs. TSX +211.0%, Hasbro +114.1%, Mattel -45.0%). Outperformance hit rates are <strong class="font-semibold text-slate-900 dark:text-white">36.4% calendar-year (4/11)</strong> and <strong class="font-semibold text-slate-900 dark:text-white">22.2% rolling 3-year (2/9)</strong>, with 397% downside capture in negative TSX years and two massive drawdowns (-84.2% in 2018–2020; -64.3% from YE2021 to C$17.13 in 2026). Historically, shares lead reported EBITDA inflections by <strong class="font-semibold text-slate-900 dark:text-white">1–2 quarters</strong> on POS turns and retail inventory clearance, lead consensus cuts/impairments by <strong class="font-semibold text-slate-900 dark:text-white">2–4 quarters</strong>, and front-run <em>PAW Patrol</em> films in H1 before stalling on Q3 delivery.
+            </p>
+
+            <p>
+              <strong class="font-semibold text-slate-900 dark:text-white">Institutional Valuation Playbook:</strong> At C$22.37 (C$2.22B / US$1.55B market cap; US$1.85B EV incl. leases), TOY trades at 10-year troughs—<strong class="font-semibold text-slate-900 dark:text-white">4.84x FY2026E / 4.93x normalized FY2027E EV/Management Adjusted EBITDA</strong> (10-year bands: 4.50x–4.81x trough, 7.93x–8.44x median, 14.04x–16.49x peak), <strong class="font-semibold text-slate-900 dark:text-white">5.69x EV/Cash EBITDA</strong> (net of ~$57M Entertainment content capex), <strong class="font-semibold text-slate-900 dark:text-white">7.87x FY2027E EV/Adjusted EBIT</strong> (10-year median 10.12x), <strong class="font-semibold text-slate-900 dark:text-white">9.78x FY2027E Adjusted P/E</strong> (0th percentile), and a <strong class="font-semibold text-slate-900 dark:text-white">10.8%–11.6% Management FCF Yield</strong> (100th percentile; 10-year median 5.48%; avoid automated feeds showing 25.7% FCF yield by omitting intangible capex). This represents a 2.5–4.0 turn discount to Mattel (8.1x–9.5x) and less than half Hasbro (10.1x–12.4x). <strong class="font-semibold text-slate-900 dark:text-white">Trailing GAAP P/E (-14.0x) severely misleads</strong> due to Q4 2025’s $229.1M impairments, FY2024’s $66.3M PPA inventory step-up, theatrical amortization spikes, and FX swings (+$61.4M FY2022 vs. -$14.5M FY2025). On normalized FY2027E ex-movie earnings, peer-anchored Economic SOTP—Toys $225M EBITDA @ 6.5x ($1,463M), Entertainment $72M Adj. EBIT @ 10.5x ($756M, neutralizing content capex), Digital Games $58M EBITDA @ 9.0x ($522M), Corporate -$20M @ 7.0x (-$140M) less $302M net debt—implies <strong class="font-semibold text-slate-900 dark:text-white">C$33.25 Base SOTP</strong> (Bear C$23.02 / Bull C$43.49), or <strong class="font-semibold text-slate-900 dark:text-white">C$26.50–C$28.50</strong> after a permanent 15%–20% governance/liquidity haircut (consensus C$25.19–C$26.54).
+            </p>
+
+            <div>
+              <h3 class="text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white mb-2.5">
+                Four Classic PM Mistiming Traps
+              </h3>
+              <ol class="list-decimal pl-6 space-y-2 marker:font-semibold marker:text-slate-900 dark:marker:text-white">
+                <li>
+                  <em>Capitalizing Movie/Hit-Cycle Peaks:</em> Extrapolating FY2026E’s ~$382M EBITDA without stripping the non-recurring ~$25M <em>The Dino Movie</em> boost repeats 2018 (<em>Hatchimals</em>) and 2022 (COVID) drawdowns.
+                </li>
+                <li>
+                  <em>Chasing H1 Timing Noise:</em> Extrapolating Q2 pull-forwards ($40M <em>PAW Patrol</em> orders in Q2 2026) or one-off tariff refunds ($37.9M)—or capitulating on Q1 seasonal losses.
+                </li>
+                <li>
+                  <em>Buying Optical Q3 Cheapness Before Q4 Markdowns:</em> Q3 delivers ~57% of annual EBITDA on wholesale shipments, making trailing multiples look cheapest right before Q4 (~50% of POS) Sales Allowance spikes (17.1%–19.8%).
+                </li>
+                <li>
+                  <em>Ignoring Structural Ceilings:</em> Expecting full SOTP mean reversion (8x+ EBITDA) despite 95.8% founder control, Composite exclusion, and historical founder secondary sales (C$32–C$53).
+                </li>
+              </ol>
+            </div>
+
+            <div class="pt-2">
+              <h3 class="text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white mb-3">
+                Earnings Sensitivities &amp; Tactical Quirks (FY2026E–FY2027E Normalized Base)
+              </h3>
+              <div class="table-scroll overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
+                <table class="w-full text-left border-collapse text-xs sm:text-[13px] tabular-nums-data">
+                  <thead>
+                    <tr class="bg-slate-100/90 dark:bg-slate-800/90 text-slate-700 dark:text-slate-200 border-b border-slate-200 dark:border-slate-700">
+                      <th class="py-3 px-3.5 font-semibold">Profit Driver / Tactical Quirk</th>
+                      <th class="py-3 px-3.5 font-semibold">Quantified EBITDA / Cash Impact</th>
+                      <th class="py-3 px-3.5 font-semibold">EPS / Valuation Sensitivity (@ 6.0x EBITDA)</th>
+                      <th class="py-3 px-3.5 font-semibold">Tactical Context</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+                    <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-800/40">
+                      <td class="py-2.5 px-3.5 font-semibold text-slate-900 dark:text-white">Toys Sales Allowances (-/+100 bps % GPS)</td>
+                      <td class="py-2.5 px-3.5 font-mono">+/-$20.8M EBITDA / +/-$15.4M FCF</td>
+                      <td class="py-2.5 px-3.5 font-mono">+/-$0.15 EPS (+/-C$1.81/sh)</td>
+                      <td class="py-2.5 px-3.5">100% EBITDA drop-through; spiked +160 bps Q4 25 (17.1%)</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-800/40">
+                      <td class="py-2.5 px-3.5 font-semibold text-slate-900 dark:text-white">Toys Gross Margin / Tariffs (+/-100 bps Toy Rev)</td>
+                      <td class="py-2.5 px-3.5 font-mono">+/-$17.8M EBITDA / +/-$13.2M FCF</td>
+                      <td class="py-2.5 px-3.5 font-mono">+/-$0.13 EPS (+/-C$1.55/sh)</td>
+                      <td class="py-2.5 px-3.5">~$30M net tariff run-rate; $37M–$50M+ 2027 Section 301 tail</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-800/40">
+                      <td class="py-2.5 px-3.5 font-semibold text-slate-900 dark:text-white">Digital / Ent. Mix (+/-$10M Rev)</td>
+                      <td class="py-2.5 px-3.5 font-mono">+$7.5M DG (75%) / +$8.0M Ent (80%)</td>
+                      <td class="py-2.5 px-3.5 font-mono">+$0.05–$0.06 EPS (+C$0.65–C$0.69/sh)</td>
+                      <td class="py-2.5 px-3.5">High incremental margins post app-store fees / royalties</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-800/40">
+                      <td class="py-2.5 px-3.5 font-semibold text-slate-900 dark:text-white">USD/CAD FX (+5% USD/CAD) &amp; Transaction FX</td>
+                      <td class="py-2.5 px-3.5 font-mono">$0 USD EBITDA; +$1.6M div. cash savings</td>
+                      <td class="py-2.5 px-3.5 font-mono">+5.0% CAD EPS (+C$1.12/sh)</td>
+                      <td class="py-2.5 px-3.5">FY24 Note 28: +5% EUR = -$4.5M FX impact (FY25 Not disclosed)</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-800/40">
+                      <td class="py-2.5 px-3.5 font-semibold text-slate-900 dark:text-white">2027 <em>The Dino Movie</em> Cliff (Non-Recurring)</td>
+                      <td class="py-2.5 px-3.5 font-mono">-$25.0M EBITDA / -$10.0M est. EBIT</td>
+                      <td class="py-2.5 px-3.5 font-mono">-$0.07 EPS (-C$2.17/sh @ 6x)</td>
+                      <td class="py-2.5 px-3.5">Explicitly flagged by CFO; ~$15M amortization also rolls off</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-800/40">
+                      <td class="py-2.5 px-3.5 font-semibold text-slate-900 dark:text-white">Q1–Q4 Seasonality Lag</td>
+                      <td class="py-2.5 px-3.5 font-mono">Q3 = 56.9% Adj. EBITDA; Q4 = 92.4% FCF</td>
+                      <td class="py-2.5 px-3.5 font-mono">H1 Toys EBITDA negative (-$19M Q1 26)</td>
+                      <td class="py-2.5 px-3.5">Q3 receivables peak ($498M–$644M) harvests cash in Q4</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/80 dark:hover:bg-slate-800/40">
+                      <td class="py-2.5 px-3.5 font-semibold text-slate-900 dark:text-white">Hidden Optionality (Priced Near Zero)</td>
+                      <td class="py-2.5 px-3.5 font-mono"><em>Stickerbox</em> 500k–1M units = $12M–$15M+ EBITDA</td>
+                      <td class="py-2.5 px-3.5 font-mono">LBO @ 7x–9x = C$33.61–C$44.46/sh</td>
+                      <td class="py-2.5 px-3.5"><em>Hellbreak</em> (Jan 27), <em>Supercell</em> (Sum 27), <em>Skye’s Pup Squad</em> (Mar 27), founder buyout floor</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 6 -->
+        <section id="section-6" class="scroll-mt-24 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-4 px-6 sm:px-8 py-5 border-b border-slate-100 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900/60">
+            <h2 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white">
+              Section 6: Forensic Deep Dive — <em>Melissa &amp; Doug</em> Turnaround &amp; Hapiko/<em>Stickerbox</em>
+            </h2>
+            <button
+              type="button"
+              data-collapse-btn
+              aria-expanded="true"
+              class="no-print shrink-0 rounded-lg border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer"
+            >
+              Hide
+            </button>
+          </div>
+
+          <div class="section-body p-6 sm:px-8 sm:py-6 space-y-5 text-[15px] leading-[1.7] text-slate-700 dark:text-slate-300">
+            <p>
+              <strong class="font-semibold text-slate-900 dark:text-white"><em>Melissa &amp; Doug</em> Post-Mortem:</strong> Spin Master underwrote $950.0 million ($952.9 million net cash; up-to-$150M earnout mutually eliminated at closing) against a peak FY2022 baseline ($489.0 million revenue, $90.3 million Adjusted EBITDA) in which <strong class="font-semibold text-slate-900 dark:text-white">46.5% ($42.0 million) of EBITDA consisted of normalization add-backs</strong> on just $48.3 million of unadjusted IFRS EBITDA (19.7x unadjusted). Actual FY2024 revenue fell -23.4% to $374.7 million with $74.1 million Adjusted EBITDA (12.8x realized; up to 15.0x ex-$10.9M synergies; standalone FY2025–2026 financials Not disclosed). In Q4 2025, Spin Master booked <strong class="font-semibold text-slate-900 dark:text-white">$229.1 million in impairments</strong>—wiping out 100% of <em>Melissa &amp; Doug</em>’s $215.4 million goodwill plus $1.6 million of brand value ($217.0 million M&amp;D CGU). Crucially, Note 16 shows management simultaneously cut M&amp;D’s pre-tax discount rate -160 bps (15.2% to 13.6%) and tripled terminal growth (1.0% to 3.0%)—a 34% DCF tailwind that reverse-engineering estimates shielded ~$127.5 million of additional brand value while leaving <strong class="font-semibold text-slate-900 dark:text-white">$515.3 million of remaining M&amp;D intangibles ($429.4 million indefinite-life brand) on zero headroom</strong> ($725.3M recoverable value).
+            </p>
+
+            <p>
+              <strong class="font-semibold text-slate-900 dark:text-white">Structural vs. Cyclical &amp; Turnaround Audit:</strong> Roughly half the deterioration was cyclical/exogenous (2025 tariffs on 93% China wooden-toy supply, -23.2% Q3 2025 PITP GPS drop, pre-close AEA underinvestment, and Q2 2025 off-price liquidation). The other half is structural: U.S. preschool toys contracted -15% (2021–2025), independent specialty stores retrenched, and <em>Melissa &amp; Doug</em> sits caught in a <strong class="font-semibold text-slate-900 dark:text-white">barbell squeeze</strong> between mass private labels (Target’s sub-$20 <em>Gigglescape</em>, Walmart’s <em>Spark Create Imagine</em>, Mattel’s <em>Fisher-Price Wood</em>) below and D2C subscription leader <em>Lovevery</em> ($237M 2024 revenue) above. Its defensible moat has narrowed to multi-piece Pretend Play (42% mix), <em>WOW!</em> craft platforms (#1 Craft Kits), and licensed crossovers (Ms. Rachel, Disney, Mo Willems). Although Spin Master hit <strong class="font-semibold text-slate-900 dark:text-white">$26.5 million run-rate net cost synergies by Q2 2025</strong> (18 months early vs. $25M–$30M target), zero flowed to the bottom line—FY2025 Toys Adjusted EBITDA dropped -$110.0 million (-35.9%) as volume deleverage, tariffs, and promotional spend consumed the entire pool. Similarly, Q3 2026’s <strong class="font-semibold text-slate-900 dark:text-white">+10% YoY M&amp;D revenue growth</strong> warrants skepticism: it lapped a tariff-frozen Q3 2025 trough, followed a Q2 decline, and POS was described only as "stabilizing" (exact POS % Not disclosed) ahead of Q4. Against M&amp;D’s ~10.1% after-tax WACC, through-cycle deal ROIC fails to clear cost of capital across all scenarios: <strong class="font-semibold text-slate-900 dark:text-white">Bear 2.8% / Base 4.8% ($375M rev, $76.9M EBITDA) / Bull 7.0% ($450M rev, $105.8M EBITDA)</strong> (WACC breakeven requires $144.8M EBITDA). Yet with the $950M sunk and debt largely repaid, stabilizing M&amp;D as a cash-generative anchor remains FCF-accretive.
+            </p>
+
+            <p>
+              <strong class="font-semibold text-slate-900 dark:text-white">Hapiko / <em>Stickerbox</em> ($36.2M, August 2026):</strong> Acquiring Hapiko ($33.0M net cash + $15.0M 3-year employment-contingent retention expensed as remuneration; $21.1M goodwill; standalone revenue/EBITDA Not disclosed) reflects disciplined, asymmetric-upside M&amp;A—risking ~10% of annual Adjusted EBITDA on a TIME Best Invention $129.99 voice-AI thermal sticker printer (16 cumulative sellouts) whose push-to-talk, kidSAFE COPPA-certified architecture avoids the 2025–2026 AI chatbot backlash. However, bottom-up unit economics reveal an acute <strong class="font-semibold text-slate-900 dark:text-white">"AI Tax"</strong>: with $0 monthly subscription, mass-retail wholesale gross profit on a $5.99 standard refill 3-pack (~$2.14) turns negative if all-in AI inference, safety moderation, and retry costs exceed <strong class="font-semibold text-slate-900 dark:text-white">~$0.013/printed sticker</strong> (requiring &lt;$0.005/sticker distilled models). Scaling into H2 2027 mass retail requires preventing generic 57mm thermal-paper arbitrage, managing Parent App Photo Booth COPPA biometric rules, and executing Version 2.0 hardware fixes (removing the wall-outlet tether and screwdriver roll swap while addressing the $129.99 mass price ceiling).
+            </p>
+          </div>
+        </section>
+
+        <!-- SECTION 7 -->
+        <section id="section-7" class="scroll-mt-24 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
+          <div class="flex items-center justify-between gap-4 px-6 sm:px-8 py-5 border-b border-slate-100 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900/60">
+            <h2 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white">
+              Section 7: Forensic Deep Dive — <em>PAW Patrol</em> Lifecycle &amp; Digital Games Durability
+            </h2>
+            <button
+              type="button"
+              data-collapse-btn
+              aria-expanded="true"
+              class="no-print shrink-0 rounded-lg border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer"
+            >
+              Hide
+            </button>
+          </div>
+
+          <div class="section-body p-6 sm:px-8 sm:py-6 space-y-5 text-[15px] leading-[1.7] text-slate-700 dark:text-slate-300">
+            <p>
+              <strong class="font-semibold text-slate-900 dark:text-white"><em>PAW Patrol</em> Lifecycle &amp; Entertainment Concentration:</strong> Entertainment and Digital Games generated just 17.7% of 9M 2026 revenue yet <strong class="font-semibold text-slate-900 dark:text-white">50.8% of consolidated Adjusted EBITDA</strong>—making their durability decisive for any SOTP re-rating. Triangulating Paramount’s &gt;$15 billion cumulative retail disclosure against Spin Master’s Preschool GPS ceiling places <em>PAW Patrol</em> at <strong class="font-semibold text-slate-900 dark:text-white">~$3.8 billion cumulative FY2019–9M 2026 Spin Master revenue (~25% of corporate)</strong> and <strong class="font-semibold text-slate-900 dark:text-white">40%–54% of consolidated Adjusted EBITDA</strong> (standalone brand revenue, L&amp;M vs. distribution splits, and Paramount/Nickelodeon royalty/co-financing splits are Not disclosed). Spin Master owns 100% of IP and worldwide master toy rights (0% toy royalty) while sharing non-toy L&amp;M with Paramount (now Skydance Corp.). In year 14, core health remains resilient: <em>PAW Patrol</em> logged 13.56 billion U.S. streaming minutes in H1 2026 (Top 10 across Netflix, Prime Video, and Paramount+), and Q3 2026 toy sales surged +25%–26% YoY. Yet <em>PAW Patrol: The Dino Movie</em> (August 2026; $40M budget vs. $30M Film 2) saw <strong class="font-semibold text-slate-900 dark:text-white">theatrical ROI compress sharply to 4.0x worldwide box office-to-budget ($159.5M–$160M)</strong> vs. 6.8x for <em>PAW Patrol: The Mighty Movie</em> ($202M–$205M), and leaves an explicit <strong class="font-semibold text-slate-900 dark:text-white">-$25 million non-recurring 2027 EBITDA cliff</strong> plus a two-year theatrical gap until Film 4 (2029) right as <em>The Bluey Movie</em> (August 6, 2027) dominates preschool retail. Spinoffs <em>Rubble &amp; Crew</em> (renewed Seasons 5–6; toy revenue Not disclosed) and <em>Skye’s Pup Squad</em> (March 2027; all-girl trio in lower-cost 2D animation) help refresh cohorts, but Spin Master’s <strong class="font-semibold text-slate-900 dark:text-white">non-PAW IP hit rate is weak</strong>: across ~15 series since 2013, <strong class="font-semibold text-slate-900 dark:text-white">zero have reached a confirmed $100M+ sustainable retail tier</strong> (<em>Unicorn Academy</em> remains the sole unproven contender after its digital game was written off; Q3 2026 absorbed an $11.7M content impairment). True normalized ex-movie Entertainment cash profit is <strong class="font-semibold text-slate-900 dark:text-white">$65M–$80M</strong> (net of ~$38M–$42M TV capex), not $111M–$130M headline EBITDA.
+            </p>
+
+            <p>
+              <strong class="font-semibold text-slate-900 dark:text-white">Digital Games Durability (<em>Toca Boca</em> &amp; <em>Piknik</em>):</strong> Digital Games has matured from a pandemic 33%–37% Adjusted Operating Margin outlier into a <strong class="font-semibold text-slate-900 dark:text-white">15%–20% steady-state franchise</strong> (standalone brand revenue, paid-only subscribers, churn, and ARPU Not disclosed). Corporate boilerplate quietly revised combined MAUs down from <strong class="font-semibold text-slate-900 dark:text-white">70M+ (through Q3 2025)</strong> to <strong class="font-semibold text-slate-900 dark:text-white">"close to 60M" (Q1–Q3 2026)</strong>, as <em>Toca Boca World</em> ending MAUs fell <strong class="font-semibold text-slate-900 dark:text-white">-22.6% from 62.0M (YE2023) to ~48M (Q3 2026)</strong> under free-content competition from Pazu’s <em>Avatar World</em> and a deliberate shift toward higher-spending Western ARPPU (+13% Q3 2026 revenue). <em>Piknik</em> active subscriptions (including free trials) plateaued at <strong class="font-semibold text-slate-900 dark:text-white">453K–488K across seven quarters</strong> (~480K Q3 2026; +6% revenue) amid 24–36 month preschool age-out churn and zero-marginal-cost bundled rivals (<em>Netflix Playground</em> +600% engagement, <em>PBS KIDS</em>, <em>Khan Kids</em>). Segment Adjusted Operating Margin compressed to <strong class="font-semibold text-slate-900 dark:text-white">13.9% in 9M 2026 (10.8% in Q3 2026)</strong> due to lapping $10M–$12M of Q3 2025 B2B platform licensing deals, post-ATT/COPPA paid UA inflation, and tripling capitalized CapEx (lifting D&amp;A to 8.9%–9.8% of revenue). Worse, an <strong class="font-semibold text-slate-900 dark:text-white">0-for-4 record on new launches</strong> (Rubik’s Match, Toca Boca Days, Cubric, <em>Unicorn Academy</em>) drove <strong class="font-semibold text-slate-900 dark:text-white">$39.9 million in impairments over six quarters (Q2 2025–Q3 2026)</strong>—85% of June 30, 2026 net carrying value. Paradoxically, Roblox’s 2025–2026 child-safety lawsuits reinforce Toca’s ad-free, no-chat parent-trust moat, while the Q3 2026 DTC web shop (+130–300 bps potential) and MINISO/pop-culture loops stabilize monetization. Realistic FY2027–FY2031 steady-state expectations: <strong class="font-semibold text-slate-900 dark:text-white">3%–6% revenue CAGR</strong>, <strong class="font-semibold text-slate-900 dark:text-white">15%–20% Adjusted Operating Margin</strong> (23%–28% Adj. EBITDA), and <strong class="font-semibold text-slate-900 dark:text-white">$30M–$42M Adjusted EBIT ($25M–$38M cash profit)</strong>.
+            </p>
+          </div>
+        </section>
+
+        <!-- KEY SIGNPOSTS TO WATCH (CLOSING CALLOUT) -->
+        <section id="key-signposts" class="scroll-mt-24 rounded-2xl border-2 border-blue-200 dark:border-blue-800/80 bg-blue-50/70 dark:bg-blue-950/30 p-6 sm:p-8 shadow-sm">
+          <div class="flex items-center gap-2.5 mb-4">
+            <span class="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-blue-600 text-white text-xs font-bold">
+              !
+            </span>
+            <h2 class="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white">
+              Key Signposts to Watch
+            </h2>
+          </div>
+
+          <blockquote class="space-y-3.5 text-[15px] leading-[1.7] text-slate-800 dark:text-slate-200">
+            <p>
+              <strong class="font-semibold text-slate-900 dark:text-white">1. <em>Melissa &amp; Doug</em> Q4 2026 POS &amp; FY2026 Note 16 Impairment Floor (March 2027):</strong> Verify that Q3’s +10% M&amp;D shipment gain converts into positive Q4 holiday POS and replenishment—not Q1 channel overhang—and inspect the FY2026 VIU audit on M&amp;D’s <strong class="font-semibold text-slate-900 dark:text-white">$429.4M zero-headroom brand intangible</strong> (any WACC increase above 13.6% or trim to the 3.0% terminal growth rate triggers $26M–$73M in immediate brand write-downs).
+            </p>
+            <p>
+              <strong class="font-semibold text-slate-900 dark:text-white">2. <em>PAW Patrol</em> Post-<em>The Dino Movie</em> Resilience vs. <em>The Bluey Movie</em> (Q1–Q4 2027):</strong> Track <em>PAW Patrol</em> POS velocity and Walmart/Target fall planogram retention against <em>The Bluey Movie</em> (August 6, 2027) while confirming <em>Skye’s Pup Squad</em> (March 2027) sustains preschool engagement and absorbs the -$25M movie EBITDA cliff.
+            </p>
+            <p>
+              <strong class="font-semibold text-slate-900 dark:text-white">3. Digital Games Impairment Halt &amp; Margin Floor (Quarterly 2027):</strong> Demand <strong class="font-semibold text-slate-900 dark:text-white">zero new studio/app write-downs</strong> after $39.9M in six quarters, <em>Toca Boca World</em> ending MAU stabilization at &ge;48M–50M alongside DTC web-shop adoption, <em>Piknik</em> breaking decisively above 500K subscribers, and ex-B2B Adjusted Operating Margin holding <strong class="font-semibold text-slate-900 dark:text-white">15%–20%</strong>.
+            </p>
+            <p>
+              <strong class="font-semibold text-slate-900 dark:text-white">4. Toys Sales Allowances, Section 301 Rulings &amp; Sourcing Execution (Q1–Q4 2027):</strong> Watch USTR’s Excess-Capacity and Vietnam IP Section 301 rulings (January–February 2027) for tariff escalation above the ~$30M run-rate, confirm full-year Toys Sales Allowances compress below <strong class="font-semibold text-slate-900 dark:text-white">14.0%</strong> (&lt;16.5% Q4 vs. 17.1% Q4 2025), and press for standalone <em>Melissa &amp; Doug</em> China sourcing progress.
+            </p>
+            <p>
+              <strong class="font-semibold text-slate-900 dark:text-white">5. Miller/Roiter Capital Allocation &amp; Proxy Remediation (2027 AGM &amp; H2 2027):</strong> Verify zero large debt-funded toy M&amp;A, clean earn-through on the <strong class="font-semibold text-slate-900 dark:text-white">$179.8M</strong> licensor minimum guarantee surge, V2.0 hardware fixes and sub-$0.01/sticker AI economics ahead of H2 2027 <em>Stickerbox</em> mass retail, and 2027 proxy progress toward a majority-independent Board plus an explicit <strong class="font-semibold text-slate-900 dark:text-white">ROIC hurdle</strong> in LTIP PSUs.
+            </p>
+          </blockquote>
+        </section>
+
+        <!-- Footer -->
+        <footer class="no-print pt-2 pb-8 text-xs text-slate-500 dark:text-slate-400 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+          <span>Spin Master Corp. (TSX: TOY) &bull; Institutional Buy-Side Primer</span>
+          <span>Prepared for desktop &amp; GitHub Pages viewing &bull; Source-grounded strictly in workspace dossiers</span>
+        </footer>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Interactive UI & Clipboard Script -->
+  <script>
+    (function () {
+      'use strict';
+
+      // Toast helper (replaces alert/confirm)
+      var toastTimer = null;
+      function showToast(msg) {
+        var banner = document.getElementById('toast-banner');
+        var label = document.getElementById('toast-message');
+        if (!banner || !label) return;
+        label.textContent = msg;
+        banner.classList.remove('hidden');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          banner.classList.add('hidden');
+        }, 2800);
+      }
+
+      // Light / Dark theme toggle
+      var themeBtn = document.getElementById('btn-theme');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', function () {
+          var isDark = document.documentElement.classList.toggle('dark');
+          try {
+            localStorage.setItem('toy_primer_theme', isDark ? 'dark' : 'light');
+          } catch (e) {
+            // Ignore storage errors
+          }
+        });
+      }
+
+      // Mobile TOC toggle
+      var mobileTocBtn = document.getElementById('mobile-toc-toggle');
+      var mobileTocPanel = document.getElementById('mobile-toc-panel');
+      var mobileTocChevron = document.getElementById('mobile-toc-chevron');
+      if (mobileTocBtn && mobileTocPanel) {
+        mobileTocBtn.addEventListener('click', function () {
+          var expanded = mobileTocBtn.getAttribute('aria-expanded') === 'true';
+          mobileTocBtn.setAttribute('aria-expanded', String(!expanded));
+          mobileTocPanel.classList.toggle('hidden', expanded);
+          if (mobileTocChevron) {
+            mobileTocChevron.classList.toggle('rotate-180', !expanded);
+          }
+        });
+
+        // Close mobile TOC after selecting a link
+        mobileTocPanel.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileTocBtn.setAttribute('aria-expanded', 'false');
+            mobileTocPanel.classList.add('hidden');
+            if (mobileTocChevron) {
+              mobileTocChevron.classList.remove('rotate-180');
+            }
+          });
+        });
+      }
+
+      // Per-section Hide / Show buttons
+      var collapseButtons = document.querySelectorAll('[data-collapse-btn]');
+      var toggleAllBtn = document.getElementById('btn-toggle-all');
+      var toggleAllLabel = document.getElementById('toggle-all-label');
+
+      function setSectionExpanded(sectionEl, expand) {
+        if (!sectionEl) return;
+        var body = sectionEl.querySelector('.section-body');
+        var btn = sectionEl.querySelector('[data-collapse-btn]');
+        if (body) {
+          body.classList.toggle('hidden', !expand);
+        }
+        if (btn) {
+          btn.setAttribute('aria-expanded', String(expand));
+          btn.textContent = expand ? 'Hide' : 'Show';
+        }
+      }
+
+      function syncToggleAllLabel() {
+        if (!toggleAllLabel) return;
+        var anyExpanded = false;
+        collapseButtons.forEach(function (btn) {
+          if (btn.getAttribute('aria-expanded') === 'true') {
+            anyExpanded = true;
+          }
+        });
+        toggleAllLabel.textContent = anyExpanded ? 'Collapse All' : 'Expand All';
+      }
+
+      collapseButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var sec = btn.closest('section');
+          var currentlyExpanded = btn.getAttribute('aria-expanded') === 'true';
+          setSectionExpanded(sec, !currentlyExpanded);
+          syncToggleAllLabel();
+        });
+      });
+
+      if (toggleAllBtn) {
+        toggleAllBtn.addEventListener('click', function () {
+          var anyExpanded = false;
+          collapseButtons.forEach(function (btn) {
+            if (btn.getAttribute('aria-expanded') === 'true') {
+              anyExpanded = true;
+            }
+          });
+          var targetState = !anyExpanded;
+          document.querySelectorAll('main section[id]').forEach(function (sec) {
+            setSectionExpanded(sec, targetState);
+          });
+          syncToggleAllLabel();
+        });
+      }
+
+      // Print button
+      var printBtn = document.getElementById('btn-print');
+      if (printBtn) {
+        printBtn.addEventListener('click', function () {
+          // Ensure sections are expanded for clean printing
+          document.querySelectorAll('main section[id]').forEach(function (sec) {
+            setSectionExpanded(sec, true);
+          });
+          syncToggleAllLabel();
+          window.print();
+        });
+      }
+
+      // Extract clean Markdown from rendered HTML (converting <em> to *...* cleanly)
+      function inlineNodesToMarkdown(node) {
+        if (node.nodeType === Node.TEXT_NODE) {
+          return node.textContent;
+        }
+        if (node.nodeType !== Node.ELEMENT_NODE) {
+          return '';
+        }
+        var tag = node.tagName.toLowerCase();
+        var inner = '';
+        node.childNodes.forEach(function (child) {
+          inner += inlineNodesToMarkdown(child);
+        });
+
+        if (tag === 'em' || tag === 'i') {
+          return '*' + inner + '*';
+        }
+        if (tag === 'strong' || tag === 'b') {
+          return '**' + inner + '**';
+        }
+        if (tag === 'code') {
+          return '`' + inner + '`';
+        }
+        if (tag === 'br') {
+          return ' ';
+        }
+        return inner;
+      }
+
+      function tableToMarkdown(tableEl) {
+        var rows = Array.from(tableEl.querySelectorAll('tr'));
+        if (!rows.length) return '';
+        var mdRows = rows.map(function (tr) {
+          var cells = Array.from(tr.querySelectorAll('th, td')).map(function (cell) {
+            return inlineNodesToMarkdown(cell).replace(/\s+/g, ' ').trim();
+          });
+          return '| ' + cells.join(' | ') + ' |';
+        });
+        var colCount = rows[0].querySelectorAll('th, td').length;
+        var sep = '| ' + Array.from({ length: colCount }, function () { return '---'; }).join(' | ') + ' |';
+        mdRows.splice(1, 0, sep);
+        return mdRows.join('\n');
+      }
+
+      function buildMarkdownPrimer() {
+        var parts = ['# Spin Master Corp. (TSX: TOY) — Institutional Equity Research Primer\n'];
+        var sections = document.querySelectorAll('main section[id]');
+        sections.forEach(function (sec) {
+          var h2 = sec.querySelector('h2');
+          if (h2) {
+            parts.push('## ' + inlineNodesToMarkdown(h2).trim() + '\n');
+          }
+          var bodyContainer = sec.querySelector('.section-body') || sec;
+          Array.from(bodyContainer.children).forEach(function (child) {
+            var cTag = child.tagName.toLowerCase();
+            if (cTag === 'p') {
+              parts.push(inlineNodesToMarkdown(child).trim() + '\n');
+            } else if (cTag === 'ul') {
+              Array.from(child.children).forEach(function (li) {
+                parts.push('- ' + inlineNodesToMarkdown(li).trim());
+              });
+              parts.push('');
+            } else if (cTag === 'ol') {
+              Array.from(child.children).forEach(function (li, idx) {
+                parts.push((idx + 1) + '. ' + inlineNodesToMarkdown(li).trim());
+              });
+              parts.push('');
+            } else if (cTag === 'blockquote') {
+              Array.from(child.querySelectorAll('p')).forEach(function (p) {
+                parts.push('> ' + inlineNodesToMarkdown(p).trim());
+              });
+              parts.push('');
+            } else if (child.querySelector('h3') || child.querySelector('table')) {
+              var h3 = child.querySelector('h3');
+              if (h3) {
+                parts.push('### ' + inlineNodesToMarkdown(h3).trim() + '\n');
+              }
+              var tbl = child.querySelector('table');
+              if (tbl) {
+                parts.push(tableToMarkdown(tbl) + '\n');
+              }
+              var noteP = child.querySelector('p');
+              if (noteP) {
+                parts.push(inlineNodesToMarkdown(noteP).trim() + '\n');
+              }
+            }
+          });
+        });
+        return parts.join('\n').replace(/\n{3,}/g, '\n\n').trim();
+      }
+
+      var copyMdBtn = document.getElementById('btn-copy-md');
+      var copyMdLabel = document.getElementById('copy-md-label');
+      if (copyMdBtn) {
+        copyMdBtn.addEventListener('click', function () {
+          var mdText = buildMarkdownPrimer();
+          var copied = false;
+
+          try {
+            var ta = document.createElement('textarea');
+            ta.value = mdText;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.top = '-9999px';
+            document.body.appendChild(ta);
+            ta.select();
+            copied = document.execCommand('copy');
+            document.body.removeChild(ta);
+          } catch (e) {
+            copied = false;
+          }
+
+          if (copied) {
+            if (copyMdLabel) copyMdLabel.textContent = 'Copied!';
+            showToast('Copied clean Markdown primer to clipboard.');
+            setTimeout(function () {
+              if (copyMdLabel) copyMdLabel.textContent = 'Copy Markdown';
+            }, 2000);
+          } else if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+            navigator.clipboard.writeText(mdText).then(function () {
+              if (copyMdLabel) copyMdLabel.textContent = 'Copied!';
+              showToast('Copied clean Markdown primer to clipboard.');
+              setTimeout(function () {
+                if (copyMdLabel) copyMdLabel.textContent = 'Copy Markdown';
+              }, 2000);
+            }, function () {
+              showToast('Unable to copy automatically in this browser view.');
+            });
+          } else {
+            showToast('Unable to copy automatically in this browser view.');
+          }
+        });
+      }
+
+      // Scroll-spy for Desktop Table of Contents
+      var tocLinks = Array.from(document.querySelectorAll('#desktop-toc .toc-link'));
+      var trackedSections = tocLinks
+        .map(function (link) {
+          var id = link.getAttribute('data-target');
+          return document.getElementById(id);
+        })
+        .filter(Boolean);
+
+      function updateActiveToc() {
+        if (!trackedSections.length || !tocLinks.length) return;
+        var scrollPos = window.scrollY + 140;
+        var currentId = trackedSections[0].id;
+
+        for (var i = 0; i < trackedSections.length; i++) {
+          var sec = trackedSections[i];
+          if (sec.offsetTop <= scrollPos) {
+            currentId = sec.id;
+          }
+        }
+
+        tocLinks.forEach(function (link) {
+          var isCurrent = link.getAttribute('data-target') === currentId;
+          link.setAttribute('aria-current', isCurrent ? 'true' : 'false');
+        });
+      }
+
+      window.addEventListener('scroll', updateActiveToc, { passive: true });
+      window.addEventListener('resize', updateActiveToc, { passive: true });
+      window.addEventListener('DOMContentLoaded', updateActiveToc);
+      updateActiveToc();
+    })();
+  </script>
+</body>
+</html>
