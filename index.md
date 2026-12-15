@@ -8,6 +8,7 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [AltaGas Ltd. (TSX: ALA) — 3-1-3 Bull/Bear Investment Thesis (Uninformed)](reports/altagas-ala-3-1-3-bull-bear-thesis-uninformed.md) — **ALA** — 2026-12-14
 - [AltaGas Ltd. (TSX: ALA) — Institutional Investment Primer](reports/altagas-ala-institutional-investment-primer.md) — **ALA** — 2026-12-15
 - [Vermilion Energy Inc. (TSX: VET / NYSE: VET) — 3-1-3 Bull/Bear Thesis](reports/vermilion-energy-vet-3-1-3-bull-bear-thesis-2026-12-15.md) — **VET** — 2026-12-15
 - [Vermilion Energy Inc. (TSX: VET / NYSE: VET) — 3-1-3 Bull/Bear Thesis](reports/vermilion-energy-vet-3-1-3-bull-bear-thesis-2026-12-14.md) — **VET** — 2026-12-14
