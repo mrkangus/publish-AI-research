@@ -9,5 +9,6 @@ Notes and research on consumer and materials equities. More coming soon.
 ## Published Reports
 
 - [Vermilion Energy Inc. (TSX: VET / NYSE: VET) — 3-1-3 Bull/Bear Thesis](reports/vermilion-energy-vet-3-1-3-bull-bear-thesis-2026-12-15.md) — **VET** — 2026-12-15
+- [Vermilion Energy Inc. (TSX: VET / NYSE: VET) — 3-1-3 Bull/Bear Thesis](reports/vermilion-energy-vet-3-1-3-bull-bear-thesis-2026-12-14.md) — **VET** — 2026-12-14
 - [Alimentation Couche-Tard Inc. (TSX: ATD) — Institutional Investment Team Primer](reports/alimentation-couche-tard-atd-primer.md) — **ATD** — 2026-12-11
 - [Thesis 3-1-3 Bull/Bear: Vermilion Energy Inc.](reports/vermilion-energy-vet-3-1-3-bull-bear-thesis.md) — **VET** — 2026-12-14
