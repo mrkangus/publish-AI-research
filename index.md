@@ -8,6 +8,7 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [TerraVest Industries Inc. (TSX: TVK) — Institutional Investment Primer](reports/terravest-tvk-institutional-investment-primer.html) — **TVK** — 2026-12-15
 - [Spin Master Corp. (TSX: TOY) — Institutional Equity Research Primer](reports/spin-master-toy-institutional-equity-research-primer.html) — **TOY** — 2026-12-15
 - [AltaGas Ltd. (TSX: ALA) — Multi-Horizon Bull / Bear Investment Thesis (Informed)](reports/altagas-ala-3-1-3-bull-bear-thesis-informed.md) — **ALA** — 2026-12-15
 - [AltaGas Ltd. (TSX: ALA) — 3-1-3 Bull/Bear Investment Thesis (Uninformed)](reports/altagas-ala-3-1-3-bull-bear-thesis-uninformed.md) — **ALA** — 2026-12-14
