@@ -8,6 +8,7 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [TSX Weekly Technical Analysis Dashboard](dashboards/tsx-weekly-technicals.html) — **TSX Technicals** — 2026-12-16
 - [U.S.–Canada Tariff Impact Analysis: MG, LNR, and DOO](reports/us-canada-tariff-impact-analysis-mg-lnr-doo.md) — **MG, LNR, DOO** — 2026-12-16
 - [Dollarama Inc. (TSX: DOL) — 3-1-3 Bull/Bear Investment Thesis (No DR, No Dossier)](reports/dollarama-dol-3-1-3-bull-bear-thesis-no-dr-no-dossier.md) — **DOL** — 2026-12-14
 - [West Fraser Timber Co. Ltd. (NYSE / TSX: WFG) — 3-Month, 1-Year & 3-Year Bull/Bear Investment Thesis (Dossiers, No Deep Research)](reports/west-fraser-timber-wfg-3-1-3-bull-bear-thesis-dossiers-no-deep-research.md) — **WFG** — 2026-12-15
