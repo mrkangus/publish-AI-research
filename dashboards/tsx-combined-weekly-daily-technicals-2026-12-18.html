@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TSX Combined Weekly &amp; Daily Technical Dashboard — Dec 18, 2026</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --header-bg: #0f172a;
+      --header-text: #f8fafc;
+      --header-muted: #94a3b8;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --accent: #1e40af;
+      --accent-soft: #eff6ff;
+
+      --buy-bg: #dcfce7;
+      --buy-text: #166534;
+      --buy-bar: #16a34a;
+
+      --hold-bg: #fef3c7;
+      --hold-text: #92400e;
+      --hold-bar: #d97706;
+
+      --avoid-bg: #fee2e2;
+      --avoid-text: #991b1b;
+      --avoid-bar: #dc2626;
+
+      --vol-green-bg: #dcfce7;
+      --vol-green-text: #166534;
+      --vol-blue-bg: #dbeafe;
+      --vol-blue-text: #1e40af;
+      --vol-orange-bg: #ffedd5;
+      --vol-orange-text: #9a3412;
+      --vol-red-bg: #fee2e2;
+      --vol-red-text: #991b1b;
+
+      --div-neg-bg: #fef2f2;
+      --div-neg-text: #b91c1c;
+      --div-pos-bg: #ecfdf5;
+      --div-pos-text: #047857;
+
+      --radius: 10px;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: "SFMono-Regular", ui-monospace, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-alt: #1e293b;
+      --header-bg: #020617;
+      --header-text: #f8fafc;
+      --header-muted: #94a3b8;
+      --text: #f1f5f9;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --accent: #60a5fa;
+      --accent-soft: #172554;
+
+      --buy-bg: rgba(22, 163, 74, 0.18);
+      --buy-text: #86efac;
+      --buy-bar: #22c55e;
+
+      --hold-bg: rgba(217, 119, 6, 0.22);
+      --hold-text: #fcd34d;
+      --hold-bar: #f59e0b;
+
+      --avoid-bg: rgba(220, 38, 38, 0.22);
+      --avoid-text: #fca5a5;
+      --avoid-bar: #ef4444;
+
+      --vol-green-bg: rgba(22, 163, 74, 0.18);
+      --vol-green-text: #86efac;
+      --vol-blue-bg: rgba(37, 99, 235, 0.24);
+      --vol-blue-text: #93c5fd;
+      --vol-orange-bg: rgba(234, 88, 12, 0.24);
+      --vol-orange-text: #fdba74;
+      --vol-red-bg: rgba(220, 38, 38, 0.22);
+      --vol-red-text: #fca5a5;
+
+      --div-neg-bg: rgba(220, 38, 38, 0.16);
+      --div-neg-text: #fca5a5;
+      --div-pos-bg: rgba(16, 185, 129, 0.16);
+      --div-pos-text: #6ee7b7;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Header */
+    .topbar {
+      background: var(--header-bg);
+      color: var(--header-text);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+      padding: 20px 28px;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .topbar-inner {
+      max-width: 1520px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-eyebrow {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #60a5fa;
+      margin-bottom: 3px;
+    }
+
+    .topbar h1 {
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .topbar-meta {
+      font-size: 12.5px;
+      color: var(--header-muted);
+      margin-top: 3px;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .nav-link {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: #cbd5e1;
+      text-decoration: none;
+      padding: 6px 10px;
+      border-radius: 6px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-link:hover {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 7px 12px;
+      border-radius: 7px;
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--header-text);
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:hover {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(148, 163, 184, 0.5);
+    }
+
+    .container {
+      max-width: 1520px;
+      margin: 0 auto;
+      padding: 22px 28px 56px;
+    }
+
+    /* Benchmark Strip */
+    .benchmark-strip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 18px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      font-size: 13px;
+      box-shadow: var(--shadow);
+    }
+
+    .benchmark-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .benchmark-item {
+      display: flex;
+      align-items: baseline;
+      gap: 7px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .benchmark-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    .benchmark-val {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .kpi-label {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+    }
+
+    .kpi-value {
+      font-size: 22px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .kpi-sub {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 3px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Section Container */
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+      overflow: hidden;
+      scroll-margin-top: 90px;
+    }
+
+    .section-header {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .section-title {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .section-subtitle {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Executive Verdict Cards */
+    .verdict-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+      padding: 18px 20px;
+    }
+
+    .verdict-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 14px 16px;
+    }
+
+    .verdict-card.standout { border-left-color: var(--buy-bar); }
+    .verdict-card.warning { border-left-color: var(--avoid-bar); }
+
+    .verdict-card h3 {
+      font-size: 13.5px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .verdict-card p {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    /* Controls */
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .input-search,
+    .select-filter {
+      font-family: var(--font-sans);
+      font-size: 13px;
+      padding: 6px 11px;
+      border-radius: 7px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      outline: none;
+    }
+
+    .input-search:focus,
+    .select-filter:focus {
+      border-color: var(--accent);
+    }
+
+    .pill-group {
+      display: inline-flex;
+      background: var(--surface-alt);
+      padding: 3px;
+      border-radius: 8px;
+      gap: 2px;
+    }
+
+    .pill-btn {
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border: none;
+      border-radius: 6px;
+      background: transparent;
+      color: var(--text-secondary);
+      cursor: pointer;
+    }
+
+    .pill-btn.active {
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+    }
+
+    .dip-toggle {
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 7px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text-secondary);
+      cursor: pointer;
+    }
+
+    .dip-toggle.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Tables — strictly no italics */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      font-style: normal;
+    }
+
+    table * {
+      font-style: normal !important;
+    }
+
+    thead th {
+      background: var(--surface-alt);
+      color: var(--text-secondary);
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      text-align: left;
+      padding: 11px 11px;
+      border-bottom: 1px solid var(--border-strong);
+      white-space: nowrap;
+      user-select: none;
+    }
+
+    thead th.sortable {
+      cursor: pointer;
+    }
+
+    thead th.sortable:hover {
+      color: var(--text);
+    }
+
+    thead th.num,
+    tbody td.num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    tbody tr {
+      border-bottom: 1px solid var(--border);
+      transition: background 0.12s ease;
+    }
+
+    tbody tr:last-child {
+      border-bottom: none;
+    }
+
+    tbody tr:hover {
+      background: var(--surface-alt);
+    }
+
+    tbody td {
+      padding: 10px 11px;
+      vertical-align: middle;
+      color: var(--text);
+    }
+
+    .ticker-cell {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      min-width: 88px;
+    }
+
+    .ticker-symbol {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--text);
+    }
+
+    .ticker-sector {
+      font-size: 11px;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .score-cell {
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 7px;
+      min-width: 88px;
+    }
+
+    .score-bar-track {
+      width: 38px;
+      height: 6px;
+      background: var(--border);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+
+    .score-bar-fill {
+      height: 100%;
+      border-radius: 99px;
+    }
+
+    .score-val {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: 12.5px;
+      min-width: 42px;
+      text-align: right;
+    }
+
+    .pos { color: var(--buy-text); }
+    .neu { color: var(--text-secondary); }
+    .neg { color: var(--avoid-text); }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .badge-buy { background: var(--buy-bg); color: var(--buy-text); }
+    .badge-hold { background: var(--hold-bg); color: var(--hold-text); }
+    .badge-avoid { background: var(--avoid-bg); color: var(--avoid-text); }
+
+    .badge-vol-green { background: var(--vol-green-bg); color: var(--vol-green-text); }
+    .badge-vol-blue { background: var(--vol-blue-bg); color: var(--vol-blue-text); }
+    .badge-vol-orange { background: var(--vol-orange-bg); color: var(--vol-orange-text); }
+    .badge-vol-red { background: var(--vol-red-bg); color: var(--vol-red-text); }
+
+    .badge-pattern {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .delta-pill {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 2px 6px;
+      border-radius: 5px;
+      display: inline-block;
+    }
+
+    .delta-up { background: var(--buy-bg); color: var(--buy-text); }
+    .delta-down { background: var(--avoid-bg); color: var(--avoid-text); }
+    .delta-flat { background: var(--surface-alt); color: var(--text-muted); }
+
+    .div-pill {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 2px 6px;
+      border-radius: 5px;
+      display: inline-block;
+    }
+
+    .div-deep-neg { background: var(--div-neg-bg); color: var(--div-neg-text); border: 1px solid rgba(220, 38, 38, 0.25); }
+    .div-pos { background: var(--div-pos-bg); color: var(--div-pos-text); }
+    .div-mild { color: var(--text-secondary); }
+
+    .subnote {
+      display: block;
+      font-size: 10.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+      white-space: nowrap;
+    }
+
+    .table-footnote {
+      padding: 10px 20px 14px;
+      font-size: 12px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      background: var(--surface-alt);
+    }
+
+    /* Watch-Closely Commentary Grid */
+    .watch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 16px;
+      padding: 18px 20px;
+    }
+
+    .watch-col {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+    }
+
+    .watch-col-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-strong);
+    }
+
+    .watch-col-header h3 {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .watch-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .watch-item {
+      font-size: 12.8px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .watch-item strong {
+      color: var(--text);
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+    }
+
+    /* Rubric Grid */
+    .rubric-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      padding: 18px 20px;
+    }
+
+    .rubric-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+    }
+
+    .rubric-card h3 {
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .rubric-list {
+      list-style: none;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .rubric-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .rubric-weight {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 24px;
+    }
+
+    .sort-indicator {
+      margin-left: 3px;
+      opacity: 0.7;
+    }
+
+    @media print {
+      body { background: #ffffff; color: #0f172a; }
+      .topbar { position: static; }
+      .topbar-actions, .nav-links, .controls { display: none !important; }
+      .section, .kpi-card { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <div class="brand-eyebrow">TSX Equity Technical Coverage · 21 Constituents</div>
+        <h1>Combined Weekly &amp; Daily Technical Dashboard</h1>
+        <div class="topbar-meta" id="page-meta"></div>
+      </div>
+      <nav class="nav-links">
+        <a class="nav-link" href="#verdict">Verdict</a>
+        <a class="nav-link" href="#scorecard">Scorecard</a>
+        <a class="nav-link" href="#rectangles">3+ Mo Rectangles</a>
+        <a class="nav-link" href="#levels">S/R Ladder</a>
+        <a class="nav-link" href="#commentary">Watch-Closely</a>
+        <a class="nav-link" href="#rubric">Rubric</a>
+      </nav>
+      <div class="topbar-actions">
+        <button class="btn" id="theme-toggle" type="button">Dark Mode</button>
+        <button class="btn" onclick="window.print()" type="button">Print / PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Benchmark Context Strip -->
+    <div class="benchmark-strip">
+      <div class="benchmark-items" id="benchmark-items"></div>
+      <div style="font-size:12px; color:var(--text-muted);" id="pricing-note"></div>
+    </div>
+
+    <!-- KPI Summary Row -->
+    <section class="kpi-grid" id="kpi-grid"></section>
+
+    <!-- Section 1: Executive Verdict & Market Regime -->
+    <section class="section" id="verdict">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Executive Verdict &amp; Market Regime</h2>
+          <div class="section-subtitle">Key structural themes across Staples (9), Discretionary (9), and Forestry / Packaging / Materials (3)</div>
+        </div>
+      </div>
+      <div class="verdict-grid" id="verdict-grid"></div>
+    </section>
+
+    <!-- Section 2: Combined Weekly & Daily Scorecard -->
+    <section class="section" id="scorecard">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Combined Weekly &amp; Daily Technical Scorecard (21 TSX Constituents)</h2>
+          <div class="section-subtitle">Click column headers to sort · Unified 5-pillar weekly &amp; daily scoring (-10 to +10)</div>
+        </div>
+        <div class="controls">
+          <input type="search" id="search-input" class="input-search" placeholder="Filter ticker (e.g. DOL.TO)..." />
+          <select id="sector-filter" class="select-filter">
+            <option value="ALL">All Sectors (21)</option>
+            <option value="Staples">Staples (9)</option>
+            <option value="Discretionary">Discretionary (9)</option>
+            <option value="Materials">Materials (3)</option>
+          </select>
+          <div class="pill-group" id="call-pills">
+            <button class="pill-btn active" data-call="ALL" type="button">All</button>
+            <button class="pill-btn" data-call="Buy" type="button">Buy</button>
+            <button class="pill-btn" data-call="Hold" type="button">Hold</button>
+            <button class="pill-btn" data-call="Avoid" type="button">Avoid</button>
+          </div>
+          <button class="dip-toggle" id="dip-toggle" type="button">Weekly Buy / Daily Dip Only</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="sortable" data-key="ticker">Ticker <span class="sort-indicator"></span></th>
+              <th class="num sortable" data-key="price">Price (CAD) <span class="sort-indicator"></span></th>
+              <th class="num sortable" data-key="weekly">Weekly <span class="sort-indicator"></span></th>
+              <th class="num sortable" data-key="daily">Daily <span class="sort-indicator"></span></th>
+              <th class="num sortable" data-key="dw">D - W <span class="sort-indicator"></span></th>
+              <th class="num sortable" data-key="wow">WoW Δ <span class="sort-indicator"></span></th>
+              <th class="num sortable" data-key="trend">Trend &amp; MAs (30%) <span class="sort-indicator"></span></th>
+              <th class="num sortable" data-key="rs">Unified RS (25%) <span class="sort-indicator"></span></th>
+              <th class="num sortable" data-key="overhead">Overhead &amp; Boxes (15%) <span class="sort-indicator"></span></th>
+              <th class="sortable" data-key="volume">Vol &amp; 4-Color (15%) <span class="sort-indicator"></span></th>
+              <th class="sortable" data-key="momentum">Momentum &amp; Coppock (15%) <span class="sort-indicator"></span></th>
+              <th class="sortable" data-key="call">Call <span class="sort-indicator"></span></th>
+            </tr>
+          </thead>
+          <tbody id="scorecard-tbody"></tbody>
+        </table>
+      </div>
+      <div class="table-footnote" id="scorecard-footnote"></div>
+    </section>
+
+    <!-- Section 3: 3+ Month Rectangle Ranges & Base Breakouts -->
+    <section class="section" id="rectangles">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">3+ Month Rectangle Ranges &amp; Base Breakouts</h2>
+          <div class="section-subtitle">Strict 12+ week horizontal rectangle filter (min. 2 touches per parallel boundary; neutral inside box until Green/Red Friday weekly close)</div>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Ticker</th>
+              <th>Pattern Classification</th>
+              <th>Exact CAD Boundaries</th>
+              <th>Duration</th>
+              <th>Current Posture &amp; Measured-Move Context</th>
+            </tr>
+          </thead>
+          <tbody id="rect-tbody"></tbody>
+        </table>
+      </div>
+      <div class="table-footnote" id="rect-footnote"></div>
+    </section>
+
+    <!-- Section 4: Key Support & Resistance Levels Ladder -->
+    <section class="section" id="levels">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Key Support &amp; Resistance Levels Ladder (CAD)</h2>
+          <div class="section-subtitle">All 21 constituents mapped from immediate tactical shelves (S1/R1) to major structural levels (S2/R2)</div>
+        </div>
+        <div class="controls">
+          <input type="search" id="sr-search" class="input-search" placeholder="Search S/R ticker..." />
+          <select id="sr-sector" class="select-filter">
+            <option value="ALL">All Sectors (21)</option>
+            <option value="Staples">Staples (9)</option>
+            <option value="Discretionary">Discretionary (9)</option>
+            <option value="Materials">Materials (3)</option>
+          </select>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Ticker</th>
+              <th class="num">Last Price (CAD)</th>
+              <th>Immediate Support (S1)</th>
+              <th>Major Structural Support (S2)</th>
+              <th>Immediate Resistance (R1)</th>
+              <th>Major Overhead / 52W High (R2)</th>
+              <th>Call</th>
+            </tr>
+          </thead>
+          <tbody id="sr-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 5: Watch-Closely & Single-Noteworthy-Datapoint Bullets -->
+    <section class="section" id="commentary">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Watch-Closely &amp; Single-Noteworthy-Datapoint Commentary</h2>
+          <div class="section-subtitle">Explicit separation of Absolute RS Leaders, RS Movers &amp; Inflections, and Technical Warnings</div>
+        </div>
+      </div>
+      <div class="watch-grid" id="watch-grid"></div>
+    </section>
+
+    <!-- Section 6: Unified 5-Pillar Rubric Reference -->
+    <section class="section" id="rubric">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Unified 5-Pillar Scoring Rubric &amp; Weekly Protocol</h2>
+          <div class="section-subtitle">Anchored to Friday weekly closing bars alongside daily tactical divergence checks</div>
+        </div>
+      </div>
+      <div class="rubric-grid">
+        <div class="rubric-card">
+          <h3>5-Pillar Composite Weights (-10 to +10)</h3>
+          <ul class="rubric-list">
+            <li><span>Primary Trend &amp; MAs (10/20 VWMA; 50/100/200 SMA)</span><span class="rubric-weight">30%</span></li>
+            <li><span>Unified Relative Strength (Subsector &amp; TSX)</span><span class="rubric-weight">25%</span></li>
+            <li><span>Overhead Supply, 3+ Month Rectangles &amp; Bases</span><span class="rubric-weight">15%</span></li>
+            <li><span>Volume &amp; 4-Color Bar Regime</span><span class="rubric-weight">15%</span></li>
+            <li><span>Momentum &amp; Coppock Curve (WMA10 of ROC14+11)</span><span class="rubric-weight">15%</span></li>
+          </ul>
+        </div>
+        <div class="rubric-card">
+          <h3>4-Color Volume Bar Regime</h3>
+          <ul class="rubric-list">
+            <li><span class="badge badge-vol-green">Green Bar</span><span>Close Up, Vol Up / Above Avg (Accumulation)</span></li>
+            <li><span class="badge badge-vol-blue">Blue Bar</span><span>Close Up, Vol Down / Below Avg (Low-Conviction Drift)</span></li>
+            <li><span class="badge badge-vol-orange">Orange Bar</span><span>Close Down, Vol Down / Below Avg (Orderly Pullback)</span></li>
+            <li><span class="badge badge-vol-red">Red Bar</span><span>Close Down, Vol Up / Above Avg (Distribution)</span></li>
+          </ul>
+        </div>
+        <div class="rubric-card">
+          <h3>3+ Month (12+ Week) Rectangle Standard</h3>
+          <ul class="rubric-list">
+            <li><span>Minimum Box Duration</span><span class="rubric-weight">12+ Weeks</span></li>
+            <li><span>Parallel Touches Required</span><span class="rubric-weight">2+ Each Side</span></li>
+            <li><span>Inside Range Posture</span><span class="rubric-weight">Neutral Until Close</span></li>
+            <li><span>Breakout / Breakdown Trigger</span><span class="rubric-weight">Green / Red Friday Bar</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Standalone single-file HTML dashboard ready for GitHub Pages deployment via Antigravity. All report data is stored in <code>DASHBOARD_DATA</code> inside the script block for clean weekly updates.
+    </footer>
+  </main>
+
+  <script>
+    // =========================================================================
+    // WEEKLY REPORT DATA PAYLOAD — WEEK ENDING FRIDAY, DECEMBER 18, 2026
+    // =========================================================================
+    const DASHBOARD_DATA = {
+      meta: {
+        weekEnding: "Friday, December 18, 2026",
+        pricingNote: "CAD closes as of Friday, Dec 18 (or Thu, Dec 17 where delayed). Excludes delisted JWEL.TO.",
+        qsrNote: "Note on QSR.TO CAD price: TSX closed at CAD 111.89 on Dec 17; NYSE QSR rallied +1.44% to USD 78.69 on Friday, Dec 18 at USD/CAD 1.44325, implying ~CAD 113.57.",
+        nonRectanglesNote: "Explicit Non-Rectangles (Filtered Out): PET.TO (CAD 25.45) broke out of a short 4-week box (CAD 21.50–23.50) inside a broader 12-month recovery—fails the 12+ week horizontal requirement. CCL-B.TO, WN.TO, DOL.TO, NWC.TO, and ATD.TO are in rising channels, while MRU.TO, PBH.TO, and DOO.TO are in 12-month falling channels rather than flat horizontal boxes."
+      },
+      benchmarks: [
+        { label: "S&P/TSX Composite", value: "34,779.31", detail: "+0.72% Fri", tone: "pos" },
+        { label: "XST.TO (Staples)", value: "YTD +8.87%", detail: "52W 61.12–71.49", tone: "pos" },
+        { label: "XMA.TO (Materials)", value: "CAD 39.45", detail: "3M -19.09% | 12M -4.08%", tone: "neg" }
+      ],
+      verdicts: [
+        {
+          type: "default",
+          title: "Classic \"Weekly Buy / Daily Dip\" Digestion Across Compounders",
+          body: "The sharpest theme of the week is deep negative Daily-minus-Weekly (D - W) divergence among primary weekly leaders—specifically DOL.TO (-9.45), CCL-B.TO (-9.13), CTC-A.TO (-8.40), and L.TO (-7.20). All four remain structurally intact above their rising 100-day/50-week moving averages, but suffered 3- to 5-session profit-taking flushes below their 20/21-day averages. In weekly uptrends, these Orange-bar pullbacks represent mean-reversion buy zones rather than structural tops."
+        },
+        {
+          type: "standout",
+          title: "Two Clean Weekly Standouts: QSR.TO & ATZ.TO",
+          body: "QSR.TO (+7.35 Weekly, +0.50 WoW) confirmed a volume-backed Friday rebound (1.91x RVOL on NYSE) off its breakout shelf, while ATZ.TO (+6.80 Weekly, +1.40 WoW) reclaimed both its 20-day and 50-day SMAs on institutional buying following CIBC's Outperformer initiation (CAD 190 target)."
+        },
+        {
+          type: "warning",
+          title: "Breakdown & Capitulation Watch: EMP-A.TO, WFG.TO & GIL.TO",
+          body: "EMP-A.TO (-5.40 Weekly) remains damaged after pulling its profit outlook on Dec 10, though daily RSI14 hit an extreme 16 right on its 12-month lower trendline (CAD 44.10). WFG.TO (-2.98 Weekly) lost its CAD 90 autumn shelf, while GIL.TO (-8.33 Weekly) remains in structural distribution near 52-week lows following its FY26 guidance cut."
+        }
+      ],
+      stocks: [
+        { ticker: "NWC.TO", sector: "Staples", price: 62.43, weekly: 7.68, daily: 5.80, dw: -1.88, wow: 0.18, trend: 8.0, rs: 8.5, overhead: 7.0, volume: 7.0, volNote: "Green/Orange", volColor: "green", momentum: 7.0, momNote: "Coppock +", call: "Buy", s1: "59.85 (21d) / 59.45", s2: "54.55 (100d SMA)", r1: "62.95", r2: "66.64 (52W High)" },
+        { ticker: "QSR.TO", sector: "Discretionary", price: 113.57, weekly: 7.35, daily: 5.60, dw: -1.75, wow: 0.50, trend: 7.5, rs: 7.5, overhead: 7.5, volume: 7.5, volNote: "Green 1.9x RVOL", volColor: "green", momentum: 6.5, momNote: "Coppock +", call: "Buy", s1: "110.50–111.50 (Breakout)", s2: "106.05 (61.8% Fib) / 102.80", r1: "116.52 (52W High)", r2: "121.00–123.50 (Measured Move)" },
+        { ticker: "DOL.TO", sector: "Discretionary", price: 218.75, weekly: 7.25, daily: -2.20, dw: -9.45, wow: -0.65, trend: 8.0, rs: 8.0, overhead: 7.0, volume: 5.5, volNote: "Orange Pullback", volColor: "orange", momentum: 6.5, momNote: "Coppock +", call: "Buy", s1: "214.00–215.50", s2: "198.00 / 170.40", r1: "224.50", r2: "232.89 (52W High)" },
+        { ticker: "WN.TO", sector: "Staples", price: 115.23, weekly: 6.83, daily: 3.20, dw: -3.63, wow: -0.57, trend: 7.5, rs: 7.5, overhead: 6.5, volume: 5.5, volNote: "Orange Pullback", volColor: "orange", momentum: 6.0, momNote: "Coppock Rising", call: "Buy", s1: "114.50–115.20", s2: "106.30 (100d) / 102.15", r1: "117.15 (21d MA)", r2: "120.97 (52W High)" },
+        { ticker: "ATZ.TO", sector: "Discretionary", price: 158.00, weekly: 6.80, daily: 6.20, dw: -0.60, wow: 1.40, trend: 7.0, rs: 8.0, overhead: 5.5, volume: 6.5, volNote: "Green Rebound", volColor: "green", momentum: 6.0, momNote: "Coppock Turning", call: "Buy", s1: "151.80 (20d) / 150.65 (50d)", s2: "139.85 (200d SMA)", r1: "161.00", r2: "174.52 (52W High)" },
+        { ticker: "CCL-B.TO", sector: "Materials", price: 101.99, weekly: 6.33, daily: -2.80, dw: -9.13, wow: -0.87, trend: 6.5, rs: 8.5, overhead: 6.0, volume: 4.0, volNote: "Orange Pullback", volColor: "orange", momentum: 5.0, momNote: "Coppock +", call: "Buy", s1: "101.50 (Short Floor)", s2: "97.20 (100d) / 90.85", r1: "104.10–104.30 (21d MA)", r2: "107.72 (52W High)" },
+        { ticker: "L.TO", sector: "Staples", price: 68.32, weekly: 5.60, daily: -1.60, dw: -7.20, wow: -1.20, trend: 6.5, rs: 6.5, overhead: 5.0, volume: 4.0, volNote: "Orange/Red Dip", volColor: "orange", momentum: 4.5, momNote: "Coppock Flattening", call: "Buy", s1: "66.00 (100d SMA)", s2: "62.50 / 58.84 (52W Low)", r1: "70.95 (21d MA)", r2: "73.62 (52W High)" },
+        { ticker: "CTC-A.TO", sector: "Discretionary", price: 206.61, weekly: 5.00, daily: -3.40, dw: -8.40, wow: -2.10, trend: 6.0, rs: 6.5, overhead: 4.5, volume: 2.0, volNote: "Red Weekly Dip", volColor: "red", momentum: 4.0, momNote: "Coppock Positive", call: "Buy", s1: "205.15 (61.8% Fib)", s2: "197.65 (50% Fib) / 190.10", r1: "214.60 / 217.35", r2: "229.50 (52W High)" },
+        { ticker: "ATD.TO", sector: "Staples", price: 83.77, weekly: 4.48, daily: 1.30, dw: -3.18, wow: -0.42, trend: 5.0, rs: 5.0, overhead: 3.5, volume: 4.0, volNote: "Orange Pullback", volColor: "orange", momentum: 4.0, momNote: "Coppock Split", call: "Hold", s1: "82.00–83.00", s2: "78.70 (12M Channel Floor)", r1: "87.90 (Post-Earnings Shelf)", r2: "95.15 (52W High)" },
+        { ticker: "PET.TO", sector: "Discretionary", price: 25.45, weekly: 4.38, daily: 7.40, dw: 3.02, wow: 1.28, trend: 3.5, rs: 5.5, overhead: 1.5, volume: 6.0, volNote: "Green Surge", volColor: "green", momentum: 5.5, momNote: "Coppock Hooking", call: "Hold", s1: "24.70 / 23.75 (18d MA)", s2: "22.65 (40d) / 21.97", r1: "26.06 (13W High)", r2: "27.05 / 30.11 (52W High)" },
+        { ticker: "SAP.TO", sector: "Staples", price: 44.12, weekly: 4.10, daily: -2.50, dw: -6.60, wow: -1.10, trend: 5.0, rs: 5.0, overhead: 3.0, volume: 3.0, volNote: "Orange/Red", volColor: "orange", momentum: 3.0, momNote: "Coppock Flat", call: "Hold", s1: "41.65 (100d SMA)", s2: "38.00 (12M Box Floor)", r1: "44.85 (21d MA)", r2: "46.37–46.41 (Box Ceiling)" },
+        { ticker: "MFI.TO", sector: "Staples", price: 28.23, weekly: 3.45, daily: 1.10, dw: -2.35, wow: -0.70, trend: 4.0, rs: 4.5, overhead: 2.5, volume: 2.0, volNote: "Red Rejection", volColor: "red", momentum: 3.0, momNote: "Coppock Positive", call: "Hold", s1: "27.10 (100d SMA)", s2: "24.50 (12M Box Floor)", r1: "29.05–29.50 (Supply Shelf)", r2: "31.65–31.87 (Box Ceiling)" },
+        { ticker: "LNR.TO", sector: "Discretionary", price: 87.70, weekly: 0.28, daily: -1.90, dw: -2.18, wow: -0.82, trend: 1.5, rs: 0.5, overhead: -1.5, volume: -1.0, volNote: "Orange Fade", volColor: "orange", momentum: 0.5, momNote: "Coppock Split", call: "Hold", s1: "84.35", s2: "81.65 (12M Channel Floor)", r1: "91.50", r2: "95.00 / 110.58 (52W High)" },
+        { ticker: "PBH.TO", sector: "Staples", price: 80.13, weekly: -0.03, daily: 2.40, dw: 2.43, wow: 0.57, trend: 0.5, rs: -1.0, overhead: -2.0, volume: 1.5, volNote: "Green/Blue Lift", volColor: "blue", momentum: 1.0, momNote: "Coppock Turning", call: "Hold", s1: "78.15 (100d SMA)", s2: "74.50 / 69.10 (52W Low)", r1: "84.85 (12M Channel Top)", r2: "92.00 / 106.79 (52W High)" },
+        { ticker: "MG.TO", sector: "Discretionary", price: 86.26, weekly: -0.73, daily: -2.60, dw: -1.87, wow: -1.93, trend: 0.5, rs: -0.5, overhead: -1.5, volume: -2.5, volNote: "Red Wk / Blue Fri", volColor: "red", momentum: -1.0, momNote: "Coppock Rolling", call: "Hold", s1: "85.05 (50% Fib) / 83.00", s2: "81.30 (38.2% Fib) / 69.03", r1: "88.85 (61.8% Fib)", r2: "94.40 / 101.10 (52W High)" },
+        { ticker: "MRU.TO", sector: "Staples", price: 92.37, weekly: -1.55, daily: -0.50, dw: 1.05, wow: -0.75, trend: -1.0, rs: -2.0, overhead: -2.0, volume: -1.5, volNote: "Orange/Red", volColor: "red", momentum: -1.5, momNote: "Coppock Negative", call: "Avoid", s1: "92.00 (Short-Term Floor)", s2: "86.63 (52W Low)", r1: "93.90 / 96.95 (MAs)", r2: "101.62 (52W High)" },
+        { ticker: "DOO.TO", sector: "Discretionary", price: 83.75, weekly: -2.20, daily: -0.70, dw: 1.50, wow: 0.40, trend: -2.0, rs: -2.5, overhead: -3.0, volume: -1.0, volNote: "Blue/Orange", volColor: "blue", momentum: -2.5, momNote: "Coppock Negative", call: "Avoid", s1: "80.50", s2: "75.00 / 67.11 (52W Low)", r1: "88.00", r2: "91.85 (12M Channel Top)" },
+        { ticker: "WFG.TO", sector: "Materials", price: 86.88, weekly: -2.98, daily: -4.20, dw: -1.22, wow: -1.58, trend: -3.5, rs: -2.0, overhead: -3.5, volume: -3.0, volNote: "Red Breakdown", volColor: "red", momentum: -3.0, momNote: "Coppock Falling", call: "Avoid", s1: "84.00", s2: "80.38 (52W Range Floor)", r1: "90.00 (Broken Box Floor)", r2: "98.00 / 105.25 (52W High)" },
+        { ticker: "SJ.TO", sector: "Materials", price: 65.20, weekly: -4.15, daily: -1.90, dw: 2.25, wow: -0.55, trend: -4.5, rs: -4.0, overhead: -5.0, volume: -3.0, volNote: "Orange/Red", volColor: "red", momentum: -4.0, momNote: "Coppock Negative", call: "Avoid", s1: "60.40 (Box Floor)", s2: "58.37 (52W Low)", r1: "68.50 (Box Ceiling)", r2: "74.00 / 101.31 (52W High)" },
+        { ticker: "EMP-A.TO", sector: "Staples", price: 44.21, weekly: -5.40, daily: -3.20, dw: 2.20, wow: -1.60, trend: -5.5, rs: -6.0, overhead: -5.0, volume: -4.5, volNote: "Red to Orange", volColor: "red", momentum: -5.5, momNote: "Coppock Falling", call: "Avoid", s1: "44.10 / 43.30", s2: "42.65 (52W Low)", r1: "44.90 (Short MA)", r2: "49.00–49.25 (100d MA)" },
+        { ticker: "GIL.TO", sector: "Discretionary", price: 47.99, weekly: -8.33, daily: -6.50, dw: 1.83, wow: -0.23, trend: -8.5, rs: -9.0, overhead: -8.5, volume: -7.5, volNote: "Red Distribution", volColor: "red", momentum: -7.5, momNote: "Coppock Deep -", call: "Avoid", s1: "43.69 (52W Low)", s2: "40.00 (Psych Support)", r1: "52.00", r2: "58.00 / 100.44 (52W High)" }
+      ],
+      rectangles: [
+        {
+          ticker: "QSR.TO",
+          classification: "Confirmed Multi-Month Base Breakout & Retest",
+          boundaries: "Support: 98.40–102.50 / Breakout Shelf: 110.50–111.50",
+          duration: "~6+ months",
+          posture: "Cleared multi-month resistance in early December (52W high 116.52). Successfully defended the breakout shelf this week and pushed higher on 1.91x RVOL Friday. Measured move targets CAD 121.00–123.50 while CAD 110.50 holds on weekly closes."
+        },
+        {
+          ticker: "SAP.TO",
+          classification: "Active 12-Month Horizontal Rectangle",
+          boundaries: "Support: 38.00 / Resistance: 46.40 (Midpoint: 42.20)",
+          duration: "12 months",
+          posture: "Trading in the upper quartile (CAD 44.12) after failing just below the 46.40 ceiling (52W high 46.37). Neutral inside the box; a Green weekly close above CAD 46.45 unlocks a classical measured-move target of CAD 54.80."
+        },
+        {
+          ticker: "MFI.TO",
+          classification: "Active 12-Month Horizontal Rectangle",
+          boundaries: "Support: 24.50 / Resistance: 31.65 (Mid-Shelf: 29.50)",
+          duration: "12 months",
+          posture: "Rejected at its CAD 29.50 internal supply shelf on Dec 15 and pulled back to CAD 28.23. Remains range-bound; clearing CAD 29.50 opens a test of the 31.65–31.87 box ceiling (measured move above 31.87 targets CAD 38.80)."
+        },
+        {
+          ticker: "WFG.TO",
+          classification: "Active 12-Month Wide Horizontal Range (Autumn Box Breakdown)",
+          boundaries: "52W Box: 80.40–105.25 / Broken Autumn Box: 90.00–100.00",
+          duration: "12 months",
+          posture: "Broke below its narrower CAD 90–100 autumn consolidation to CAD 86.88, shifting posture into the lower half of the 12-month range. Downside focus now moves to the CAD 80.38–81.00 major range floor."
+        },
+        {
+          ticker: "SJ.TO",
+          classification: "Lower Post-Breakdown Sideways Box",
+          boundaries: "Support: 60.40 / Resistance: 68.50",
+          duration: "~3–4 months",
+          posture: "Coiling near the bottom of its 52W range (58.37–101.31). Neutral-to-bearish inside the box; a Red weekly close below CAD 60.40 projects a measured-move breakdown toward CAD 52.30, whereas reclaiming CAD 68.55 on a Green weekly bar is required to start base repair."
+        },
+        {
+          ticker: "EMP-A.TO",
+          classification: "Multi-Month Range Floor Test",
+          boundaries: "Support: 43.30–44.10 / Resistance: 51.95–53.60",
+          duration: "~6+ months",
+          posture: "Sitting directly on its lower range floor at CAD 44.21 following its Dec 10 earnings gap. A Red weekly close below CAD 42.65 (52W low) confirms a major structural breakdown (measured move ~CAD 34.00)."
+        }
+      ],
+      watchClosely: [
+        {
+          title: "Absolute RS Leaders",
+          badge: "Structural Outperformers",
+          badgeClass: "badge-buy",
+          items: [
+            { ticker: "CCL-B.TO (+6.33 W)", text: "Up +9.8% over 3M and +17.8% over 12M while its Materials benchmark (XMA.TO) plunged -19.1% over 3M—testing its short-term channel floor at CAD 101.99 (D - W -9.13), setting up a high-reward mean-reversion entry if CAD 101.50 holds." },
+            { ticker: "NWC.TO (+7.68 W)", text: "Top-ranked overall at +19.2% (3M) and +25.9% (12M); quietly absorbed 7 of 10 red daily sessions while staying +8.2% above its Dec 3 signal, with rising volume returning on Thursday." },
+            { ticker: "QSR.TO (+7.35 W)", text: "Cleanest breakout-and-retest chart in the 21-stock universe, printing a 1.91x RVOL Green push on Friday (NYSE) to confirm buyers defending the multi-month breakout shelf." },
+            { ticker: "DOL.TO (+7.25 W) & WN.TO (+6.83 W)", text: "Both remain entrenched in rising 12-month channels; DOL.TO carries the widest negative D - W spread (-9.45) in the coverage list—watch for a daily reversal candle above CAD 215–218 to add to the weekly uptrend." }
+          ]
+        },
+        {
+          title: "RS Movers & Inflections",
+          badge: "Accelerating / Turning",
+          badgeClass: "badge-hold",
+          items: [
+            { ticker: "ATZ.TO (+6.80 W, +1.40 WoW)", text: "Biggest weekly score gainer; surged back to CAD 158.00 to reclaim both its 20-day (151.79) and 50-day (150.66) SMAs after CIBC initiated at Outperformer (CAD 190 target)." },
+            { ticker: "PET.TO (+4.38 W, +1.28 WoW)", text: "Strongest daily momentum score (+7.40) and positive D - W (+3.02) as it presses toward its 13-week high (CAD 26.06), but daily RSI is approaching 70—favor pullbacks to CAD 23.75–24.50 over chasing." },
+            { ticker: "PBH.TO (-0.03 W, +0.57 WoW)", text: "Reclaimed its 100-day SMA (CAD 78.15) with a positive D - W (+2.43); needs a weekly close above its 12-month falling channel ceiling at CAD 84.86 to graduate from tactical bounce to weekly Buy." }
+          ]
+        },
+        {
+          title: "Technical Warnings & Extremes",
+          badge: "Risk & Capitulation",
+          badgeClass: "badge-avoid",
+          items: [
+            { ticker: "EMP-A.TO (-5.40 W)", text: "Daily RSI14 hit an extreme 16 directly on its 12-month lower trendline (CAD 44.10) after pulling profit guidance on Dec 10—do not catch the falling knife until a weekly base forms, as losing CAD 42.65 opens major downside." },
+            { ticker: "CTC-A.TO (+5.00 W, -2.10 WoW)", text: "Steepest weekly score drop after a -6.0% 5-day air pocket off its Dec 7 high (CAD 229.50) straight down to its 61.8% Fib retracement at CAD 205.15—must hold CAD 205 on a Friday close to avoid a deeper slide to CAD 197.65." },
+            { ticker: "MG.TO (-0.73 W, -1.93 WoW)", text: "Dropped -7.56% over 5 days; Friday's +1.49% bounce to CAD 86.26 came on weak volume (596K vs. 1.08M avg = Blue bar), signaling low institutional conviction." },
+            { ticker: "WFG.TO (-2.98 W) & GIL.TO (-8.33 W)", text: "WFG.TO broke below its CAD 90 autumn shelf toward its CAD 80.38 52-week floor; GIL.TO remains uninvestable technically (-48% YTD) with heavy distribution overhead." }
+          ]
+        }
+      ]
+    };
+
+    const state = {
+      search: "",
+      sector: "ALL",
+      call: "ALL",
+      dipOnly: false,
+      sortKey: "weekly",
+      sortDir: "desc",
+      srSearch: "",
+      srSector: "ALL"
+    };
+
+    const fmtSigned = (v, d = 2) => `${v > 0 ? "+" : ""}${v.toFixed(d)}`;
+    const scoreClass = (v) => (v >= 2 ? "pos" : v <= -1 ? "neg" : "neu");
+
+    function renderTopAndKPIs() {
+      document.getElementById("page-meta").textContent =
+        `Week Ending ${DASHBOARD_DATA.meta.weekEnding}  ·  Consumer Staples (9) · Consumer Discretionary (9) · Materials (3)`;
+      document.getElementById("pricing-note").textContent = DASHBOARD_DATA.meta.pricingNote;
+      document.getElementById("scorecard-footnote").textContent = DASHBOARD_DATA.meta.qsrNote;
+      document.getElementById("rect-footnote").textContent = DASHBOARD_DATA.meta.nonRectanglesNote;
+
+      document.getElementById("benchmark-items").innerHTML = DASHBOARD_DATA.benchmarks.map(b => `
+        <div class="benchmark-item">
+          <span class="benchmark-label">${b.label}</span>
+          <span class="benchmark-val">${b.value}</span>
+          <span class="${b.tone}" style="font-size:12px; font-weight:600;">(${b.detail})</span>
+        </div>
+      `).join("");
+
+      const rows = DASHBOARD_DATA.stocks;
+      const buys = rows.filter(r => r.call === "Buy").length;
+      const holds = rows.filter(r => r.call === "Hold").length;
+      const avoids = rows.filter(r => r.call === "Avoid").length;
+      const leader = [...rows].sort((a, b) => b.weekly - a.weekly)[0];
+      const topWoW = [...rows].sort((a, b) => b.wow - a.wow)[0];
+      const worstWoW = [...rows].sort((a, b) => a.wow - b.wow)[0];
+      const steepestDip = [...rows].filter(r => r.call === "Buy").sort((a, b) => a.dw - b.dw)[0];
+
+      const kpis = [
+        { label: "Technical Call Split", value: `${buys}B / ${holds}H / ${avoids}A`, sub: `${rows.length} active TSX constituents` },
+        { label: "Weekly Leader", value: leader.ticker, sub: `Weekly ${fmtSigned(leader.weekly)} · Daily ${fmtSigned(leader.daily)}` },
+        { label: "Top WoW Gainer", value: topWoW.ticker, sub: `${fmtSigned(topWoW.wow)} WoW to ${fmtSigned(topWoW.weekly)} (${topWoW.call})` },
+        { label: "Steepest WoW Drop", value: worstWoW.ticker, sub: `${fmtSigned(worstWoW.wow)} WoW to ${fmtSigned(worstWoW.weekly)} (${worstWoW.call})` },
+        { label: "Widest Buy / Daily Dip", value: steepestDip.ticker, sub: `D - W ${fmtSigned(steepestDip.dw)} (W ${fmtSigned(steepestDip.weekly)} / D ${fmtSigned(steepestDip.daily)})` }
+      ];
+
+      document.getElementById("kpi-grid").innerHTML = kpis.map(k => `
+        <div class="kpi-card">
+          <div class="kpi-label">${k.label}</div>
+          <div class="kpi-value">${k.value}</div>
+          <div class="kpi-sub">${k.sub}</div>
+        </div>
+      `).join("");
+    }
+
+    function renderVerdicts() {
+      document.getElementById("verdict-grid").innerHTML = DASHBOARD_DATA.verdicts.map(v => `
+        <div class="verdict-card ${v.type === "standout" ? "standout" : v.type === "warning" ? "warning" : ""}">
+          <h3>${v.title}</h3>
+          <p>${v.body}</p>
+        </div>
+      `).join("");
+    }
+
+    function renderScorecard() {
+      let rows = DASHBOARD_DATA.stocks.filter(r => {
+        if (state.sector !== "ALL" && r.sector !== state.sector) return false;
+        if (state.call !== "ALL" && r.call !== state.call) return false;
+        if (state.dipOnly && !(r.call === "Buy" && r.dw <= -5.0)) return false;
+        if (state.search && !r.ticker.toLowerCase().includes(state.search.toLowerCase())) return false;
+        return true;
+      });
+
+      const dir = state.sortDir === "asc" ? 1 : -1;
+      rows.sort((a, b) => {
+        const av = a[state.sortKey];
+        const bv = b[state.sortKey];
+        if (typeof av === "string") return av.localeCompare(bv) * dir;
+        return (av - bv) * dir;
+      });
+
+      document.querySelectorAll("#scorecard thead th.sortable").forEach(th => {
+        const span = th.querySelector(".sort-indicator");
+        span.textContent = th.dataset.key === state.sortKey ? (state.sortDir === "asc" ? "▲" : "▼") : "";
+      });
+
+      const tbody = document.getElementById("scorecard-tbody");
+      if (!rows.length) {
+        tbody.innerHTML = `<tr><td colspan="12" style="text-align:center; padding:24px; color:var(--text-muted);">No matching constituents for current filters.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = rows.map(r => {
+        const pct = Math.min(100, Math.max(4, ((r.weekly + 10) / 20) * 100));
+        const barColor = r.call === "Buy" ? "var(--buy-bar)" : r.call === "Hold" ? "var(--hold-bar)" : "var(--avoid-bar)";
+        const callClass = r.call === "Buy" ? "badge-buy" : r.call === "Hold" ? "badge-hold" : "badge-avoid";
+        const wowClass = r.wow > 0 ? "delta-up" : r.wow < 0 ? "delta-down" : "delta-flat";
+        const dwClass = r.dw <= -5.0 ? "div-deep-neg" : r.dw >= 1.5 ? "div-pos" : "div-mild";
+        const volBadge = `badge-vol-${r.volColor}`;
+
+        return `
+          <tr>
+            <td>
+              <div class="ticker-cell">
+                <span class="ticker-symbol">${r.ticker}</span>
+                <span class="ticker-sector">${r.sector}</span>
+              </div>
+            </td>
+            <td class="num mono" style="font-weight:600;">$${r.price.toFixed(2)}</td>
+            <td class="num">
+              <div class="score-cell">
+                <div class="score-bar-track">
+                  <div class="score-bar-fill" style="width:${pct}%; background:${barColor};"></div>
+                </div>
+                <span class="score-val ${scoreClass(r.weekly)}">${fmtSigned(r.weekly, 2)}</span>
+              </div>
+            </td>
+            <td class="num mono ${scoreClass(r.daily)}" style="font-weight:600;">${fmtSigned(r.daily, 2)}</td>
+            <td class="num"><span class="div-pill ${dwClass}">${fmtSigned(r.dw, 2)}</span></td>
+            <td class="num"><span class="delta-pill ${wowClass}">${fmtSigned(r.wow, 2)}</span></td>
+            <td class="num mono ${scoreClass(r.trend)}" style="font-weight:600;">${fmtSigned(r.trend, 1)}</td>
+            <td class="num mono ${scoreClass(r.rs)}">${fmtSigned(r.rs, 1)}</td>
+            <td class="num mono ${scoreClass(r.overhead)}">${fmtSigned(r.overhead, 1)}</td>
+            <td><span class="badge ${volBadge}">${fmtSigned(r.volume, 1)} · ${r.volNote}</span></td>
+            <td>
+              <span class="mono ${scoreClass(r.momentum)}" style="font-weight:600;">${fmtSigned(r.momentum, 1)}</span>
+              <span class="subnote">${r.momNote}</span>
+            </td>
+            <td><span class="badge ${callClass}">${r.call}</span></td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function renderRectangles() {
+      document.getElementById("rect-tbody").innerHTML = DASHBOARD_DATA.rectangles.map(r => `
+        <tr>
+          <td><span class="ticker-symbol">${r.ticker}</span></td>
+          <td><span class="badge badge-pattern">${r.classification}</span></td>
+          <td class="mono" style="white-space:normal;">${r.boundaries}</td>
+          <td class="mono">${r.duration}</td>
+          <td>${r.posture}</td>
+        </tr>
+      `).join("");
+    }
+
+    function renderSRLadder() {
+      const rows = DASHBOARD_DATA.stocks.filter(r => {
+        if (state.srSector !== "ALL" && r.sector !== state.srSector) return false;
+        if (state.srSearch && !r.ticker.toLowerCase().includes(state.srSearch.toLowerCase())) return false;
+        return true;
+      });
+
+      const tbody = document.getElementById("sr-tbody");
+      if (!rows.length) {
+        tbody.innerHTML = `<tr><td colspan="7" style="text-align:center; padding:22px; color:var(--text-muted);">No matching tickers.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = rows.map(r => {
+        const callClass = r.call === "Buy" ? "badge-buy" : r.call === "Hold" ? "badge-hold" : "badge-avoid";
+        return `
+          <tr>
+            <td>
+              <div class="ticker-cell">
+                <span class="ticker-symbol">${r.ticker}</span>
+                <span class="ticker-sector">${r.sector}</span>
+              </div>
+            </td>
+            <td class="num mono" style="font-weight:700;">$${r.price.toFixed(2)}</td>
+            <td class="mono" style="white-space:normal; color:var(--buy-text);">${r.s1}</td>
+            <td class="mono" style="white-space:normal;">${r.s2}</td>
+            <td class="mono" style="white-space:normal; color:var(--avoid-text);">${r.r1}</td>
+            <td class="mono" style="white-space:normal;">${r.r2}</td>
+            <td><span class="badge ${callClass}">${r.call}</span></td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function renderWatchClosely() {
+      document.getElementById("watch-grid").innerHTML = DASHBOARD_DATA.watchClosely.map(col => `
+        <div class="watch-col">
+          <div class="watch-col-header">
+            <h3>${col.title}</h3>
+            <span class="badge ${col.badgeClass}">${col.badge}</span>
+          </div>
+          <ul class="watch-list">
+            ${col.items.map(item => `
+              <li class="watch-item">
+                <strong>${item.ticker}:</strong> ${item.text}
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+      `).join("");
+    }
+
+    // Event Listeners
+    document.getElementById("search-input").addEventListener("input", e => {
+      state.search = e.target.value.trim();
+      renderScorecard();
+    });
+
+    document.getElementById("sector-filter").addEventListener("change", e => {
+      state.sector = e.target.value;
+      renderScorecard();
+    });
+
+    document.querySelectorAll("#call-pills .pill-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#call-pills .pill-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.call = btn.dataset.call;
+        renderScorecard();
+      });
+    });
+
+    document.getElementById("dip-toggle").addEventListener("click", e => {
+      state.dipOnly = !state.dipOnly;
+      e.target.classList.toggle("active", state.dipOnly);
+      renderScorecard();
+    });
+
+    document.querySelectorAll("#scorecard thead th.sortable").forEach(th => {
+      th.addEventListener("click", () => {
+        const key = th.dataset.key;
+        if (state.sortKey === key) {
+          state.sortDir = state.sortDir === "desc" ? "asc" : "desc";
+        } else {
+          state.sortKey = key;
+          state.sortDir = key === "ticker" || key === "call" ? "asc" : "desc";
+        }
+        renderScorecard();
+      });
+    });
+
+    document.getElementById("sr-search").addEventListener("input", e => {
+      state.srSearch = e.target.value.trim();
+      renderSRLadder();
+    });
+
+    document.getElementById("sr-sector").addEventListener("change", e => {
+      state.srSector = e.target.value;
+      renderSRLadder();
+    });
+
+    document.getElementById("theme-toggle").addEventListener("click", e => {
+      const root = document.documentElement;
+      const isDark = root.getAttribute("data-theme") === "dark";
+      root.setAttribute("data-theme", isDark ? "light" : "dark");
+      e.target.textContent = isDark ? "Dark Mode" : "Light Mode";
+    });
+
+    renderTopAndKPIs();
+    renderVerdicts();
+    renderScorecard();
+    renderRectangles();
+    renderSRLadder();
+    renderWatchClosely();
+  </script>
+</body>
+</html>

@@ -8,6 +8,7 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [TSX Combined Weekly & Daily Technical Dashboard — Dec 18, 2026](dashboards/tsx-combined-weekly-daily-technicals-2026-12-18.html) — **TSX Technicals** — 2026-12-18
 - [TSX Weekly Technical Analysis Dashboard](dashboards/tsx-weekly-technicals.html) — **TSX Technicals** — 2026-12-16
 - [U.S.–Canada Tariff Impact Analysis: MG, LNR, and DOO](reports/us-canada-tariff-impact-analysis-mg-lnr-doo.md) — **MG, LNR, DOO** — 2026-12-16
 - [Dollarama Inc. (TSX: DOL) — 3-1-3 Bull/Bear Investment Thesis (No DR, No Dossier)](reports/dollarama-dol-3-1-3-bull-bear-thesis-no-dr-no-dossier.md) — **DOL** — 2026-12-14
