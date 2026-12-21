@@ -8,6 +8,7 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [ESG Tear Sheet Assessment: Dollarama Inc. (DOL.TO)](ESG%20Tearsheet%20Update/dollarama-dol-esg-tearsheet.md) — **DOL.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Canada Packers Inc. (CPKR.TO)](ESG%20Tearsheet%20Update/canada-packers-cpkr-esg-tearsheet.md) — **CPKR.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Alimentation Couche-Tard Inc. (ATD.TO)](ESG%20Tearsheet%20Update/alimentation-couche-tard-atd-esg-tearsheet.md) — **ATD.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Premium Brands Holdings Corporation (PBH.TO)](ESG%20Tearsheet%20Update/premium-brands-pbh-esg-tearsheet.md) — **PBH.TO (ESG)** — 2026-12-21
