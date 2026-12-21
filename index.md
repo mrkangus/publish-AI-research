@@ -8,6 +8,7 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [ESG Tear Sheet Assessment: Loblaw Companies Limited (L.TO)](ESG%20Tearsheet%20Update/loblaw-l-esg-tearsheet.md) — **L.TO (ESG)** — 2026-12-21
 - [TSX Combined Weekly & Daily Technical Dashboard — Dec 18, 2026](dashboards/tsx-combined-weekly-daily-technicals-2026-12-18.html) — **TSX Technicals** — 2026-12-18
 - [TSX Weekly Technical Analysis Dashboard](dashboards/tsx-weekly-technicals.html) — **TSX Technicals** — 2026-12-16
 - [U.S.–Canada Tariff Impact Analysis: MG, LNR, and DOO](reports/us-canada-tariff-impact-analysis-mg-lnr-doo.md) — **MG, LNR, DOO** — 2026-12-16
