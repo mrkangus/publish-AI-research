@@ -8,6 +8,7 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [ESG Tear Sheet Assessment: Empire Company Limited (EMP.A.TO)](ESG%20Tearsheet%20Update/empire-emp-a-esg-tearsheet.md) — **EMP.A.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Metro Inc. (MRU.TO)](ESG%20Tearsheet%20Update/metro-mru-esg-tearsheet.md) — **MRU.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Loblaw Companies Limited (L.TO)](ESG%20Tearsheet%20Update/loblaw-l-esg-tearsheet.md) — **L.TO (ESG)** — 2026-12-21
 - [TSX Combined Weekly & Daily Technical Dashboard — Dec 18, 2026](dashboards/tsx-combined-weekly-daily-technicals-2026-12-18.html) — **TSX Technicals** — 2026-12-18
