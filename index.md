@@ -8,6 +8,7 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [ESG Tear Sheet Assessment: Premium Brands Holdings Corporation (PBH.TO)](ESG%20Tearsheet%20Update/premium-brands-pbh-esg-tearsheet.md) — **PBH.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Maple Leaf Foods Inc. (MFI.TO)](ESG%20Tearsheet%20Update/maple-leaf-foods-mfi-esg-tearsheet.md) — **MFI.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Saputo Inc. (SAP.TO)](ESG%20Tearsheet%20Update/saputo-sap-esg-tearsheet.md) — **SAP.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Empire Company Limited (EMP.A.TO)](ESG%20Tearsheet%20Update/empire-emp-a-esg-tearsheet.md) — **EMP.A.TO (ESG)** — 2026-12-21
