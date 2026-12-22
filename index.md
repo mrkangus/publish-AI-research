@@ -8,6 +8,7 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [ESG Tear Sheet Assessment: CCL Industries Inc. (CCL.B.TO / CCL.A.TO)](ESG%20Tearsheet%20Update/ccl-industries-ccl-esg-tearsheet.md) — **CCL.B.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Leon's Furniture Limited (LNF.TO)](ESG%20Tearsheet%20Update/leons-furniture-lnf-esg-tearsheet.md) — **LNF.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Magna International Inc. (MG.TO / NYSE: MGA)](ESG%20Tearsheet%20Update/magna-international-mg-esg-tearsheet.md) — **MG.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Canadian Tire Corporation, Limited (CTC.A.TO / CTC.TO)](ESG%20Tearsheet%20Update/canadian-tire-ctc-esg-tearsheet.md) — **CTC.A.TO (ESG)** — 2026-12-21
