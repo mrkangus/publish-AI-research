@@ -8,6 +8,7 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [Canadian Consumer Coverage — Executive Compensation, Alignment & Peer Group Audit (Year-End 2026)](ESG%20Tearsheet%20Update/canadian-consumer-executive-compensation-audit-2026.md) — **Consumer Exec Comp (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Restaurant Brands International Inc. (QSR.TO)](ESG%20Tearsheet%20Update/restaurant-brands-international-qsr-esg-tearsheet.md) — **QSR.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Pet Valu Holdings Ltd. (PET.TO)](ESG%20Tearsheet%20Update/pet-valu-pet-esg-tearsheet.md) — **PET.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Dollarama Inc. (DOL.TO)](ESG%20Tearsheet%20Update/dollarama-dol-esg-tearsheet.md) — **DOL.TO (ESG)** — 2026-12-21
