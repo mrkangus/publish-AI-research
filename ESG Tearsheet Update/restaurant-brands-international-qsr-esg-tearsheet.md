@@ -1,36 +1,43 @@
-# ESG Tear Sheet Assessment: Restaurant Brands International Inc. (QSR.TO)
+# ESG Tear Sheet Assessment: Restaurant Brands International Inc. (QSR.TO / NYSE: QSR)
 
-- **Sector:** Consumer Discretionary (Restaurants — Quick Service)
+- **Sector:** Consumer Discretionary (Restaurants — Global Multi-Brand Quick Service)
 - **Assessment Date:** December 2026
 - **Frameworks Considered:** MSCI ESG, Sustainalytics, Bloomberg ESG
 
 ---
 
 ## Environment
-MSCI Restaurants Pillar Weight: Material due to upstream beef, packaging, and deforestation exposure
+Material weight under MSCI Restaurants due to upstream beef emissions, single-use packaging mandates, and agricultural deforestation exposure across 33,401 system restaurants (USD 46.76B FY25 system-wide sales).
 
 ### Carbon Emissions & Product Carbon Footprint
 - **Inventory & Beef Concentration:** 2025 total market-based GHG inventory was 29.33M tCO2e (-2.4% vs. 2022 baseline; +5.2% vs. 2023). Scope 3 represents 98.3% (28.82M tCO2e) of total emissions, with beef accounting for ~46% of total emissions (58% of Purchased Goods & Services).
-- **Rising Scope 1 & Temporary Holdings:** Scope 1 emissions in the long-term portfolio rose 24.1% vs. 2022 due to expanded company-owned stores. Temporarily held restaurants (Carrols Burger King U.S., BK China, Popeyes China, Firehouse Subs Brazil) added 200,068 tCO2e Scope 1 and 243,888 tCO2e Scope 2 uncovered by RBI's Renewable Energy Credits. Refranchising acquired Carrols restaurants and sunsetting the Restaurant Holdings segment by year-end 2027 (alongside the November 2025 CPE joint venture for BK China) is expected to structurally reduce direct Scope 1 & 2 exposure.
+- **Rising Scope 1 & Temporary Restaurant Holdings Footprint:** Scope 1 emissions in the long-term portfolio rose 24.1% vs. 2022 due to expanded company-owned stores. Temporarily held restaurants in Restaurant Holdings (Carrols Burger King U.S., Popeyes China, Firehouse Subs Brazil) added 200,068 tCO2e Scope 1 and 243,888 tCO2e Scope 2 uncovered by RBI's Renewable Energy Credits. Management plans to complete Carrols refranchising and sunset the Restaurant Holdings segment by year-end 2027 (returning RBI to ~99% franchised), which will structurally reduce direct Scope 1 & 2 emissions.
 - **SBTi Target Reassessment:** Approaching the five-year mark on its 2021 SBTi targets (-50% absolute Scope 1 & 2; -50% Scope 3 intensity by 2030 vs. 2019), RBI disclosed it is reassessing its emissions reduction approach and did not publish updated per-tonne/per-restaurant Scope 3 intensity figures against the 2019 baseline—a scoring flag under MSCI v5.0.
 
 ### Packaging Material & Waste
 - **Missed 2025 Global PFAS Target:** Eliminated intentionally added PFAS in North American guest-facing packaging, but missed its 2025 global PFAS phase-out deadline (global transition remains ongoing).
+- **Tightening Regulatory Mandates (2026+):** Faces escalating compliance and franchisee cost pressure from the **EU Packaging and Packaging Waste Regulation (EU PPWR)** reuse mandates, Canadian federal single-use plastics bans, and provincial Extended Producer Responsibility (EPR) fees.
 - **Fiber Packaging Scale:** >95% of guest-facing fiber packaging is sourced from recycled or certified sources (up from 90% in 2024).
 
 ### Raw Materials Sourcing & Animal Welfare
 - **Palm Oil & Grazing:** >95% of palm oil is RSPO Mass Balance or better; Burger King/Cargill/NFWF sustainable grazing program surpassed 848,000 acres.
 - **Lagging Cage-Free Compliance:** Reached 40% global cage-free egg compliance by year-end 2025, creating ongoing activist and Sustainalytics supply-chain scrutiny.
+- **Commodity & Supply-Chain Exposure:** Tim Hortons' vertically integrated Canadian wholesale supply chain (coffee roasting, distribution centres, ~USD 4.25B FY25 segment revenue) exposes RBI directly to green-coffee agricultural volatility and sourcing traceability.
 
 ---
 
 ## Social
-MSCI Restaurants Pillar Weight: Primary driver alongside Governance
+Primary weight alongside Governance; 33,401 restaurants across 120+ countries.
 
-### Labour Management & Human Capital Development
-- **Franchise Model Oversight:** Operates >33,400 predominantly franchised restaurants across 120+ countries, limiting direct corporate control over store-level wages, scheduling, and working conditions. Refranchising Carrols stores by year-end 2027 reduces direct corporate store-level labor liability.
-- **Tim Hortons TFWP Controversy (Ongoing Brand/Political Risk — 2025–2026):** Franchisee reliance on Canada's Temporary Foreign Worker Program (LMIA low-wage stream) drew sustained political, media, and online backlash across 2025–2026 over wage-suppression and worker-vulnerability concerns. In May 2026, Tim Hortons launched a campaign to hire 10,000 local team members and stated lobbying for expanded TFWP access was no longer necessary, drawing criticism from migrant-worker advocates regarding low wages and abrupt policy shifts.
+### Opportunities in Nutrition & Health (Turned ON — Secular Demand & Regulatory Shift)
+- **GLP-1 & Dietary Demand Headwind:** Accelerating adoption of injectable and newly launched **2026 oral GLP-1 weight-loss pills** (following FDA approval of oral semaglutide and March 2026 international patent expirations) alongside consumer migration toward fast-casual and specialty cold beverages create long-term structural traffic and basket-size pressure on core burger and fried-chicken menus.
+- **Regulatory Marketing Restrictions:** Exposed to tightening nutrition-marketing mandates, including the **UK's January 2026 HFSS (High Fat, Salt, Sugar) advertising ban**.
+
+### Labour Management & Franchisee Ecosystem Health
+- **Franchisee Four-Wall Squeeze & 2027 Refinancing Wall:** Cumulative QSR cost inflation (+36% from 2019–2026) and softer U.S. traffic compressed store-level EBITDA across three of four home-market banners in 2025 (Burger King U.S. fell from USD 205K to USD 185K on +20% beef inflation; Tim Hortons Canada dipped from CAD 305K to CAD 295K). Franchisees face a **2027 debt refinancing wall** on 2021–2022 ZIRP-era loans, driving operator distress (e.g., TOMS King, Meridian, Sailormen; leveraged international master franchisees such as Groupe Bertrand at ~6x; and Tims China's December 14, 2026 strategic alternatives review).
+- **Tim Hortons TFWP Controversy (Ongoing Canada Brand/Political Risk — 2025–2026):** Franchisee reliance on Canada's Temporary Foreign Worker Program (LMIA low-wage stream) drew sustained political and media backlash across 2025–2026 (corroborated by Leger Marketing corporate reputation strain). In May 2026, Tim Hortons launched a campaign to hire 10,000 local team members and stated lobbying for expanded TFWP access was no longer necessary, drawing criticism from migrant-worker advocates regarding low wages and abrupt policy shifts.
 - **Wage-Suppression Class Action (Closed — Feb 2025):** A legacy proposed class action alleging a Tim Hortons wage-suppression conspiracy was dismissed by the B.C. Court of Appeal on February 14, 2025.
+- **Operational & Brand Execution Divergence:** Independent ACSI (June 2026) and Placer.ai (Oct 2026) panels corroborate Burger King U.S.'s operational turnaround (+8.4% Q3 2026 comps), but document severe operational erosion at **Popeyes U.S.** (seven straight negative comp quarters, 0.0% North American unit growth, and abrupt marketing turnover).
 
 ### Product Safety & Quality
 - **Audit Infrastructure:** Completed >88,000 independent global restaurant food-safety audits and >510,000 team-member food-safety training modules in 2025, with mandatory GFSI supplier certification and GAP produce standards.
@@ -45,18 +52,29 @@ MSCI Restaurants Pillar Weight: Primary driver alongside Governance
 ---
 
 ## Governance
-MSCI Restaurants Pillar Weight: Primary driver alongside Social
+Primary weight alongside Social; key focus areas are 3G Capital's remaining exchangeable-unit overhang, leverage/refinancing wall, Executive Chair structure, high realized executive pay, and Burger King Russia.
 
-### Ownership
-- **3G Capital Stake Reduction:** 3G Capital (3G Restaurant Brands Holdings LP) remains the largest shareholder via exchangeable partnership units, though steady selldowns and cash repurchases (including November 2025 and August 2026 exchanges) reduced its stake to 21.3% as of August 2026 (down from ~32% historically). No dual-class super-voting wedge on common shares.
-- **Balance-Sheet Leverage:** Net leverage improved to 4.0x in Q3 2026 (down from 4.4x YoY) alongside an inaugural investment-grade senior secured notes offering in November 2026, though leverage remains higher than Consumer Staples peers.
+### Ownership & Capital Structure
+- **3G Capital Overhang & Partnership Structure:** Economic share count stands at ~457M diluted shares (348.60M common shares + 102.93M Class B exchangeable partnership units [TSX: QSP.UN]). 3G Capital (3G Restaurant Brands Holdings LP) remains the largest shareholder via exchangeable units, though steady selldowns/cash repurchases (including November 2025 and August 2026 exchanges) reduced its stake to **21.3%** as of August 2026 (down from ~32% historically). No dual-class super-voting wedge on common shares, though recurring 3G monetization windows remain a technical overhang.
+- **Leverage & USD 12.3B Debt Maturity Wall (2028–2030):** Q3 2026 headline Net Leverage improved to **4.0x** (down from 4.4x YoY), but adding USD 2.16B of operating lease liabilities lifts lease-adjusted leverage to **4.74x** (S&P BB+ corporate; Moody's Ba2 corporate / Ba1 1L). While RBI closed an inaugural USD 1.0B investment-grade-rated (first-lien secured) notes offering in November 2026 (6.00%/6.40%) to pay down Term Loan B, **92.5% of funded debt (USD 12.32B) matures in 2028–2030**—including USD 5.95B of 3.95% weighted-average coupon notes carrying an illustrative **USD 134M–USD 139M annual pre-tax interest cliff** if refinanced near current secured rates.
 
 ### Board
-- **Executive Chair:** Patrick Doyle serves as non-independent Executive Chair alongside CEO Josh Kobza, partially mitigated by Lead Independent Director Ali Hedayat.
-- **Independence Guardrails:** 9 of 10 director nominees are independent, with 100% independent board committees and annual majority voting.
+- **Executive Chair & 3G Representation:** **Patrick Doyle** serves as non-independent Executive Chair (joined Nov 2022) alongside CEO **Josh Kobza** (appointed Feb 2023), partially mitigated by Lead Independent Director **Ali Hedayat**. 9 of 10 director nominees are classified as independent (including 3G co-founder Alexandre Behring after 12 years of tenure), with 100% independent board committees and annual majority voting under the CBCA.
 
-### Pay
-- 94% of CEO target compensation (90% for NEOs) is tied to performance/equity, backed by a 12x base-salary CEO stock-ownership guideline and strict anti-hedging/pledging policies.
+### Pay (Executive Compensation, Alignment & Comparator Group Audit)
+- **Pay Quantum & Mix (2026 Proxy Statement, USD):**
+  - **CEO Joshua Kobza:** Total reported compensation was **USD 15,159,780 in FY2025** (USD 950,000 base salary; vs. USD 14.47M in 2024 and USD 28.97M in 2023; **94% at-risk / performance-based**). SEC Pay-vs-Performance disclosures report high mark-to-market **Compensation Actually Paid (CAP)** volatility (USD 77.21M in 2023, USD 28.12M in 2024, USD 18.06M in 2025).
+  - **Executive Chairman Patrick Doyle:** Invested USD 30M personally upon joining in Nov 2022 under a 5-year lockup, with a 100% PSU payout vesting threshold at USD 96/share.
+  - **Other NEOs:** CFO Sami Siddiqui (~USD 4.47M–USD 5.9M incl. special PSU awards); 90% average NEO target pay at-risk.
+  - **Say-on-Pay:** Strong historical support (~97.5% in 2025; 2026 AGM held June 3, 2026).
+- **Plan Design, Pay vs. Performance & Alignment Verdict — High-Leverage Design, Mixed Realized Alignment:**
+  - **Alignment positives:** Strong structural guardrails—12x base-salary CEO stock ownership guideline, **Bonus Swap** program (cash bonuses invested in RBI shares matched with time-vesting RSUs forfeited if shares are sold early), no single-trigger CoC, no hedging/pledging, no dividend payouts on unvested equity, and a 2025 shift from Adjusted EBITDA to **Adjusted Operating Income (AOI)** as the primary incentive metric.
+  - **Alignment watchpoints:** (1) High cumulative realized/CAP pay (USD 15M+ reported / USD 18M–USD 77M CAP) plus Executive Chair equity cost looks rich relative to QSR's 8.93% 12-year USD CAGR (trailing the S&P 500's 12.91%, though outperforming the TSX in CAD at 10.89%). (2) **May 22, 2026 Proxy Supplement** disclosed a drafting oversight in the Dividend Measurement Period for Kobza and Siddiqui's PSUs (later amended to match Doyle's Nov 2022 start date), alongside discretionary bonus adjustments tied to the BK China JV and special CFO PSU grants. (3) Executive Form 4 sales occurred near USD 77–USD 80 in December 2026.
+- **Comparator Group Appropriateness — Correct Business Model, Mega-Cap Skew:** Benchmarking against global U.S. QSR franchisors (McDonald's, Yum! Brands, Starbucks, Chipotle, Domino's) aligns with RBI's USD 46.8B system-wide sales across 120+ countries, though mega-caps like McDonald's and Starbucks carry substantially larger enterprise values and equity-grant budgets than RBI.
+
+### Accounting
+- **Non-GAAP vs. GAAP Divergence:** Management emphasizes 8%+ organic AOI growth, whereas 7-year GAAP operating income compounded at just **2.0% CAGR (2018–2025)**. FY2025 Adjusted Net Income (USD 1,687M) exceeded GAAP Net Income (USD 1,201M) by USD 389M pre-tax (driven by USD 261M Other operating expenses, USD 65M franchise agreement amortization, USD 37M RH/BK China transaction costs, and USD 14M restructuring). In Q3 2026, Tim Hortons' +4.3%–5.6% AOI growth benefited from a one-time **USD 11M U.S. CPG tariff refund**.
+- **Auditor:** KPMG LLP reappointed at the June 3, 2026 AGM.
 
 ### Business Ethics & Geopolitical Risk
 - **Burger King Russia Unresolved Exit (Open — Geopolitical & Sanctions Overhang):** Despite suspending corporate support in March 2022 and seeking to dispose of its minority stake, 800+ Burger King outlets remain open in Russia under a complex offshore joint venture linked to sanctioned Russian state bank VTB and ICU (re-registered in Kaliningrad in September 2025). Inability to force a rebrand or full exit maintains an active reputational and sanctions-compliance flag across European ESG funds and Sustainalytics.

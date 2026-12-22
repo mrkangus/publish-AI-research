@@ -14,7 +14,7 @@ Notes and research on consumer and materials equities. More coming soon.
 - [ESG Tear Sheet Assessment: Aritzia Inc. (ATZ.TO)](ESG%20Tearsheet%20Update/aritzia-atz-esg-tearsheet.md) — **ATZ.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Gildan Activewear Inc. (GIL.TO / NYSE: GIL)](ESG%20Tearsheet%20Update/gildan-activewear-gil-esg-tearsheet.md) — **GIL.TO (ESG)** — 2026-12-21
 - [Canadian Consumer Coverage — Executive Compensation, Alignment & Peer Group Audit (Year-End 2026)](ESG%20Tearsheet%20Update/canadian-consumer-executive-compensation-audit-2026.md) — **Consumer Exec Comp (ESG)** — 2026-12-21
-- [ESG Tear Sheet Assessment: Restaurant Brands International Inc. (QSR.TO)](ESG%20Tearsheet%20Update/restaurant-brands-international-qsr-esg-tearsheet.md) — **QSR.TO (ESG)** — 2026-12-21
+- [ESG Tear Sheet Assessment: Restaurant Brands International Inc. (QSR.TO / NYSE: QSR)](ESG%20Tearsheet%20Update/restaurant-brands-international-qsr-esg-tearsheet.md) — **QSR.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Pet Valu Holdings Ltd. (PET.TO)](ESG%20Tearsheet%20Update/pet-valu-pet-esg-tearsheet.md) — **PET.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Dollarama Inc. (DOL.TO)](ESG%20Tearsheet%20Update/dollarama-dol-esg-tearsheet.md) — **DOL.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Canada Packers Inc. (CPKR.TO)](ESG%20Tearsheet%20Update/canada-packers-cpkr-esg-tearsheet.md) — **CPKR.TO (ESG)** — 2026-12-21
