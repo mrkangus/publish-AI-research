@@ -8,6 +8,7 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [ESG Tear Sheet Assessment: Canadian Tire Corporation, Limited (CTC.A.TO / CTC.TO)](ESG%20Tearsheet%20Update/canadian-tire-ctc-esg-tearsheet.md) — **CTC.A.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Aritzia Inc. (ATZ.TO)](ESG%20Tearsheet%20Update/aritzia-atz-esg-tearsheet.md) — **ATZ.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Gildan Activewear Inc. (GIL.TO / NYSE: GIL)](ESG%20Tearsheet%20Update/gildan-activewear-gil-esg-tearsheet.md) — **GIL.TO (ESG)** — 2026-12-21
 - [Canadian Consumer Coverage — Executive Compensation, Alignment & Peer Group Audit (Year-End 2026)](ESG%20Tearsheet%20Update/canadian-consumer-executive-compensation-audit-2026.md) — **Consumer Exec Comp (ESG)** — 2026-12-21
