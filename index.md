@@ -8,6 +8,21 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [ESG Tear Sheet Copy-Paste Blocks: Magna International Inc. (MG.TO)](ESG%20Tearsheet%20Update/magna-international-mg-esg-copy-paste-blocks.md) — **MG.TO (ESG Copy-Paste)** — 2026-12-23
+- [ESG Tear Sheet Copy-Paste Blocks: Canadian Tire Corporation, Limited (CTC.A.TO)](ESG%20Tearsheet%20Update/canadian-tire-ctc-esg-copy-paste-blocks.md) — **CTC.A.TO (ESG Copy-Paste)** — 2026-12-23
+- [ESG Tear Sheet Copy-Paste Blocks: Aritzia Inc. (ATZ.TO)](ESG%20Tearsheet%20Update/aritzia-atz-esg-copy-paste-blocks.md) — **ATZ.TO (ESG Copy-Paste)** — 2026-12-23
+- [ESG Tear Sheet Copy-Paste Blocks: Gildan Activewear Inc. (GIL.TO)](ESG%20Tearsheet%20Update/gildan-activewear-gil-esg-copy-paste-blocks.md) — **GIL.TO (ESG Copy-Paste)** — 2026-12-23
+- [ESG Tear Sheet Copy-Paste Blocks: Pet Valu Holdings Ltd. (PET.TO)](ESG%20Tearsheet%20Update/pet-valu-pet-esg-copy-paste-blocks.md) — **PET.TO (ESG Copy-Paste)** — 2026-12-23
+- [ESG Tear Sheet Copy-Paste Blocks: Empire Company Limited (EMP.A.TO)](ESG%20Tearsheet%20Update/empire-emp-a-esg-copy-paste-blocks.md) — **EMP.A.TO (ESG Copy-Paste)** — 2026-12-23
+- [ESG Tear Sheet Copy-Paste Blocks: Alimentation Couche-Tard Inc. (ATD.TO)](ESG%20Tearsheet%20Update/alimentation-couche-tard-atd-esg-copy-paste-blocks.md) — **ATD.TO (ESG Copy-Paste)** — 2026-12-23
+- [ESG Tear Sheet Copy-Paste Blocks: West Fraser Timber Co. Ltd. (WFG.TO)](ESG%20Tearsheet%20Update/west-fraser-timber-wfg-esg-copy-paste-blocks.md) — **WFG.TO (ESG Copy-Paste)** — 2026-12-23
+- [ESG Tear Sheet Copy-Paste Blocks: Linamar Corporation (LNR.TO)](ESG%20Tearsheet%20Update/linamar-lnr-esg-copy-paste-blocks.md) — **LNR.TO (ESG Copy-Paste)** — 2026-12-23
+- [ESG Tear Sheet Copy-Paste Blocks: BRP Inc. (DOO.TO)](ESG%20Tearsheet%20Update/brp-doo-esg-copy-paste-blocks.md) — **DOO.TO (ESG Copy-Paste)** — 2026-12-23
+- [ESG Tear Sheet Copy-Paste Blocks: Stella-Jones Inc. (SJ.TO)](ESG%20Tearsheet%20Update/stella-jones-sj-esg-copy-paste-blocks.md) — **SJ.TO (ESG Copy-Paste)** — 2026-12-23
+- [ESG Tear Sheet Copy-Paste Blocks: CCL Industries Inc. (CCL.B.TO)](ESG%20Tearsheet%20Update/ccl-industries-ccl-esg-copy-paste-blocks.md) — **CCL.B.TO (ESG Copy-Paste)** — 2026-12-23
+- [ESG Tear Sheet Copy-Paste Blocks: Dollarama Inc. (DOL.TO)](ESG%20Tearsheet%20Update/dollarama-dol-esg-copy-paste-blocks.md) — **DOL.TO (ESG Copy-Paste)** — 2026-12-23
+- [ESG Tear Sheet Copy-Paste Blocks: Restaurant Brands International Inc. (QSR.TO)](ESG%20Tearsheet%20Update/restaurant-brands-international-qsr-esg-copy-paste-blocks.md) — **QSR.TO (ESG Copy-Paste)** — 2026-12-23
+- [ESG Tear Sheet Copy-Paste Blocks: Leon's Furniture Limited (LNF.TO)](ESG%20Tearsheet%20Update/leons-furniture-lnf-esg-copy-paste-blocks.md) — **LNF.TO (ESG Copy-Paste)** — 2026-12-23
 - [ESG Tear Sheet Copy-Paste Blocks: Loblaw Companies Limited (L.TO)](ESG%20Tearsheet%20Update/loblaw-l-esg-copy-paste-blocks.md) — **L.TO (ESG Copy-Paste)** — 2026-12-23
 - [ESG Tear Sheet Assessment: Linamar Corporation (LNR.TO)](ESG%20Tearsheet%20Update/linamar-lnr-esg-tearsheet.md) — **LNR.TO (ESG)** — 2026-12-22
 - [ESG Tear Sheet Assessment: West Fraser Timber Co. Ltd. (WFG.TO / NYSE: WFG)](ESG%20Tearsheet%20Update/west-fraser-timber-wfg-esg-tearsheet.md) — **WFG.TO (ESG)** — 2026-12-22
