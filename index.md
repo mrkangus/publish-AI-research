@@ -8,6 +8,7 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [ESG Tear Sheet Copy-Paste Blocks: Loblaw Companies Limited (L.TO)](ESG%20Tearsheet%20Update/loblaw-l-esg-copy-paste-blocks.md) — **L.TO (ESG Copy-Paste)** — 2026-12-23
 - [ESG Tear Sheet Assessment: Linamar Corporation (LNR.TO)](ESG%20Tearsheet%20Update/linamar-lnr-esg-tearsheet.md) — **LNR.TO (ESG)** — 2026-12-22
 - [ESG Tear Sheet Assessment: West Fraser Timber Co. Ltd. (WFG.TO / NYSE: WFG)](ESG%20Tearsheet%20Update/west-fraser-timber-wfg-esg-tearsheet.md) — **WFG.TO (ESG)** — 2026-12-22
 - [ESG Tear Sheet Assessment: BRP Inc. (DOO.TO / NASDAQ: DOO)](ESG%20Tearsheet%20Update/brp-doo-esg-tearsheet.md) — **DOO.TO (ESG)** — 2026-12-22
