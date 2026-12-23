@@ -8,6 +8,7 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [ESG Tear Sheet Copy-Paste Blocks: Canada Packers Inc. (CPKR.TO)](ESG%20Tearsheet%20Update/canada-packers-cpkr-esg-copy-paste-blocks.md) — **CPKR.TO (ESG Copy-Paste)** — 2026-12-23
 - [Project Briefing & AI Instructions: Canadian Equity ESG Tear Sheet System](ESG%20Tearsheet%20Update/esg-tearsheet-workflow-briefing.md) — **ESG Workflow** — 2026-12-23
 - [ESG Tear Sheet Copy-Paste Blocks: Premium Brands Holdings Corporation (PBH.TO)](ESG%20Tearsheet%20Update/premium-brands-pbh-esg-copy-paste-blocks.md) — **PBH.TO (ESG Copy-Paste)** — 2026-12-23
 - [ESG Tear Sheet Copy-Paste Blocks: Maple Leaf Foods Inc. (MFI.TO)](ESG%20Tearsheet%20Update/maple-leaf-foods-mfi-esg-copy-paste-blocks.md) — **MFI.TO (ESG Copy-Paste)** — 2026-12-23
