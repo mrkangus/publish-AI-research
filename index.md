@@ -8,6 +8,11 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [Project Briefing & AI Instructions: Canadian Equity ESG Tear Sheet System](ESG%20Tearsheet%20Update/esg-tearsheet-workflow-briefing.md) — **ESG Workflow** — 2026-12-23
+- [ESG Tear Sheet Copy-Paste Blocks: Premium Brands Holdings Corporation (PBH.TO)](ESG%20Tearsheet%20Update/premium-brands-pbh-esg-copy-paste-blocks.md) — **PBH.TO (ESG Copy-Paste)** — 2026-12-23
+- [ESG Tear Sheet Copy-Paste Blocks: Maple Leaf Foods Inc. (MFI.TO)](ESG%20Tearsheet%20Update/maple-leaf-foods-mfi-esg-copy-paste-blocks.md) — **MFI.TO (ESG Copy-Paste)** — 2026-12-23
+- [ESG Tear Sheet Copy-Paste Blocks: Saputo Inc. (SAP.TO)](ESG%20Tearsheet%20Update/saputo-sap-esg-copy-paste-blocks.md) — **SAP.TO (ESG Copy-Paste)** — 2026-12-23
+- [ESG Tear Sheet Copy-Paste Blocks: Metro Inc. (MRU.TO)](ESG%20Tearsheet%20Update/metro-mru-esg-copy-paste-blocks.md) — **MRU.TO (ESG Copy-Paste)** — 2026-12-23
 - [ESG Tear Sheet Copy-Paste Blocks: Magna International Inc. (MG.TO)](ESG%20Tearsheet%20Update/magna-international-mg-esg-copy-paste-blocks.md) — **MG.TO (ESG Copy-Paste)** — 2026-12-23
 - [ESG Tear Sheet Copy-Paste Blocks: Canadian Tire Corporation, Limited (CTC.A.TO)](ESG%20Tearsheet%20Update/canadian-tire-ctc-esg-copy-paste-blocks.md) — **CTC.A.TO (ESG Copy-Paste)** — 2026-12-23
 - [ESG Tear Sheet Copy-Paste Blocks: Aritzia Inc. (ATZ.TO)](ESG%20Tearsheet%20Update/aritzia-atz-esg-copy-paste-blocks.md) — **ATZ.TO (ESG Copy-Paste)** — 2026-12-23
