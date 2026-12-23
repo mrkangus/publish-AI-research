@@ -9,7 +9,8 @@
 ## Environment
 MSCI Specialty/Staples Retail Pillar Weight: ~15–20%
 
-### Carbon Emissions
+### Carbon Emissions & Cold-Chain / Logistics Vulnerability
+- **Inherent Business-Model Risk:** Operating ~863–882 stores across Canada and centralized distribution centres exposes Pet Valu to freight-fuel spikes, winter weather transit disruptions, and perishable/frozen raw-diet cold-chain spoilage risks.
 - Publishes annual ESG Reports and Data Indices (2024 ESG Report issued November 2025; 2025 ESG Data Index published).
 - **Target Lag:** Lags larger Canadian retail peers on formal SBTi-validated net-zero and Scope 3 reduction targets.
 - **Supply Chain Efficiency:** Completed a multi-year national distribution centre transformation, improving freight and distribution efficiency per unit across its store network.
@@ -23,15 +24,15 @@ MSCI Specialty/Staples Retail Pillar Weight: ~15–20%
 MSCI Specialty/Staples Retail Pillar Weight: ~45–52%
 
 ### Human Capital Development & Labour Management
-- Operates ~863–882 stores across Canada (Pet Valu, Bosley's, Paulmac's, Chico, Tisol), with >75% of the network franchised.
-- Decentralized franchise model limits direct corporate oversight over store-level labor practices and employee engagement; publishes annual BC Pay Transparency Reports.
+- **Inherent Business-Model Risk:** Operates ~863–882 stores across Canada (Pet Valu, Bosley's, Paulmac's, Chico, Tisol), with >75% of the network franchised.
+- Decentralized franchise model limits direct corporate oversight over store-level labor practices, wage compliance, and employee engagement; publishes annual BC Pay Transparency Reports.
 - Historical franchisor/franchisee tension illustrated by a 2011–2016 Ontario franchisee volume-rebate class action (ultimately dismissed by the Ontario Court of Appeal).
 
-### Privacy & Data Security
-- **Franchisee Data Split:** Under Pet Valu's privacy policy, franchisees independently control personal information collected at their stores outside the corporate Your Rewards loyalty program, widening the cybersecurity and privacy surface area.
+### Privacy & Data Security & DC / POS Cyber Chokepoint
+- **Inherent Business-Model Risk (Data Scale & Franchisee Split):** Controlling customer profiles across the corporate **Your Rewards** loyalty program, e-commerce delivery/payment data, and employee records creates PIPEDA/Quebec Law 25 breach exposure even without a prior incident. Under Pet Valu's privacy policy, franchisees independently control personal information collected at their stores outside the corporate loyalty program, widening the cybersecurity and privacy surface area. Simultaneously, a ransomware attack on Pet Valu's **national distribution centres** or POS checkout network could halt store replenishment and sales nationwide.
 
 ### Product Safety & Quality
-- **Proprietary Brand Concentration:** Private-label brands (Performatrin, Performatrin Ultra, Fresh 4 Life, Essentials) are core margin drivers manufactured by third-party co-manufacturers. A severe pet food contamination recall (e.g., salmonella, mycotoxins, undeclared ingredients) in a flagship proprietary brand carries direct brand-equity and litigation tail risk.
+- **Proprietary Brand Concentration:** Private-label brands (Performatrin, Performatrin Ultra, Fresh 4 Life, Essentials) are core margin drivers manufactured by third-party co-manufacturers. A severe pet food contamination recall (e.g., salmonella, mycotoxins, undeclared ingredients, or toxic additives) in a flagship proprietary brand carries direct brand-equity, veterinarian-trust, and litigation tail risk.
 
 ### Supply Chain Labour Standards
 - Imports pet accessories, toys, and select food inputs from overseas jurisdictions (including China and Southeast Asia).
@@ -56,5 +57,6 @@ MSCI Specialty/Staples Retail Pillar Weight: ~33%
 ### Pay
 - CEO Greg Ramier's compensation (~CAD 2.52M) is 74% variable/equity-linked, though direct CEO equity ownership remains modest (~0.008%).
 
-### Business Ethics
+### Business Ethics & Franchise Oversight
+- **Inherent Business-Model Risk:** High franchise concentration (>75% of stores) creates decentralized brand-compliance, pricing-accuracy, and local-dispute oversight exposure.
 - Clean corporate ethics profile with no active antitrust, regulatory, or major litigation controversies.

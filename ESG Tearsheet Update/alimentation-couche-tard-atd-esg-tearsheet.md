@@ -2,79 +2,96 @@
 
 - **Sector:** Consumer Staples (Food & Staples Retailing / Convenience & Fuel)
 - **Assessment Date:** December 2026
-- **Frameworks Considered:** MSCI ESG, Sustainalytics, Bloomberg ESG
+- **Frameworks Considered:** MSCI ESG (Rating: AA, 4th consecutive year; Retail model weighting Environment ~15% / Social ~52% / Governance ~33%), Sustainalytics, Bloomberg ESG
 
 ---
 
 ## Environment
-MSCI Staples Retail Pillar Weight: ~15%
+MSCI Staples Retail Pillar Weight: ~15% — materially understates ATD's structural hydrocarbon transition risk across 17,193 standalone locations (~13,100 fuel sites; 73.5% of standalone FY26 revenue / 50.5% of standalone gross profit from road fuel), though the December 10, 2026 Żabka closing (>13,500 zero-fuel urban stores) immediately cuts fuel's share of consolidated gross profit to 46.1% (targeting ~41.8% by FY2030E). Selected FY2026 ESG KPIs carry external limited assurance from PwC LLP.
 
-### Carbon Emissions
-- **Operational Targets & Disclosure:** Targets a 50% reduction in Scope 1 & 2 emissions. Published its California SB 253 Climate Disclosure in November 2026 alongside its 2025 Sustainability Report, acknowledging EV infrastructure uncertainty and long-term fuel demand erosion under IEA Net Zero scenarios.
-- **Scope 3 Transition Risk (MSCI Blind Spot):** Across ~17,000 stores (~13,000+ selling road transportation fuel), downstream Scope 3 tailpipe emissions represent the primary long-term transition risk and are largely uncaptured by MSCI's 15% Environment weight. Closing the acquisition of Irving Oil's retail fuel and cardlock assets in Québec and Ontario on December 15, 2026 adds further fossil-fuel volume.
+### Carbon Emissions & Hydrocarbon Transition Vulnerability (2025 Target Missed; Unvalidated Scope 3)
+- **Inherent Business-Model Risk:** Distributing ~15.8B gallons of road fuel annually exposes ATD to secular ICE volume erosion, stranded forecourt real estate outside Europe, carbon-pricing/LCFS compliance costs, and acute refinery or pipeline supply shocks during severe weather (hurricanes, Gulf Coast freezes).
+- **Missed 2025 Scope 1 & 2 Goal:** Per the 2026 Sustainability Report (June 2026), ATD fell short of its 2025 target of a 50% reduction in Scope 1 & 2 emissions, achieving a **24% reduction vs. its 2020 baseline** (FY2026 comparable-basis Scope 1 & 2 = 851,116 tCO2e, or 63.6 tCO2e/site, -5.6% YoY intensity; location-based inventory = 809,291 tCO2e).
+- **California SB 253 & Climate Engagement Canada Audit:** Submitted its inaugural California SB 253 Climate Disclosure (for Circle K Stores Inc., FY2025 GHG baseline) in November 2026 acknowledging IEA Net Zero fuel-demand erosion and physical refinery/supply-chain risks. However, Climate Engagement Canada's June 2026 benchmark flags that ATD still lacks SBTi-validated, 1.5°C-aligned medium- and long-term **Scope 3** reduction targets.
+- **Irving Oil Closing Nuance (Dec 15, 2026):** Received a Competition Bureau no-action letter and closed the acquisition of Irving Oil's remaining interests in 50 Québec Alliance retail sites already operated by ATD, 2 Ontario retail sites (Pembroke/Cornwall), and 18 commercial cardlock sites (16 QC / 2 ON) — incremental commercial-fuel consolidation rather than a major expansion of retail fuel dependency.
 
-### Opportunities in Clean Tech
-- **EV Charging & Renewable Fuels Scale:** Operates >2,800 Circle K-branded fast EV chargers in Europe (plus >600 partner chargers), 439 EV charging points in North America (adding 182 in 2025), and >6,000 renewable fuel dispensers (exceeding its 4,300 year-end 2025 target), backed by a USD 600M renewable investment commitment.
-- **Execution Uncertainty:** Long-term economics depend on consumer adoption of on-the-go public fast charging versus at-home charging.
+### Opportunities in Clean Tech (Scaled European EV Moat & Expanded USD 1B Commitment)
+- **Exceeded 2025 Renewable Targets; Raised 2030 CapEx to USD 1B:** Surpassed its 2025 goals of 4,300 renewable dispensers and USD 600M capex, reaching **>8,000 renewable dispensers** (EV chargers, HVO100, E85/E15, B100, CBG/LBG) and **USD 794M cumulative renewable capex** by YE FY2026 — resetting targets to **10,000 renewable dispensers** and **USD 1.0 billion total renewable investment through 2030**.
+- **Profitable European EV Unit Economics vs. U.S. Constraints:** Passed **4,000 European EV charge points** (>8M charging transactions / ~240 GWh in FY2026; Norway opened its 1,000th charge point in Oslo in 2026; Sweden charges rose +86% YoY), alongside ~439 North American charge points. In ATD's Norway EV laboratory (98% BEV new-car share), high-utilization DC fast charging outperforms ICE refueling per visit (+28% energy gross profit/session and +33% in-store merchandise GP/customer), whereas U.S. home-charging dominance and utility demand charges limit balance-sheet DCFC returns outside Europe.
 
-### Product Carbon Footprint
-- MSCI's Staples Retail model evaluates ATD primarily as a food retailer and understates the high product carbon footprint of its road-fuel business.
+### Toxic Emissions, Underground Storage Tanks (USTs) & Waste
+- **Inherent Business-Model Risk:** Operating ~13,100 fuel retail sites creates perpetual soil and groundwater contamination tail risk from aging underground storage tanks (USTs), fuel-delivery spills, and stricter state/provincial remediation mandates—especially across acquired legacy networks.
+- **Audited UST & Remediation Liabilities (FY2026 FS, Note 22):** Carries **USD 794.5M** in discounted Asset Retirement Obligations (UST removal; undiscounted USD 1,311.7M over 40 years, up from USD 730.2M in FY25) plus **USD 187.2M** in environmental site-remediation provisions (up from USD 165.0M in FY25, partially offset by USD 85.7M in state trust-fund receivables).
+- **Recurring U.S. UST Regulatory Fines:** Despite double-walled tank upgrades, U.S. enforcement dockets continue logging UST compliance fines across acquired sites (including 2026 FL-DEP penalties of USD 379.7K and USD 73.3K, 2025 multi-state USD 225K, and ~USD 4.73M across 25 cumulative violations; plus November 2026 Ohio UST Board claim settlements).
+- **Packaging & Food Waste Progress:** Achieved its 2025 25% sustainable packaging improvement goal (29% of packaging by weight meeting recycled/certified/reusable/compostable criteria), saved >4 million meals via Too Good To Go, piloted mini-tunnel car washes cutting chemical use 40%–60%, and eliminated >25,000 plastic containers in Eastern Canada.
 
-### Raw Materials Sourcing
-- Food-side exposure includes palm oil and standard convenience-food inputs; fuel-side exposure centers on fossil-fuel supply chains and biofuel/renewable-fuel sourcing standards.
-
-### Toxic Emissions & Waste
-- **Recurring U.S. Underground Storage Tank (UST) & Environmental Fines (2024–2026):** While ATD maintains double-walled tank replacement programs, U.S. regulatory records log recurring UST and environmental penalties across 2024–2026—including a USD 379,687 Florida DEP UST fine (2026), a USD 73,250 FL-DEP UST fine (2026), USD 225,000 in multi-AG/state UST penalties (2025), and USD 189,658 in Oregon environmental penalties (25 cumulative UST violations totaling ~USD 4.73M). Flags ongoing environmental-compliance risk across aging acquired fuel sites.
-
-### Water Stress
-- Direct operational water withdrawal is low and not a material risk factor.
+### Raw Materials Sourcing & Water Stress
+- Fulfilled its global 100% cage-free egg commitment across hard-boiled and grocery eggs by 2025; transitioned Norway to 100% higher-welfare chicken; ongoing exposure to biofuel feedstock compliance and convenience-food supply chains (palm oil, meat, coffee). Direct operational water stress remains low, with car-wash water-reclamation upgrades rolling out across sites.
 
 ---
 
 ## Social
-MSCI Staples Retail Pillar Weight: ~52%
+MSCI Staples Retail Pillar Weight: ~52% — ATD's largest external ESG weighting. Standalone FY2026 network spanned ~145,000 people (99,844 direct corporate employees in GRI), surging to ~216,000 network workers across 28 countries following the December 2026 Żabka takeover.
 
-### Health & Safety
-- **Recurring U.S. OSHA Citations (2024–2026):** Regulatory records log recurring U.S. OSHA workplace safety citations across Circle K Stores Inc. in 2024–2026, including a USD 165,423 OSHA penalty in 2025 and multiple USD 10K–USD 16K citations across 2024–2026.
+### Privacy, Data Security & Payment / POS Cyber Chokepoint (High-Severity Business-Model Vulnerability)
+- **Massive Consumer Payment & Loyalty Data Footprint:** Processing tens of millions of daily fuel-pump and in-store payment-card transactions alongside rapidly scaling digital ecosystems—**Inner Circle (>18M global members)**, GetGo's **myPerks**, and Żabka's **Żappka app (~4.3M daily transactions in Poland)**—exposes ATD to severe PCI-DSS, EU GDPR, and state/provincial privacy penalties in the event of a breach.
+- **POS & Fuel-Pump Ransomware Chokepoint Risk:** A coordinated ransomware attack targeting ATD's point-of-sale (POS) network, fuel-pump authorization servers, or cloud loyalty/ERP infrastructure could instantly freeze card payments and fuel dispensing across thousands of stores—driving immediate high-margin revenue loss, brand erosion, and regulatory scrutiny.
+- **Franchisee / Dealer Cyber Contagion:** Circle K franchisee Gas Express LLC settled its May 2024 cyberattack (~7,000 employee SSNs exposed) with final court approval on September 18, 2026, illustrating how decentralized franchisee IT security creates direct brand and legal contagion for ATD.
+
+### Health & Safety (24/7 Retail Violence Exposure vs. Robbery Reductions)
+- **Inherent Business-Model Risk:** Operating 24/7, often single-clerk convenience and fuel stores selling cash-intensive, age-restricted products (tobacco, alcohol, lottery) creates elevated violent-crime, armed-robbery, and workplace-assault tail risk.
+- **Robbery & Injury Progress:** Surpassed its 2025 security target with a **64% decrease in store robberies** vs. 2020 and achieved an **18% reduction in work-related injuries** (carrying USD 50.1M in self-insured workers' compensation and USD 82.5M in general liability provisions at FY2026).
+- **U.S. OSHA Watchpoint:** Regulatory records log recurring U.S. OSHA penalties across Circle K Stores Inc. (including a USD 165.4K penalty in 2025 and multiple USD 10K–USD 16K citations across 2024–2026).
+
+### Labour Management & Żabka Franchisee / Regulatory Friction (Major New Risk Vector)
+- **Core ATD Network:** Predominantly non-unionized across North America; European operations in Norway, Sweden, Denmark, Germany, Belgium, the Netherlands, and Luxembourg are covered by sector/company collective bargaining agreements (works councils in Baltics/Poland/Ireland).
+- **Active Żabka Franchisee Disputes & Poland PIP Labor Cliff (Inherited Dec 10, 2026):**
+  - **Franchisee Unrest & Justice Ministry Review:** Between October and December 2026, **32 current and former Żabka franchisees filed joint criminal complaints** alleging opaque accounting settlements, heavy post-exit debt, and disputed VAT liabilities. Backlash escalated on December 8 when Żabka circulated a 31-page contract addendum imposing PLN 50,000 penalties per breach of confidentiality/non-compete clauses (prompting Żabka to appoint a franchisee ombudsman on Dec 3 and pledge 2027 profitability reforms). On December 10, 2026, Poland's Ministry of Justice confirmed formal review of statutory franchise legislation — even a +100 bps margin concession above franchisees' 17.3% share would transfer ~USD 85M–USD 90M/yr from Żabka EBITDA.
+  - **July 8, 2027 PIP B2B Reclassification Cliff:** Poland's National Labour Inspectorate (PIP) Reform Act (effective July 8, 2026; 12-month fine-waiver grace period expiring July 8, 2027) empowers inspectors to administratively reclassify civil-law/B2B store contracts as statutory employment with up to 5-year retroactive social-security (ZUS) exposure.
 
 ### Human Capital Development
-- Decentralized store-level operating model and training programs support employee engagement; received the Gallup Exceptional Workplace Award for the third consecutive year.
+- **Top-Decile Engagement:** Named a **2026 Gallup Exceptional Workplace Award Winner with Distinction** — its **5th consecutive year**, ranking in the 95th percentile overall on equal opportunities, driving a 2,600 bps YoY drop in CSR turnover and a 50–70 bps reduction in overtime hours in FY2026. Employee engagement is formally embedded as a 25% PSU performance metric.
 
-### Labour Management
-- Primarily non-unionized store network offering competitive wages for convenience retail; lower work-stoppage risk than unionized Canadian grocers.
-
-### Opportunities in Nutrition & Health
-- **Regulatory Drag:** Reliance on high-margin tobacco, nicotine/vaping, and alcohol sales creates ongoing exposure to excise-tax hikes, flavor/display restrictions, and age-verification enforcement scrutiny.
-- **Non-Fuel / Fresh-Food Pivot (2025–2026 M&A):** Acquiring GetGo Café + Market (June 2025, ~270 foodservice-led U.S. stores) and a controlling stake in Żabka Group (closed December 10, 2026; Poland's dominant urban non-fuel convenience and fresh-food chain) diversifies gross profit away from fuel and tobacco.
-
-### Privacy & Data Security
-- **Franchisee Data Breach Settlement (Recently Closed — Sept 2026):** Circle K franchisee Gas Express LLC suffered a May 2024 cyberattack exposing ~7,000 employee names and Social Security numbers; a class-action settlement received final court approval on September 18, 2026. Highlights third-party/franchisee cyber and brand risk.
-- **Expanded EU GDPR Footprint:** Growing loyalty data collection (Inner Circle, GetGo's myPerks) and European retail expansion (TotalEnergies sites and the December 2026 Żabka Group acquisition) increase exposure to strict EU GDPR enforcement.
-
-### Product Safety & Quality
-- Standard convenience-retail recall profile (periodic minor recalls of Circle K-branded items); expanding fresh-food/foodservice mix via GetGo and Żabka modestly increases food-safety oversight requirements.
+### Opportunities in Nutrition & Health / Product Safety (Nicotine Policy Risk vs. Fresh-Food Pivot)
+- **Nicotine Exposure & Regulatory Pushback:** Nicotine Products generated **USD 7.09B in FY2026** (+5.4% YoY; 36.1% of M&S revenue / ~9.0% of consolidated GP). Modern oral nicotine pouches (29.5% GM vs. 13.8% cigarettes) have reached GP dollar parity with combustibles in the U.S. and surpassed them in Europe, offsetting cigarette volume declines — though Health Canada's pharmacy-only pouch rule (ATD Federal Court challenge hearings began Nov 2026) and U.S. state ad-valorem taxes underscore persistent policy risk.
+- **Foodservice Scaling & Food-Safety Risk:** Foodservice was ATD's fastest-growing merchandise line in FY2026 (+11.3% YoY to USD 2.43B; >40M U.S. meal deals), reinforced by GetGo Café + Market (June 2025; 270 food-led stores) and Żabka's >13,500 urban QMS / Żabka Café 2.0 outlets (30%–35%+ QMS mix). Rapidly expanding prepared-food operations across 30,700+ sites elevates decentralized food-safety and contamination recall risk.
 
 ---
 
 ## Governance
-MSCI Staples Retail Pillar Weight: ~33%
+MSCI Staples Retail Pillar Weight: ~33% — Most critical monitoring pillar following the December 2026 Żabka leverage step-up, board expansion below 53% independence, September 2026 AGM dissent against the HRCG Chair, and rumored Cumberland Farms M&A talks.
 
-### Accounting
-- Transparent financial reporting relative to peers with limited revisions and strong historical context.
+### Ownership (Clean Single-Class Parity; Deep Founder Alignment; Żabka Squeeze-Out)
+- **One-Vote-Per-Share Structure:** Dual-class super-voting shares automatically sunsetted in December 2021 (918.35M Common Shares as of June 19, 2026; 1 vote/share).
+- **Founder Economic Alignment:** Directors and officers own **19% (176.0M shares)** directly/indirectly — led by Executive Chair Alain Bouchard (13.45% / 123.57M shares, ~CAD 9.49B), co-founder Richard Fortin (30.49M shares, ~CAD 2.34B), and co-founder Réal Plourde (21.12M shares, ~CAD 1.62B) — totaling ~22%–24% including co-founder Jacques D'Amours.
+- **Żabka Subsidiary Governance:** Settled 95.58% of Żabka on December 10, 2026; ATD is initiating a compulsory CSSF squeeze-out to 100% (~PLN 1.42B outlay) and Warsaw Stock Exchange delisting by early March 2027, eliminating long-term minority-leakage conflicts.
 
-### Pay
-- Executive compensation structure is broadly aligned with company size and long-term performance.
+### Board (Weak Independence Diluted Further Post-Żabka; Sept 2026 AGM Dissent)
+- **Independence Drops to 52.9% Post-Żabka:** Prior to December 10, ATD's oversized 16-member board had only 9 independent directors (56.25%) alongside 7 non-independent insiders/family members (Executive Chair Alain Bouchard [age 77, dir. since 1988], co-founders Richard Fortin [77] and Réal Plourde [75], three second-generation founder children [Karinne Bouchard, Eric Fortin, Marie-Eve D'Amours], and CEO Alex Miller). Appointing outgoing Żabka CEO Tomasz Suchański to the Board on December 10, 2026 expanded the slate to **17 directors** and diluted formal independence to **52.9% (9/17)** — well below the 66.7% institutional benchmark (and below 50% if former ATD Group President Jean Bernier [2012–2018] is viewed as non-independent).
+- **Mitigating Controls & Interlocks:** Both standing committees — Audit (Chair Eric Boyko) and HRCG (Chair Jean Bernier; oversees ESG & compensation) — are formally 100% independent, supported by independent Lead Director Louis Vachon (former National Bank CEO; holds in camera sessions at every meeting) and a Majority Voting Policy. Notable board interlocks: Karinne Bouchard & Eric Boyko (Stingray Group Inc.) and Louis Vachon & Monique Leroux (BCE Inc.). Gender diversity: 37.5% women (6/16 pre-Suchański; 44.4% of independents); average tenure 13 yrs (7 yrs ex-founders); FY26 attendance 98.75% (Réal Plourde 80%).
+- **September 2, 2026 AGM Shareholder Pushback:** **HRCG Chair Jean Bernier drew a 20.01% withhold vote** (149.88M shares withheld, surging from 1.12% in 2025) and HRCG member **Louis Têtu drew 10.73% withheld** (13.53% in 2025), while second-generation directors Eric Fortin (5.38%) and Karinne Bouchard (5.03%) also topped 5% dissent. Three MÉDAC shareholder proposals appeared on the 2026 ballot (including structured climate dialogue, which previously garnered 17% support).
 
-### Ownership
-- Dual-class share structure has sunsetted (single-class voting); founders and management retain >20% equity ownership with a strong historical track record of shareholder value creation.
-- **Subsidiary Governance:** Acquiring a controlling stake in Żabka Group (December 2026) introduces minority-shareholder and subsidiary-governance oversight considerations.
+### Pay (Anti-Empire-Building Design Offset by Opacity, High Chair Pay & Zero Climate Metrics)
+- **Pay Quantum & Mix (FY2026 Proxy Circular; CAD, USD converted at 1.3806):**
+  - **President & CEO Alex Miller:** FY2026 TDC = **CAD 12,825,831** (CAD 1,633,642 salary, CAD 2,843,558 STIP [174.1% of salary], CAD 6,398,888 share units, CAD 1,949,743 options; 70% at-risk) + CAD 339,521 DC pension + CAD 103,966 one-time blackout-differential cash payment.
+  - **Founder & Executive Chairman Alain Bouchard:** FY2026 TDC = **CAD 8,400,813** (CAD 1,470,060 salary, CAD 1,012,504 STIP, CAD 2,816,429 share units, CAD 3,101,820 options; 83% at-risk) — an unusually elevated pay package for a non-CEO Executive Chair.
+  - **Other NEOs (FY2026 TDC):** CFO Filipe Da Silva CAD 3.64M; EVP NA Ops Louise Warner CAD 2.97M; CTO Ed Dzadovsky CAD 2.29M.
+- **Plan Design, Pay vs. Performance & Alignment Verdict — Financially Disciplined, Disclosure-Light:**
+  - **Alignment positives:** (1) Anti-empire-building metrics (zero EBITDA weighting): STIP anchors 75% on Net Earnings (paid 0% corporate STIP in weak FY2025; rebounded to 156% in FY2026) + 25% individual KRAs, penalizing value-destructive leverage. Share units are 65% 3-yr PSUs (25% Same-Store Convenience GP, 25% Same-Store Fuel GP, 25% ROCE, 25% Employee Engagement — FY2023 PSU cohort vested at 64% on performance / 76.6% blended) + 35% RSUs/DSUs (with 25% DSU Match). (2) Strong guardrails: formal Clawback Policy, anti-hedging, 5x salary ownership (Miller holds CAD 11.28M / 6.9x; Bouchard CAD 9.49B; CFO Da Silva building toward 3x by July 2028), and statutory-only termination severance (no lush golden parachutes).
+  - **Alignment watchpoints:** (1) Non-disclosure of exact numerical STIP/PSU performance hurdles citing "competitive reasons" and non-disclosure of aggregate September 2, 2026 Say-on-Pay vote percentages in its AGM release (though institutional stewardship filings confirm votes Against). (2) Zero climate or safety weighting in STIP/LTIP (25% PSU ESG metric tracks only employee engagement); Board approved FY27 LTI increases for CEO, CFO, and EVP NA Ops following WTW's March 2026 review.
+- **Comparator Group Appropriateness (Willis Towers Watson — CAD 75.7K FY26 / CAD 7.2K FY25; retained since 2012) — Highly Appropriate:**
+  - **14-Company North American Retail Peer Group (added Murphy USA in FY26; median revenue USD 40.6B / mkt cap USD 29.6B vs. ATD 77th/62nd percentile):** Loblaw, Empire, Metro, Costco, Kroger, Walgreens Boots Alliance, Target, TJX, Best Buy, Dollar General, Starbucks, Dollar Tree, Casey's General Stores, Murphy USA. Well-calibrated scale and sector fit.
 
-### Board
-- **CEO Transition & Executive Chairman:** Alex Miller succeeded Brian Hannasch as President & CEO in September 2024; founder Alain Bouchard remains non-independent **Executive Chairman**.
-- Large board (~16 members historically) with founder-family representation remains a standard governance watch item for MSCI and Bloomberg.
+### Business Ethics, M&A Execution & Antitrust (Expanded 2026 Risk Profile)
+- **Inherent Serial-Acquirer & Franchise Oversight Risk:** ATD's roll-up growth model carries recurring cross-border integration, antitrust-divestiture, and decentralized franchisee-compliance risks (now spanning >10,000 Żabka franchisees).
+- **M&A Antitrust Track Record:** Withdrew Seven & i bid (July 2025); closed GetGo (June 2025) subject to 35 FTC-mandated store divestitures and a 10-year FTC prior-notice order across PA, OH, IN, MD, and WV; Circle K Norge remains under Norwegian Competition Authority fuel-pricing disclosure obligations.
+- **Cumberland Farms & Algorithmic Fuel-Pricing Antitrust Overhang (Nov–Dec 2026):** While Circle K is not named in the sweeping November 25, 2026 49-state Kalibrate algorithmic fuel-pricing federal class action (Pennsylvania), rumored M&A target EG America (Cumberland Farms) is a named defendant alongside Murphy USA, Wawa, and Speedway — and California's AB 325 raises compliance scrutiny across all automated U.S. fuel-pricing desks.
+- **Interchange Recovery & Ethics:** Recorded a USD 260.9M net legal settlement recovery in FY2026 (U.S. payment-card interchange litigation net of legacy defense provisions); maintains multilingual Ethics Code of Conduct and 24/7 anonymous ACT Hotline.
 
-### Business Ethics
-- **Antitrust & M&A Scrutiny:** Withdrew its Seven & i Holdings takeover proposal on July 16, 2025. Completed the ~USD 1.6B GetGo acquisition in June 2025 only after the U.S. FTC required 35 store divestitures. In Europe, Circle K Norge remains subject to Norwegian Competition Authority fuel-market disclosure obligations.
+### Accounting, Reverse Factoring & Post-Żabka Balance Sheet Guardrail
+- **Auditor Independence:** PricewaterhouseCoopers LLP (PwC) since FY2009 (17-year tenure; CAD 7.05M FY2026 fees — 96% audit & audit-related, CAD 92.5K tax, CAD 186.0K other; clean ICFR opinion).
+- **Earnings Quality & Hidden Żabka Supply-Chain Finance:** FY2026 GAAP EPS (USD 3.37 vs. USD 3.10 Adj.) was boosted +USD 0.27/sh by USD 327.3M pre-tax non-operating gains (USD 260.9M legal recovery + USD 66.4M GetGo divestiture gain), whereas Q2 FY2027 GAAP EPS (USD 0.75 vs. USD 0.84 Adj.) absorbed USD 63.8M in EUR/PLN FX-forward losses and USD 19.9M in Żabka facility fees. Crucially, ATD is consolidating **Żabka's off-debt reverse-factoring program** (classified inside trade payables; estimated **PLN 3.45B / ~USD 829M in 2026F** per ING research), adding +0.10x–0.15x to true effective leverage.
+- **Credit Ratings & Cumberland Farms Red Line:** Pro forma Post-IFRS 16 opening leverage stands at ~2.73x–2.76x (~2.27x–2.31x Pre-IFRS 16; optical Q3 FY2027 spike ~3.03x from 22-day stub P&L consolidation), keeping S&P BBB+ (affirmed July 21, 2026) and Moody's Baa1 intact. However, S&P models peak adjusted leverage at **3.2x** — temporarily breaching its 3.0x downgrade threshold — conditional on deleveraging back to ~2.5x within 24 months (NCIB paused 18–24 months; USD 4.81B 2027 maturity wall including EUR 4.2B Tranche A due Dec 10, 2027). Pursuing a debt-funded USD 7.5B–USD 8.0B Cumberland Farms takeover immediately after Żabka would threaten BBB+ without ~USD 5.6B (~10% dilutive) equity issuance.
 
 ### Tax Transparency
-- Multi-jurisdiction operating footprint across North America and Europe requires ongoing monitoring of effective tax rates relative to statutory rates.
+- **Clean Jurisdictional Reconciliation & Pillar Two:** FY2026 GAAP ETR was 22.89% (FY25: 21.97%; Q2 FY27: 23.3%) vs. the 26.50% Canadian statutory rate, driven by -3.48% lower foreign statutory rates across U.S./European/Irish hubs (USD 440.5M net cash taxes paid in FY2026; no significant uncertain tax position provisions). OECD Pillar Two (15% Global Minimum Tax) is enacted across jurisdictions; ATD applied the IAS 12 deferred-tax exception and expects no material Pillar Two top-up tax impact.

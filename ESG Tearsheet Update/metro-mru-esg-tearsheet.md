@@ -9,7 +9,8 @@
 ## Environment
 MSCI Staples Retail Pillar Weight: ~15%
 
-### Carbon Emissions
+### Carbon Emissions & Cold-Chain Vulnerability
+- **Inherent Business-Model Risk:** Operating ~990+ grocery stores, ~640 pharmacies, and automated frozen/fresh distribution centres across Quebec and Ontario requires continuous refrigeration. Equipment failures or severe weather/grid outages directly trigger perishable food spoilage and high-GWP HFC refrigerant emissions.
 - **Disclosure & Targets:** Robust breakdown of Scope 1, 2, and 3 emissions. Unveiled its 2027–2031 Corporate Responsibility Plan on December 15, 2026, building on SBTi-aligned interim reduction targets.
 - **Peer Gap:** Continues to lag Canadian grocery peers (Loblaw, Empire) on formal net-zero 2040/2050 target framing.
 - **Operational Risk:** Refrigeration systems represent the largest source of Scope 1 GHG emissions and operational vulnerability (highlighted by the September 2025 Toronto frozen DC refrigeration failure).
@@ -37,22 +38,23 @@ MSCI Staples Retail Pillar Weight: ~15%
 ## Social
 MSCI Staples Retail Pillar Weight: ~52%
 
+### Privacy, Data Security & DC / Food-Availability Cyber Chokepoint (High-Severity Business-Model Vulnerability)
+- **Massive Consumer & Personal Health Information (PHI) Footprint:** Metro controls a highly sensitive pool of personal information across its **Moi Rewards loyalty program** (granular household basket and spending data across Quebec/Ontario) and **~640 pharmacies** (~421 Jean Coutu, ~135 Brunet, ~79 Metro/Food Basics) holding **patient prescription and personal health records**—creating high-value extortion, ransomware, and regulatory-enforcement exposure under **Quebec Law 25**, PIPEDA, and provincial health-privacy laws.
+- **DC Cyberattack & Food-Availability Chokepoint Risk:** Because fresh, frozen, and dry groceries flow on tight just-in-time replenishment cycles through highly concentrated regional distribution centres (including Terrebonne, Laval, and Toronto), a targeted **ransomware attack on Metro's DC warehouse management systems (WMS), automated robotics, or pharmacy-dispensing networks** could empty store shelves within days, spoil millions in cold-chain inventory, and disrupt community food and prescription access.
+- **Quebec Biometrics / Facial Recognition Pilot (Recently Closed — Regulatory Precedent):** In February 2025, Quebec's privacy regulator (Commission d'accès à l'information, CAI) issued Canada's first formal prohibition on a retail biometric database, barring Metro's anti-shoplifting facial recognition pilot without express consent. On April 1, 2026, the CAI ruled on appeal that the pilot met the necessity standard under Quebec's Privacy Act. While resolved favorably on necessity, the case positions Metro as a regulatory test case for retail biometrics and AI surveillance in Quebec.
+
 ### Human Capital Development
 - Stronger internal talent pipeline and executive retention than Canadian grocery peers (Loblaw, Empire).
 - **CEO Succession:** Promoted COO Marc Giroux (with Metro since 2009) internally to President & CEO effective September 27, 2026, following Eric La Flèche's retirement.
 
-### Labour Management
-- Large unionized store and distribution centre workforce across Quebec and Ontario creates recurring collective bargaining, wage inflation, and work-stoppage risk.
+### Labour Management (Unionized DC Bottleneck Vulnerability)
+- **Inherent Business-Model Risk:** Large unionized store and distribution centre workforce across Quebec and Ontario creates recurring collective bargaining, wage inflation, and single-DC work-stoppage chokepoint risk that immediately threatens store-shelf availability.
 - **2026 Laval Produce DC Strike (Recently Closed — Material Earnings Impact):** Unionized employees at Metro's Laval, Quebec produce distribution centre, transportation, and head office went on strike March 30, 2026; the nearly six-month stoppage ended with contract ratification on September 28, 2026 (5.5-year agreement with 22% cumulative wage increases: 6% retroactive to Sept 2025, 4% on return). Caused visible produce shortages across Quebec stores and a **CAD 97M after-tax (CAD 0.48/share)** FY26 earnings hit (unadjusted; CAD 31M after-tax in Q4), contributing to a 6.1% decline in adjusted EPS (CAD 4.48) and a 13.1% drop in net earnings. Recovering lost customer traffic and volumes is management's primary FY27 priority.
 - **Recurring Multi-Province Pattern:** Follows the 2023 Greater Toronto Area retail store strike. Earlier in 2026, >6,000 Ontario Metro food retail workers (UFCW Locals 175 & 633) ratified a new contract without a stoppage.
 
 ### Opportunities in Nutrition & Health
 - Owned-brand portfolio represents ~20–25% of sales, with ongoing focus on natural and organic lines featuring clear labeling and simplified ingredient lists.
 - Broadly aligned with peers; subject to standard Canadian front-of-package nutrition labeling rules.
-
-### Privacy & Data Security
-- Structural exposure from the Moi Rewards loyalty program and ~640 pharmacies holding personal patient health information.
-- **Quebec Biometrics / Facial Recognition Pilot (Recently Closed — Regulatory Precedent):** In February 2025, Quebec's privacy regulator (Commission d'accès à l'information, CAI) issued Canada's first formal prohibition on a retail biometric database, barring Metro's anti-shoplifting facial recognition pilot without express consent. On April 1, 2026, the CAI ruled on appeal that the pilot met the necessity standard under Quebec's Privacy Act. While resolved favorably on necessity, the case positions Metro as a regulatory test case for retail biometrics and AI surveillance in Quebec.
 
 ### Product Safety & Quality
 - Standard grocer recall profile (typically at least one recall per year for contamination such as E. coli, listeria, salmonella, or undeclared allergens); higher risk if a severe recall hits an owned-brand or prepared-food line.

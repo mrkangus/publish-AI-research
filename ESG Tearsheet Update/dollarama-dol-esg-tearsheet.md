@@ -9,7 +9,8 @@
 ## Environment
 MSCI Retail Pillar Weight: ~15–20%. Footprint spans >2,800 stores across 7 countries on 3 continents (1,755 Canada, 416 Australia, 810 core LatAm Dollarcity, 31 Mexico).
 
-### Carbon Emissions
+### Carbon Emissions & Logistics Chokepoint Vulnerability
+- **Inherent Business-Model Risk:** Heavy reliance on trans-Pacific ocean freight (predominantly from China) and highly concentrated Canadian distribution nodes (Montreal, transitioning to a two-node Montreal/Calgary network) exposes Dollarama to marine-shipping disruptions, port strikes, carbon-pricing/freight-fuel spikes, and severe-weather transit delays.
 - **Operational Efficiency & Logistics:** Completed TCFD alignment and qualitative climate scenario analysis in FY26; >80% of Canadian stores utilize LED lighting and >53% are equipped with energy management systems.
 - **Western Canada Logistics Hub (Calgary):** Completing in early calendar 2027 (tracking at CAD 400M vs. CAD 450M budget), transitioning Canada to a two-node Montreal/Calgary distribution network that structurally reduces Western outbound freight mileage and emissions post-ramp.
 - **Assurance Gap:** Scope 3 emissions reported in the FY26 ESG Report are not externally assured, despite direct overseas sourcing (predominantly China across a 65% private-label assortment) and trans-Pacific ocean freight driving the vast majority of lifecycle emissions.
@@ -22,7 +23,11 @@ MSCI Retail Pillar Weight: ~15–20%. Footprint spans >2,800 stores across 7 cou
 ## Social
 MSCI Retail Pillar Weight: ~45–52%. Global workforce exceeds 43,000 employees across Canada, Australia, and Latin America.
 
+### Privacy, Data Security & POS / DC Cyber Chokepoint (Latent Business-Model Vulnerability)
+- **Inherent Business-Model Risk (Payment & DC Disruption):** Although Dollarama's lean value model avoids the massive loyalty-card/PHI data repositories held by Canadian grocers, it processes hundreds of millions of annual credit/debit POS transactions across >2,800 stores (plus online bulk-order e-commerce) and relies on highly centralized distribution hubs (Montreal and the upcoming Calgary hub). A coordinated ransomware attack on Dollarama's **POS payment network** or **centralized warehouse management systems (WMS)** could freeze checkout across Canada or halt store replenishment within days—while a payment-card or employee-data breach would trigger Quebec Law 25, PIPEDA, and PCI-DSS penalties.
+
 ### Labour Management & Human Capital Development
+- **Inherent Business-Model Risk:** High-volume, low-margin discount retail relies on lean store staffing—creating exposure to retail theft/shrink, frontline workplace-violence incidents, and unionization risk across non-unionized stores and massive centralized distribution centres.
 - **Tri-Continental Wage & Regulatory Pressure:** Non-unionized retail and logistics workforce faces escalating statutory wage mandates across all three regions:
   - **Canada:** Provincial minimum wage inflation (ON CAD 17.95/hr, BC CAD 18.25/hr, QC CAD 16.60/hr) alongside historical scrutiny from Montreal-area immigrant-worker advocacy groups regarding temp-agency usage and warehouse working conditions.
   - **Australia (The Reject Shop):** High statutory Fair Work retail award wages (AUD 27.81/hr full-time base, AUD 34.76/hr casual, AUD 48.67/hr Sunday casual, plus 12.0% superannuation—1.8x to 2.5x Canada's store labor load).
@@ -30,7 +35,7 @@ MSCI Retail Pillar Weight: ~45–52%. Global workforce exceeds 43,000 employees 
 - **Executive Turnover & Key-Person Succession:** Longtime COO **Johanne Choiniere** (who oversaw Canadian store execution since 2014) announced her retirement effective **January 31, 2027** (succeeded internally by Jean-Claude Collard as EVP Operations and Alexandre Bohbot as Chief Merchandising Officer), elevating near-term execution risk during the Calgary hub ramp and Australian turnaround. Longer term, CEO **Neil Rossy** (age 56, director since 2004) represents key-person and merchant-culture succession risk.
 
 ### Product Safety & Quality
-- High-volume, low-cost imported toys, baby items, and packaged foods create recurring Health Canada and CFIA recall risk; POS systems block recalled SKUs, though a severe child-product or chemical-toxicity event remains a high-severity headline risk.
+- **Inherent Business-Model Risk:** Importing high-volume, ultra-low-cost toys, baby items, electronics, and packaged foods from third-party overseas factories creates recurring Health Canada and CFIA recall risk; POS systems block recalled SKUs, though a severe child-product choking, chemical-toxicity (lead/phthalates), or food-contamination event remains a high-severity headline and litigation risk.
 - **2026 Recalls (Recently Closed):** Included a January 20, 2026 Health Canada recall of 15,289 Disney Baby Water Teethers (manufactured in China, sold Nov 2023–Jan 2026) due to microbial/fungal contamination; a July 17, 2026 CFIA recall of Heavenly Spices garlic powder for Bacillus cereus contamination; and an August 1, 2026 undeclared-allergen recall (Hershey's Kisses). No injuries were reported.
 
 ### Supply Chain Labour Standards

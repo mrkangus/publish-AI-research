@@ -10,6 +10,7 @@
 Material weight under MSCI Restaurants due to upstream beef emissions, single-use packaging mandates, and agricultural deforestation exposure across 33,401 system restaurants (USD 46.76B FY25 system-wide sales).
 
 ### Carbon Emissions & Product Carbon Footprint
+- **Inherent Business-Model Risk:** Heavy dependence on beef, poultry, dairy, and green coffee exposes RBI's franchisee margins and supply continuity to climate-driven herd contractions, droughts, and livestock/avian disease outbreaks, alongside long-term agricultural carbon-pricing risk.
 - **Inventory & Beef Concentration:** 2025 total market-based GHG inventory was 29.33M tCO2e (-2.4% vs. 2022 baseline; +5.2% vs. 2023). Scope 3 represents 98.3% (28.82M tCO2e) of total emissions, with beef accounting for ~46% of total emissions (58% of Purchased Goods & Services).
 - **Rising Scope 1 & Temporary Restaurant Holdings Footprint:** Scope 1 emissions in the long-term portfolio rose 24.1% vs. 2022 due to expanded company-owned stores. Temporarily held restaurants in Restaurant Holdings (Carrols Burger King U.S., Popeyes China, Firehouse Subs Brazil) added 200,068 tCO2e Scope 1 and 243,888 tCO2e Scope 2 uncovered by RBI's Renewable Energy Credits. Management plans to complete Carrols refranchising and sunset the Restaurant Holdings segment by year-end 2027 (returning RBI to ~99% franchised), which will structurally reduce direct Scope 1 & 2 emissions.
 - **SBTi Target Reassessment:** Approaching the five-year mark on its 2021 SBTi targets (-50% absolute Scope 1 & 2; -50% Scope 3 intensity by 2030 vs. 2019), RBI disclosed it is reassessing its emissions reduction approach and did not publish updated per-tonne/per-restaurant Scope 3 intensity figures against the 2019 baseline—a scoring flag under MSCI v5.0.
@@ -40,11 +41,13 @@ Primary weight alongside Governance; 33,401 restaurants across 120+ countries.
 - **Operational & Brand Execution Divergence:** Independent ACSI (June 2026) and Placer.ai (Oct 2026) panels corroborate Burger King U.S.'s operational turnaround (+8.4% Q3 2026 comps), but document severe operational erosion at **Popeyes U.S.** (seven straight negative comp quarters, 0.0% North American unit growth, and abrupt marketing turnover).
 
 ### Product Safety & Quality
+- **Inherent Business-Model Risk:** Decentralized food preparation across 33,401 franchised restaurants creates acute food-borne illness tail risk (E. coli, salmonella, listeria)—where a localized contamination event at even one franchisee or supplier can trigger immediate system-wide traffic collapse and brand contagion.
 - **Audit Infrastructure:** Completed >88,000 independent global restaurant food-safety audits and >510,000 team-member food-safety training modules in 2025, with mandatory GFSI supplier certification and GAP produce standards.
 - **Popeyes Canada Raw Chicken Supplier Lawsuit (Dismissed w/ Leave to Amend — Nov 2026):** Former supplier ADP Direct Poultry Ltd. sued Popeyes in May 2025 alleging it lost its contract after raising concerns about an "unsafe" competing supplier allegedly storing chicken in residential garages. An Ontario Superior Court judge dismissed the claim on November 24, 2026 while granting 30 days to amend, keeping food-safety headline risk visible.
 
-### Privacy & Data Security
-- Large mobile loyalty ecosystems (Tims Rewards, Royal Perks, Popeyes) maintain elevated privacy and cybersecurity exposure following Tim Hortons' legacy geolocation-tracking controversy.
+### Privacy, Data Security & Digital / DC Cyber Chokepoint (High-Severity Business-Model Vulnerability)
+- **Massive Consumer Data & Mobile-Ordering Footprint:** Large mobile loyalty ecosystems (**Tims Rewards, Royal Perks, Popeyes**) harvest tens of millions of consumer profiles, payment tokens, and ordering histories—maintaining elevated privacy-enforcement exposure (Quebec Law 25, PIPEDA, CCPA, GDPR) following Tim Hortons' legacy geolocation-tracking controversy.
+- **POS, Drive-Thru & Tim Hortons DC Ransomware Risk:** A coordinated cyberattack on RBI's cloud POS/mobile-ordering platforms could disrupt drive-thru and app sales across thousands of restaurants, while a ransomware attack on **Tim Hortons' vertically integrated Canadian distribution centres and coffee roasteries** could halt store replenishment nationwide.
 
 ### Additional Material Social Categories (Cross-Provider / Non-Standard)
 - **Community Social License:** Brand foundations—led by Tim Hortons Foundation Camps (~CAD 44M raised annually in Canada) and Firehouse Subs Public Safety Foundation—provide durable local community goodwill.

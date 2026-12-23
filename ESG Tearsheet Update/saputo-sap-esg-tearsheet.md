@@ -35,6 +35,7 @@ MSCI Food Processors Pillar Weight: ~41%
 MSCI Food Processors Pillar Weight: ~26%
 
 ### Health & Safety
+- **Inherent Business-Model Risk:** Industrial cheese, butter, and fluid-milk plants operate pressurized steam/pasteurization vessels, ammonia refrigeration systems, and high-speed packaging lines—carrying thermal, chemical, and machinery injury risks.
 - **Recurring U.S. OSHA Citations (Ongoing Watch Item):** U.S. regulatory records log recurring OSHA workplace safety citations across Saputo Cheese USA and Saputo Dairy Foods USA in 2024, 2025, and 2026 (38 cumulative safety offenses totaling ~USD 475K, including USD 10K–USD 35K fines in 2024–2026). Individually small, these recurring citations represent an operational safety watch item during plant consolidations.
 
 ### Human Capital Development
@@ -48,11 +49,12 @@ MSCI Food Processors Pillar Weight: ~26%
 ### Opportunities in Nutrition & Health
 - **High-Protein / Functional Dairy Capex:** Committing CAD 600M in phased capex to expand cottage cheese, cream cheese, and functional/protein-enhanced dairy (sports nutrition, infant formula, high-protein formats), aligning with GLP-1 and wellness demand.
 
-### Privacy & Data Security
-- Low structural exposure relative to consumer retailers due to a B2B/packaged-foods business model with minimal direct consumer personal-data collection.
+### Privacy, Data Security & Plant / Cold-Chain Cyber Chokepoint
+- **Inherent Business-Model Risk (Perishable Milk & Cold-Chain Disruption):** While Saputo's B2B/packaged-foods model limits direct consumer PII breach exposure, a targeted **ransomware attack on its newly modernized automated cheese/dairy plants, ERP, or cold-chain logistics** could halt daily raw-milk intake and pasteurization—triggering rapid spoilage of perishable dairy inventory and supply disruption across major retail and foodservice contracts.
 
 ### Product Safety & Quality
-- **2026 Multi-State Pasteurization Recall (Recently Closed):** On February 24, 2026, Saputo Cheese USA initiated a voluntary FDA Class II recall of Walmart Great Value cottage cheese across 11 U.S. states after a broken pasteurizer seal flagged with the California Department of Food and Agriculture raised the risk of under-pasteurized dairy ingredients. No illnesses were reported and the FDA terminated the recall on June 1, 2026. Highlights execution risk as a major private-label co-manufacturer where a severe event could jeopardize key retail contracts.
+- **Inherent Business-Model Risk:** High-volume dairy pasteurization and private-label co-manufacturing carry acute contamination/under-pasteurization recall risk—where a single seal failure or bacterial outbreak can jeopardize flagship grocery accounts.
+- **2026 Multi-State Pasteurization Recall (Recently Closed):** On February 24, 2026, Saputo Cheese USA initiated a voluntary FDA Class II recall of Walmart Great Value cottage cheese across 11 U.S. states after a broken pasteurizer seal flagged with the California Department of Food and Agriculture raised the risk of under-pasteurized dairy ingredients. No illnesses were reported and the FDA terminated the recall on June 1, 2026.
 
 ---
 

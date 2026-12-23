@@ -10,10 +10,11 @@
 Highest operational weight for industrial wood-preserving and infrastructure manufacturing (~40+ treating facilities across Canada and the U.S., plus newly acquired steel lattice operations via Locweld and Brooks in 2025 and a planned U.S. greenfield steel lattice plant in 2026).
 
 ### Toxic Emissions & Waste (Highest Immediate Front-Page & Regulatory Risk)
+- **Inherent Business-Model Risk:** Industrial wood preservation (creosote, coal-tar distillation, copper-based preservatives, and legacy pentachlorophenol [PCP]) and open-air treated-wood storage yards carry structural soil, groundwater, and stormwater-runoff contamination risk. Even at well-run sites, extreme rainfall events or aging containment infrastructure can trigger regulatory enforcement, environmental litigation, plant-operating restrictions, and perpetual legacy remediation liabilities across acquired properties.
 - **Oregon DEQ >USD 1M Stormwater Pollution Fine (Sept 2025; Active Appeal — Jan 2026):** In September 2025, the Oregon Department of Environmental Quality (DEQ) fined Stella-Jones more than **USD 1.0 million** for recurring stormwater and pentachlorophenol (PCP) pollution violations stretching back to 2022 at its northwest Oregon wood-treating facility. Stella-Jones is appealing the penalty while local municipal river testing proceeded in January 2026.
 - **U.S. EPA Fine (July 2025):** The U.S. EPA levied a **USD 98,000** penalty against Stella-Jones in July 2025 for environmental compliance violations.
 - **EPA RCRA Corrective Action — Washington Site (`WAD053823019`, March 2026 Update):** Following its 2024 purchase of a legacy J.H. Baxter pole-treating property (used since 1960), Stella-Jones assumed soil and groundwater remediation responsibility for pentachlorophenol (PCP), LNAPL, and PAH contamination under Washington Department of Ecology oversight.
-- **Chemical Preservative Transition:** Industrial wood preservation (creosote, coal-tar distillation, copper-based preservatives, and legacy PCP) carries structural soil, groundwater, and stormwater containment risk. Industry-wide phase-out of pentachlorophenol toward alternative preservatives (e.g., DCOI) mitigates future toxicity exposure but leaves legacy site-remediation obligations across acquired plants.
+- **Chemical Preservative Transition:** Industry-wide phase-out of pentachlorophenol toward alternative preservatives (e.g., DCOI) mitigates future toxicity exposure but leaves legacy site-remediation obligations across acquired plants.
 
 ### Carbon Emissions
 - **Target & Verified Progress (2025 Sustainability Report, Published June 16, 2026):** Committed to reducing absolute Scope 1 & 2 GHG emissions by **32% by 2030** vs. a 2022 baseline. Reported a **23% reduction in Scope 1 & 2 GHG emissions** through 2025 (with **54% renewable energy** usage), backed by **BDO limited assurance** over 2025 Scope 1 & 2 emissions.
@@ -21,6 +22,7 @@ Highest operational weight for industrial wood-preserving and infrastructure man
 - **Strategic Mix Shift Watchpoint:** Expanding into **steel lattice towers and steel transmission poles** (2025 acquisitions of Locweld and Brooks plus a 2026 U.S. greenfield steel lattice facility) introduces higher embodied-carbon steel inputs (Scope 3) compared to carbon-sequestering treated wood poles.
 
 ### Raw Materials Sourcing & Biodiversity
+- **Inherent Business-Model Risk:** Relies on regional timber supply (untreated poles, railway tie cants, and residential lumber) exposed to uninsured physical climate shocks—**wildfires, insect infestations, and severe weather**—which can disrupt fibre availability and spike raw-material procurement costs.
 - **Certified Timber Sourcing:** Targets maintaining third-party sustainability certification (SFI/FSC/PEFC) of **80% or higher** for lumber purchases (tracking at 79%–82% across recent reporting cycles).
 - **Product Stewardship:** Treated wood utility poles and railway ties extend timber service life by decades, reducing replacement harvest frequency, though end-of-life disposal of creosote- and preservative-treated wood remains a circularity and landfill-leachate watchpoint.
 
@@ -33,8 +35,13 @@ Highest operational weight for industrial wood-preserving and infrastructure man
 North American workforce of ~3,200+ employees across Canada and the United States.
 
 ### Health & Safety
+- **Inherent Business-Model Risk:** Heavy industrial pole-peeling, pressurized chemical treating cylinders, hot creosote/preservative handling, and heavy-equipment log/tie moving carry severe crushing, chemical-exposure, and fatality tail risk that could trigger regulatory shutdowns and criminal/civil liability.
 - **Performance:** Achieved a **Total Recordable Injury Rate (TRIR) of 3.3**, outperforming the 4.8 industry average.
 - **Board Oversight:** Dedicated Board **Environment, Health & Safety (EH&S) Committee** reviews quarterly health and safety statistics, compliance incidents, and corrective action plans.
+
+### Product Safety, Critical Infrastructure Liability & Operational Cyber Risk
+- **Inherent Business-Model Risk (Infrastructure Failure Tail Risk):** Utility poles, steel transmission towers, and railway ties are mission-critical grid and rail assets. A structural product defect, premature decay, or preservative failure contributing to a **utility-ignited wildfire** or **freight-rail derailment** carries severe multi-party litigation and reputational tail risk.
+- **Operational Cyber Chokepoint:** While B2B infrastructure sales limit consumer PII breach exposure, a ransomware attack on Stella-Jones's ERP, treating-plant control systems, or logistics scheduling could halt just-in-time deliveries to Class I railroads and electric utilities during peak storm-restoration periods.
 
 ### Community & Indigenous Relations (Active Local Friction)
 - **Training Progress vs. Local Opposition:** Reported **96% completion of Indigenous Cultural Awareness Training** among Canadian salaried employees in its 2025 Sustainability Report. Conversely, in the U.S. Pacific Northwest, a nearby Indigenous tribe publicly criticized Stella-Jones in September 2025 over the Oregon wood-treating facility's stormwater/PCP violations, calling on state and federal regulators to address a "decade-long pattern of reckless violations."

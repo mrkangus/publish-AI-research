@@ -9,7 +9,8 @@
 ## Environment
 MSCI Food Processors Pillar Weight: ~41%
 
-### Carbon Emissions
+### Carbon Emissions & Cold-Chain Vulnerability
+- **Inherent Business-Model Risk:** Operating dozens of chilled/frozen specialty food plants and refrigerated distribution fleets across Canada, the U.S., and Italy requires continuous energy-intensive refrigeration and thermal cooking. Severe weather, grid outages, or refrigerant leaks create direct cold-chain spoilage and regulatory compliance risks.
 - **Missed Trajectory on Scope 1 & 2:** Targets a 25% absolute reduction in Scope 1 & 2 emissions by 2030 vs. its 2020 baseline, but aggressive M&A and facility expansions pushed operational Scope 1 & 2 emissions up ~46% vs. 2020 (per 2025 ESG disclosures).
 - **M&A Expansion (Jan 2026):** Closing the USD 688M acquisition of U.S. protein supplier Stampede Culinary Partners on January 2, 2026 materially expands PBH's U.S. cooked-protein processing footprint, adding near-term operational GHG and integration pressure.
 
@@ -20,7 +21,7 @@ MSCI Food Processors Pillar Weight: ~41%
 - **Missing Scope 3 Target:** Unlike Canadian protein/dairy peers (Saputo, Maple Leaf), PBH has not established a Scope 3 GHG reduction target despite animal protein (beef, pork, poultry, seafood) and specialty food manufacturing driving the majority of its value-chain emissions. Under MSCI v5.0, rising absolute operational emissions paired with no Scope 3 target is a primary scoring drag.
 
 ### Raw Materials Sourcing
-- High exposure to environmentally sensitive commodities including beef, pork, poultry, and wild-caught/farmed seafood.
+- **Inherent Business-Model Risk:** High exposure to environmentally sensitive commodities including beef, pork, poultry, and wild-caught/farmed seafood exposes margins and supply continuity to **drought-driven cattle-herd contractions, avian/swine disease outbreaks, and marine quota/climate shifts**.
 - **Clearwater Seafoods JV (50% Ownership):** Co-owns Clearwater Seafoods 50/50 with a coalition of seven Mi'kmaq First Nations. Offshore shellfish harvesting carries ongoing marine biodiversity and federal quota-allocation scrutiny (e.g., Northern fisheries / Nunavut stakeholder dynamics with DFO).
 
 ### Water Stress
@@ -32,17 +33,16 @@ MSCI Food Processors Pillar Weight: ~41%
 MSCI Food Processors Pillar Weight: ~26%
 
 ### Health & Safety & Labour Management
-- Operates a decentralized roll-up of dozens of specialty food manufacturing and distribution businesses across Canada, the U.S., and Italy.
-- Decentralization creates ongoing occupational health & safety (OSHA/provincial) and labor-oversight risk, particularly during the integration of large newly acquired U.S. protein plants such as Stampede Culinary Partners.
+- **Inherent Business-Model Risk:** Operates a decentralized roll-up of dozens of semi-autonomous specialty food manufacturing and distribution businesses across Canada, the U.S., and Italy. Protein processing, slicing/cooking machinery, and cold-storage logistics carry elevated OSHA/provincial injury and labor-oversight risk, particularly during the integration of large newly acquired U.S. protein plants such as Stampede Culinary Partners.
 
 ### Opportunities in Nutrition & Health
 - Focus on artisanal, clean-label, and high-protein specialty foods (plus expanded U.S. cooked-protein capacity via Stampede) aligns with consumer wellness and convenience demand.
 
-### Privacy & Data Security
-- Low structural exposure relative to consumer retailers due to a B2B/specialty food manufacturing and distribution model (>40,000 restaurants and >60,000 retail stores) with minimal direct consumer personal-data collection.
+### Privacy, Data Security & Cold-Chain / ERP Cyber Chokepoint
+- **Inherent Business-Model Risk (B2B Distribution Chokepoint):** Although PBH's B2B/specialty food manufacturing and distribution model (>40,000 restaurants and >60,000 retail stores) carries lower direct consumer personal-data exposure than retail peers, a targeted **ransomware attack on PBH's ERP, order-management, or cold-chain distribution centres** could halt chilled/frozen deliveries nationwide—causing acute spoilage of perishable protein inventory and triggering penalty/contract-loss exposure with major foodservice and grocery chains.
 
 ### Product Safety & Quality
-- **Decentralized Oversight Risk:** Operating dozens of semi-autonomous food plants across multiple jurisdictions elevates food-safety and recall tail risk; a severe contamination event at a key plant could jeopardize major foodservice or retail accounts.
+- **Inherent Business-Model Risk (Decentralized Oversight):** Operating dozens of semi-autonomous food plants across multiple jurisdictions elevates food-borne illness (listeria, E. coli, salmonella) and recall tail risk; a severe contamination event at a key cooked-protein or sandwich plant could jeopardize major national QSR or retail accounts and trigger costly nationwide recalls.
 
 ### Supply Chain Labour Standards
 - **Forced-Labour Risk Commodities (2025 Modern Slavery Report):** In its 2025 Bill S-211 report (filed March 18, 2026), PBH explicitly identified **seafood (particularly from Southeast Asia) and beef** as its highest forced-labor and child-labor risk commodities.
@@ -67,5 +67,5 @@ MSCI Food Processors Pillar Weight: ~33%
 - **Board Gender Diversity (Addressed Oct 2026):** Faced investor pressure over board gender diversity in early 2026; addressed the gap by appointing Rachael Vegas as a third female director on October 15, 2026.
 
 ### Business Ethics & Capital Allocation Oversight
+- **Inherent Business-Model Risk (Serial-Acquirer Leverage):** Aggressive decentralized M&A roll-up strategy elevates post-merger integration, internal-control (ICFR), and balance-sheet leverage risks (including equity-accounted Clearwater Seafoods debt and the USD 688M Stampede acquisition).
 - No major antitrust, price-fixing, or corruption controversies.
-- Ongoing governance monitoring around M&A integration discipline and balance-sheet leverage (including equity-accounted Clearwater Seafoods debt and the USD 688M Stampede acquisition).

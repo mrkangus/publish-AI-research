@@ -33,7 +33,8 @@ Moderate mechanical weight in MSCI Broadline Retail, but heightened transition, 
 - High exposure to overseas-sourced general merchandise, apparel, footwear, tires, and seasonal goods (~50% of CTR, 33% of Mark's, and 21% of SportChek inventory sourced outside Canada). Owned Brands represent **34.9%** of retail sales (Q3 2026) and carry direct brand traceability risk across timber, rubber, textiles, and plastics.
 
 ### Toxic Emissions & Waste
-- **Underground Storage Tanks (USTs) & Site Remediation:** Retail petroleum operations (~280+ gas bars) and automotive service bays create ongoing soil/groundwater contamination and decommissioning exposure. Audited FY2025 financial statements carry **CAD 53.6M in site restoration and decommissioning provisions** (CAD 12.2M current, CAD 41.4M long-term; up from CAD 51.2M at YE24), plus uncapped historical environmental remediation indemnities attached to property and business dispositions.
+- **Inherent Business-Model Risk:** Operating ~280+ gas bars and automotive service bays creates perpetual soil/groundwater contamination, fuel-spill, and decommissioning tail risk.
+- **Underground Storage Tanks (USTs) & Site Remediation:** Audited FY2025 financial statements carry **CAD 53.6M in site restoration and decommissioning provisions** (CAD 12.2M current, CAD 41.4M long-term; up from CAD 51.2M at YE24), plus uncapped historical environmental remediation indemnities attached to property and business dispositions.
 
 ### Water Stress
 - Low direct operational water intensity across retail stores and offices relative to manufacturing peers; indirect water exposure sits inside upstream textile, leather, and general-merchandise supply chains.
@@ -43,7 +44,9 @@ Moderate mechanical weight in MSCI Broadline Retail, but heightened transition, 
 ## Social
 High weight across MSCI and Sustainalytics. Direct corporate workforce stood at 28,927 permanent employees at January 3, 2026 (11,877 full-time, 17,050 part-time; plus 67 at CT REIT), excluding tens of thousands of workers employed directly by independent Canadian Tire Dealers, franchisees, and gas-bar operators.
 
-### Privacy & Data Security (Highest Immediate Controversy & Audit Flag)
+### Privacy, Data Security & Operational Cyber / DC Disruption (Highest Immediate Controversy & Audit Flag)
+- **Massive Consumer, Loyalty & Banking Data Footprint:** Controlling customer profiles across **Triangle Rewards (12M+ total members; ~10M active)**, **e-commerce accounts**, and **Canadian Tire Bank (~2.37M active credit card accounts)** creates an extreme breach, extortion, and regulatory-enforcement target (PIPEDA, Quebec Law 25, OSFI/FCAC).
+- **DC & POS Ransomware Chokepoint Risk:** A ransomware attack on CTC's distribution centres, WMS/ERP backbone, or POS/fuel-pump payment rails could halt store replenishment and checkout nationwide—compounded by the proven precedent below.
 - **October 2, 2025 E-Commerce Data Breach (Open Proposed Class Action):** Threat actors accessed an e-commerce database holding customer accounts across Canadian Tire, SportChek, Mark's/L'Équipeur, and Party City. While CTC stated Canadian Tire Bank, Triangle Rewards, and in-store systems were unaffected and resolved the vulnerability, breach-tracking service Have I Been Pwned (Feb 2026) logged **~42 million exposed records / 38.3 million email addresses**, including names, physical addresses, phone numbers, genders, passwords, partial credit card data, and <150,000 full dates of birth. On **July 24, 2026**, KND Complex Litigation and Hammerco Lawyers LLP filed a proposed national consumer privacy class action in the BC Supreme Court alleging inadequate data protection and failure to properly investigate and communicate the true scope of the breach.
 - **Legacy Dealer Biometrics Oversight Risk:** In 2023, the BC Office of the Information and Privacy Commissioner (OIPC) issued an investigation report against four BC Canadian Tire stores for deploying facial recognition technology without consent—highlighting ongoing privacy-compliance risk across independently operated Dealer locations.
 - **Expanding Data & AI Surface:** Triangle Rewards now spans 12M+ total members (~10M active registered; 58.3% retail loyalty penetration) linked with Petro-Canada, RBC Avion, WestJet, and Tims Rewards, alongside Microsoft Azure cloud migration and proprietary AI engines (DaiVID pricing and MOSaiC targeting). The FY2025 MD&A explicitly flags aging legacy IT systems, generative/agentic AI governance, algorithmic bias, and privacy-law compliance as tier-1 enterprise risks overseen by the CISO and Audit Committee.
@@ -56,7 +59,7 @@ High weight across MSCI and Sustainalytics. Direct corporate workforce stood at 
 - CTB serves ~2.37M active credit card accounts (~CAD 3,344 average balance) including near-prime/everyday Canadian households often underserved by Tier-1 Canadian banks, generating both social-inclusion utility and elevated through-the-cycle loss rates (7.2% net write-offs).
 
 ### Product Safety & Quality
-- High SKU breadth across power tools, automotive parts, heaters, flammable fuels, toys, and seasonal gear drives recurring Health Canada recalls—with higher brand/liability exposure on Owned Brands (34.9% of sales).
+- **Inherent Business-Model Risk:** High SKU breadth across power tools, automotive parts, heaters, flammable fuels, toys, and seasonal gear drives recurring Health Canada recalls—with higher brand/liability exposure on Owned Brands (34.9% of sales).
 - **2026 Health Canada Recalls:** Included PowerG Walking Pad (electrical hazard, Aug 27, 2026), e-NRG Bioethanol Fuel (flammability hazard, Mar 16, 2026), and an expanded recall of Mastercraft 5-Gallon Air Compressor / MotoMaster (Nov 15, 2026), adding to historical Mastercraft/MotoMaster/Certified/Yardworks/Canvas fire, electrical, chemical, and fall recalls. Carries **CAD 204.1M** in audited FY2025 sales and warranty return provisions.
 
 ### Labour Management

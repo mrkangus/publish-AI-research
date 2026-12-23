@@ -22,6 +22,7 @@ MSCI Food Processors Pillar Weight: ~35–41%
 - **Residual Spin-Off Exposure:** Retains a 16.0% equity stake in Canada Packers Inc. (CPKR) and ongoing commercial pork supply agreements, leaving indirect Scope 3 livestock emissions tied to MFI's value chain.
 
 ### Raw Materials Sourcing
+- **Inherent Business-Model Risk:** Even post-spin-off, poultry and prepared-meats operations remain exposed to **avian influenza (bird flu), swine/livestock disease outbreaks**, and feed-grain price/climate shocks.
 - **Animal Welfare:** Achieved 99% third-party animal welfare audit scores (June 2026 Integrated Report), supported by open sow housing, controlled atmospheric stunning, remote video auditing, and antibiotic-reduction programs.
 - **Indirect Exposure:** Upstream hog-farming and animal-welfare risk remains linked to MFI through its 16% CPKR stake and supply agreements.
 
@@ -34,6 +35,7 @@ MSCI Food Processors Pillar Weight: ~35–41%
 MSCI Food Processors Pillar Weight: ~26–32%
 
 ### Health & Safety
+- **Inherent Business-Model Risk:** Automated poultry processing and prepared-meats plants involve high-speed cutting machinery, cold-environment ergonomics, and sanitation chemicals—creating ongoing occupational injury and regulatory-inspection risk.
 - Strong safety culture with Board-level oversight, group-wide risk assessments, and an industry-leading Total Recordable Injury Rate (TRIR) well below global protein-processing peers.
 
 ### Human Capital Development & Labour Management
@@ -44,12 +46,12 @@ MSCI Food Processors Pillar Weight: ~26–32%
 - **Plant-Protein Thesis Reset:** Earlier heavy capital allocation into plant-based proteins (Lightlife, Field Roast) has shifted from rapid growth to cost rationalization and network consolidation (September 2026 U.S. facility consolidation).
 - Continues to offer antibiotic-free (Raised Without Antibiotics) and cleaner-ingredient protein lines.
 
-### Privacy & Data Security
-- Low structural exposure relative to consumer retailers due to a B2B/CPG business model with minimal direct consumer personal-data collection.
+### Privacy, Data Security & Plant / Cold-Chain Cyber Chokepoint
+- **Inherent Business-Model Risk (ERP & Automated Plant Disruption):** While MFI's B2B/CPG model carries low consumer PII breach exposure compared to retailers, a targeted **ransomware attack on its highly automated poultry plants (e.g., London, ON), cold-chain distribution centres, or ERP** could halt daily slaughtering/packaging and cause rapid perishable inventory spoilage and retail fill-rate penalties.
 
 ### Product Safety & Quality
-- Rigorous food-safety and sanitation protocols implemented following the 2008/2009 listeria crisis; 100% of plants are certified by the Global Food Safety Initiative (GFSI) and material suppliers are required to meet GFSI-benchmarked standards.
-- Protein and prepared-meats processing retains inherent tail risk for severe contamination recalls.
+- **Inherent Business-Model Risk:** Protein and ready-to-eat prepared-meats processing retains severe **food-borne illness (listeria, salmonella) recall tail risk**—historically demonstrated by the 2008/2009 listeria crisis.
+- Rigorous food-safety and sanitation protocols implemented post-2009; 100% of plants are certified by the Global Food Safety Initiative (GFSI) and material suppliers are required to meet GFSI-benchmarked standards.
 
 ---
 

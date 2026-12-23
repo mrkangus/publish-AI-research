@@ -28,7 +28,8 @@ Low-to-moderate mechanical weight in MSCI Specialty Retail, though LFL's ESG dis
 ## Social
 Workforce spans corporate retail stores, distribution centres, commercial appliance sales, and Trans Global Service/Insurance across Canada, alongside a franchised store network.
 
-### Privacy & Data Security (Highest Immediate Operational & Headline Risk — Active Dec 2026)
+### Privacy, Data Security & Peak-Season Cyber Chokepoint (Highest Immediate Operational & Headline Risk — Active Dec 2026)
+- **Inherent Business-Model Risk:** Selling high-ticket furniture and appliances with home delivery, extended warranties (Trans Global Insurance/Service), and third-party POS consumer financing requires collecting sensitive **customer PII, home-delivery addresses, and financial/credit-application data** across 304 stores and e-commerce—creating elevated PIPEDA/Quebec Law 25 breach liability. Simultaneously, centralized POS and distribution-centre IT systems create acute peak-season revenue-outage vulnerability.
 - **November 27, 2026 (Black Friday) Cybersecurity Incident (Open Investigation):** On December 17, 2026—nearly three weeks after detection—LFL disclosed that on Friday, November 27, 2026, it detected unauthorized activity within a portion of its IT environment. Management took in-store and distribution centre systems offline as a precaution; systems were restored in stages and fully operational by Tuesday, December 1, 2026.
 - **Financial & Data Impact:** Core financial systems were unaffected and the ongoing investigation has found no evidence to date that customer personal information was accessed. However, Black Friday weekend sales were disrupted, leaving Q4 and FY2026 financial impacts uncertain ahead of February 2027 reporting. Both the operational outage during peak retail season and the 20-day disclosure lag represent active cyber-governance watch items.
 
@@ -41,11 +42,11 @@ Workforce spans corporate retail stores, distribution centres, commercial applia
 - **Transparency Gap:** Limited public disclosure of audit counts, corrective action plans, or Tier 2 raw-material traceability relative to larger Canadian retail peers.
 
 ### Labour Management & Human Capital Development
-- Mixed corporate and franchised store network across 304 locations; commission-driven retail sales model and distribution-centre logistics carry standard retail turnover and occupational health & safety (heavy lifting/delivery) exposure.
+- **Inherent Business-Model Risk:** Mixed corporate and franchised store network across 304 locations; commission-driven retail sales, heavy-appliance/furniture warehouse handling, and white-glove last-mile home delivery carry elevated musculoskeletal injury, auto-liability, and decentralized franchisee compliance risks.
 - Average management team tenure is relatively short (~2.9 years) following recent executive refreshes (including CFO Victor Diab), though CEO Mike Walsh has been in place since 2020/2021 (~6.2 years tenure).
 
 ### Product Safety & Quality
-- Standard furniture/appliance retail exposure (tip-over hazards on dressers/chests, electrical/appliance recalls, upholstery flammability standards); no major systemic product-safety litigation identified in 2025–2026.
+- **Inherent Business-Model Risk:** Furniture and major-appliance retail carries recurring product-liability tail risk around **dresser/chest tip-over hazards**, **electrical/appliance fire recalls**, and **upholstery chemical/flammability standards**; no major systemic product-safety litigation identified in 2025–2026.
 
 ---
 

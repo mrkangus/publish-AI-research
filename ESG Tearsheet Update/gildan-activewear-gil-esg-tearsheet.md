@@ -29,6 +29,7 @@ High operational weight for vertically integrated apparel manufacturing.
 - **Risk Consideration:** HanesBrands' mass-retail packaged basics and intimates (~51.2% of 9M 2026 continuing revenue in Retail) carry materially higher consumer-facing plastic packaging intensity and Extended Producer Responsibility (EPR) exposure than legacy wholesale blank printwear.
 
 ### Raw Materials Sourcing
+- **Inherent Business-Model Risk:** Heavy reliance on rain-fed and irrigated cotton plus offshore textile hubs exposes Gildan to hurricanes/droughts in Central America/U.S. South and trade/tariff chokepoints.
 - **Cotton (~80% of Legacy Fiber Mix):** Achieved 100% sustainable cotton target in 2025 via verified programs (U.S. Cotton Trust Protocol, Better Cotton, organic, recycled, regenerative, fair-trade). Sourcing U.S. upland cotton spun in Gildan's six North Carolina mills provides traceability and lowers Uyghur Forced Labor Prevention Act (UFLPA) detention exposure relative to Asia-sourced peers.
 - **Synthetics:** Reached 25.2% recycled polyester/alternative fibers in 2025 vs. 30% by 2027 target (15.9% GRS-certified).
 
@@ -66,9 +67,9 @@ High weight across MSCI and Sustainalytics. Combined continuing global workforce
 - **2026 Post-HBI Facility Closures & Severance:** Recorded USD 182.6M in 9M 2026 restructuring and acquisition costs—including **USD 41.6M in severance/related charges**, USD 69.3M in equipment write-offs, and USD 21.9M in U.S. DC lease exits/impairments—driven by **nine facility closures** (one hosiery plant, two HBI textile plants, and multiple sewing facilities). Follows prior closures in Honduras (San Miguel, 2023) and North Carolina (Salisbury, 2023).
 - **Regional & Living-Wage Risk:** High concentration in Honduras, Nicaragua, Dominican Republic, Haiti, and Bangladesh exposes operations to political unrest, security disruptions (Haiti), and recurring NGO scrutiny (e.g., Maquila Solidarity Network) over severance/closure impacts and living-wage verification beyond statutory minimums. Historically avoided material plant strikes across owned sites.
 
-### Privacy & Data Security
+### Privacy & Data Security & DC / ERP Cyber Chokepoint
+- **Inherent Business-Model Risk:** Acquiring HanesBrands expands DTC e-commerce consumer PII/payment-card exposure, while a ransomware attack on Gildan's massive **distribution centres (e.g., Eden, NC / U.S. DCs)** or legacy HBI ERP cutover could freeze wholesale replenishment to major distributors and retail chains.
 - **Controls (FY2025 AIF):** Aligned with ISO 27001 and the NIST Cybersecurity Framework; continuous third-party threat monitoring, simulated phishing, tabletop exercises, and incident-response retainers. Governed by the Information Security Steering Committee (ISSC) and a dedicated Data Privacy and Artificial Intelligence Governance sub-committee, with quarterly committee reporting and annual full-board review. **No material information security breaches or data privacy events detected in the past three years.**
-- **Evolving Risk:** Acquiring HanesBrands expands DTC e-commerce and consumer personal-data exposure, while consolidating HBI's complex legacy IT/ERP stack onto Gildan's platform through 2027 elevates operational and cyber integration risk.
 
 ### Product Safety & Quality
 - Governed by a cross-functional Product Safety sub-committee (formed 2023 under the Operational Compliance Committee, meeting quarterly) overseeing U.S. Flammable Fabrics Act, CPSA/lead/phthalate testing for children's apparel, Canada CCPSA, and EU GPSR compliance.

@@ -58,12 +58,14 @@ High operational and strategic weight for global Tier 1 auto manufacturing (340+
 Workforce stood at 156,000 employees globally at year-end 2025—down 23,000 (-12.8%) from 179,000 in 2023 due to European/North American rightsizing and divestitures.
 
 ### Product Safety & Quality (Highest Immediate Financial & Operational Risk)
+- **Inherent Business-Model Risk:** Tier 1 supply of safety-critical systems (ADAS cameras, braking/steering mechatronics, seating, exteriors, EV battery enclosures) creates severe recall-indemnification and OEM-chargeback leverage—especially where automakers pass warranty costs down the supply chain even when root cause is contested.
 - **Active Ford Rearview Camera Recall & USD 236M Claim (Open — High-Severity Material Contingency):** In Q3 2025, Ford initiated NHTSA safety recalls covering ~3.8 million vehicles equipped with Magna-supplied analog rearview cameras or image processing modules (citing distorted/blank images and 5 reported accidents with zero injuries) and launched a 15-year extended warranty program covering up to ~14.9 million vehicles. Ford initially claimed USD 288M (FY2025 Note 24); after Magna settled the image processing module portion in Q3 2026, **Ford's open claim stands at ~USD 236M** (Q3 2026 Note 16). Root causes remain unconfirmed and Magna warns that additional recalls/extended warranties remain possible and costs above accruals could be material to profitability.
 - **Prior Ford Recall Settlement (USD 132M Cash Hit — Q4 2025):** Resolved a December 2023 Ford Notification Letter claiming USD 352M across two prior recalls via a USD 132M commercial payment in Q4 2025.
 - **Elevated Warranty Exposure & Insurance Tightening:** Audited warranty accruals rose from USD 309M (YE24) to USD 383M (YE25) before moderating to USD 316M at Q3 2026 (USD 159M net FY25 warranty expense; USD 73M in 9M 2026). The FY2025 AIF highlights heightened OEM cost-shifting even when root cause is disputed, alongside higher self-insured retentions and reduced recall-insurance coverage limits.
 - **Mitigant:** Earned 151 OEM quality and operational performance awards in 2025.
 
 ### Health & Safety
+- **Inherent Business-Model Risk:** High-tonnage stamping presses, die casting, robotic welding, and chemical paint lines carry severe crushing, thermal, and fatality tail risks that could halt production and trigger regulatory enforcement.
 - **Multi-Year Improvement:** 2025 accident frequency rate fell to 0.40 (-61.5% vs. 2019 baseline) and accident severity rate fell to 8.82 (-28.6% vs. 2019).
 - **Certification Gap:** 201 divisions (~51%) hold ISO 45001 occupational health & safety certification, leaving roughly half of global sites outside formal third-party ISO 45001 certification.
 
@@ -79,9 +81,8 @@ Workforce stood at 156,000 employees globally at year-end 2025—down 23,000 (-1
 - Regulated under EU REACH, EU End-of-Life Vehicle Directive, U.S. TSCA, Prop 65, and Canada's Chemicals Management Plan.
 - **PFAS Transition Risk:** FY2025 AIF flags PFAS ("forever chemicals") used for heat resistance, low friction, and fuel stability across automotive components as an active regulatory risk across Canada, the U.S., and Europe; Magna is building portfolio assessment tools and initiating supplier substitution where viable.
 
-### Privacy & Data Security
-- **Dual Attack Surface:** (1) Enterprise/manufacturing OT ransomware and employee/IP data risk across 340+ plants; and (2) connected-vehicle product cybersecurity across ADAS cameras, radars, domain controllers, and interior Driver Monitoring Systems (DMS), where OEMs may seek financial indemnification even when the OEM specified the cyber architecture.
-- Added explicit AI governance risk factors in FY2025 AIF covering data quality, model reliability, privacy compliance, and IP liability. No material corporate data breaches disclosed in 2025–2026.
+### Privacy & Data Security & JIT Plant Cyber Chokepoint
+- **Inherent Business-Model Risk (Dual Cyber & Line-Stoppage Exposure):** (1) **Enterprise/manufacturing OT ransomware** across 340+ plants could halt just-in-time deliveries to major OEM assembly lines—triggering steep daily stoppage penalties and IP/employee-data exposure; (2) **connected-vehicle cybersecurity** across ADAS cameras, radars, domain controllers, and interior Driver Monitoring Systems (DMS) creates potential regulatory and OEM-indemnification liability even where the OEM specified the architecture; and (3) **AI governance risk** (data quality, model reliability, privacy compliance, IP liability) is flagged in the FY2025 AIF. No material corporate data breaches disclosed in 2025–2026.
 
 ### Supply Chain Labour Standards
 - **Scale & Monitoring:** Met its 2025 target of ESG scoring for 90% of supplier spend (3,358 suppliers completed Magna's S-ESG scorecard; 7% entered corrective action plans in 2025). Deployed Prewave real-time supply-chain monitoring (34 risk categories) and appointed a dedicated Human Rights Officer (HRO) for German Supply Chain Due Diligence Act (LkSG) compliance alongside annual Canada Bill S-211 and UK Modern Slavery reporting.

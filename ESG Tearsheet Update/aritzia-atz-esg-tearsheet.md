@@ -53,9 +53,9 @@ Workforce exceeds 8,800 direct employees across 144 boutiques (FY26-end), suppor
 - Non-unionized retail and logistics workforce across Canada and the U.S. (including the new Delta, BC distribution centre and expanded U.S. distribution centre).
 - FY2026 AIF explicitly flags labour intensity and potential unionization risk across boutiques and distribution centres as an operational and margin threat.
 
-### Privacy & Data Security
-- **Expanding Digital Attack Surface:** Digital revenue grew to CAD 1.295B in FY26 (~35% of sales; targeting CAD 1.8B in FY27) following the FY2026 Aritzia App launch, international e-commerce expansion, Google Cloud data/analytics deployment, and integration of generative AI and personalization tools.
-- **Oversight & Risks:** Audit Committee receives quarterly briefings on both cybersecurity and AI / automated decision-making risks (including prompt injection, model poisoning, AI-generated phishing, copyright/bias liability, and inherited CYC/Reigning Champ third-party IT complexity). Subject to PIPEDA/provincial laws, CCPA/CPRA, and GDPR; no material data breaches disclosed.
+### Privacy & Data Security & Digital / DC Cyber Chokepoint
+- **Inherent Business-Model Risk (Data Scale & Fulfillment Disruption):** Scaling digital revenue to CAD 1.295B in FY26 (~35% of sales; targeting CAD 1.8B in FY27) across the Aritzia App, international e-commerce, Google Cloud analytics, and AI personalization concentrates **high-value consumer PII, order histories, and payment tokens**—creating acute PIPEDA, Quebec Law 25, CCPA/CPRA, and GDPR breach/fine exposure even without a prior incident. Concurrently, a ransomware attack on Aritzia's centralized **distribution centres (Delta, BC and U.S. DCs)** or e-commerce checkout could halt peak-season fulfillment.
+- **Oversight & Risks:** Audit Committee receives quarterly briefings on both cybersecurity and AI / automated decision-making risks (including prompt injection, model poisoning, AI-generated phishing, copyright/bias liability, and inherited CYC/Reigning Champ third-party IT complexity). No material data breaches disclosed.
 
 ### Product Safety & Quality
 - Relies entirely on third-party manufacturers for merchandise production; transitioned toward a vendor self-certification QA process to compress cycle times alongside periodic third-party and onsite inspections.

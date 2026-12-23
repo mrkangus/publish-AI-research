@@ -8,6 +8,9 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [ESG Tear Sheet Assessment: Linamar Corporation (LNR.TO)](ESG%20Tearsheet%20Update/linamar-lnr-esg-tearsheet.md) — **LNR.TO (ESG)** — 2026-12-22
+- [ESG Tear Sheet Assessment: West Fraser Timber Co. Ltd. (WFG.TO / NYSE: WFG)](ESG%20Tearsheet%20Update/west-fraser-timber-wfg-esg-tearsheet.md) — **WFG.TO (ESG)** — 2026-12-22
+- [ESG Tear Sheet Assessment: BRP Inc. (DOO.TO / NASDAQ: DOO)](ESG%20Tearsheet%20Update/brp-doo-esg-tearsheet.md) — **DOO.TO (ESG)** — 2026-12-22
 - [ESG Tear Sheet Assessment: Stella-Jones Inc. (SJ.TO)](ESG%20Tearsheet%20Update/stella-jones-sj-esg-tearsheet.md) — **SJ.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: CCL Industries Inc. (CCL.B.TO / CCL.A.TO)](ESG%20Tearsheet%20Update/ccl-industries-ccl-esg-tearsheet.md) — **CCL.B.TO (ESG)** — 2026-12-21
 - [ESG Tear Sheet Assessment: Leon's Furniture Limited (LNF.TO)](ESG%20Tearsheet%20Update/leons-furniture-lnf-esg-tearsheet.md) — **LNF.TO (ESG)** — 2026-12-21
