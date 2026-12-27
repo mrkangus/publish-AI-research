@@ -8,6 +8,7 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [TSX Combined Weekly & Daily Technical Dashboard — Dec 24, 2026](dashboards/tsx-combined-weekly-daily-technicals-2026-12-24.html) — **TSX Technicals** — 2026-12-24
 - [ESG Tear Sheet Copy-Paste Blocks: Canada Packers Inc. (CPKR.TO)](ESG%20Tearsheet%20Update/canada-packers-cpkr-esg-copy-paste-blocks.md) — **CPKR.TO (ESG Copy-Paste)** — 2026-12-23
 - [Project Briefing & AI Instructions: Canadian Equity ESG Tear Sheet System](ESG%20Tearsheet%20Update/esg-tearsheet-workflow-briefing.md) — **ESG Workflow** — 2026-12-23
 - [ESG Tear Sheet Copy-Paste Blocks: Premium Brands Holdings Corporation (PBH.TO)](ESG%20Tearsheet%20Update/premium-brands-pbh-esg-copy-paste-blocks.md) — **PBH.TO (ESG Copy-Paste)** — 2026-12-23
