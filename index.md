@@ -8,6 +8,10 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [ESG Reference Assessment: The North West Company Inc. (NWC.TO)](ESG%20Tearsheet%20Update/north-west-company-nwc-esg-tearsheet.md) — **NWC.TO (ESG)** — 2026-12-27
+- [ESG Tear Sheet Copy-Paste Comments: The North West Company Inc. (NWC.TO)](ESG%20Tearsheet%20Update/north-west-company-nwc-esg-copy-paste-blocks.md) — **NWC.TO (ESG Copy-Paste)** — 2026-12-27
+- [ESG Reference Assessment: George Weston Limited (WN.TO)](ESG%20Tearsheet%20Update/george-weston-wn-esg-tearsheet.md) — **WN.TO (ESG)** — 2026-12-27
+- [ESG Tear Sheet Copy-Paste Comments: George Weston Limited (WN.TO)](ESG%20Tearsheet%20Update/george-weston-wn-esg-copy-paste-blocks.md) — **WN.TO (ESG Copy-Paste)** — 2026-12-27
 - [TSX Combined Weekly & Daily Technical Dashboard — Dec 24, 2026](dashboards/tsx-combined-weekly-daily-technicals-2026-12-24.html) — **TSX Technicals** — 2026-12-24
 - [ESG Tear Sheet Copy-Paste Blocks: Canada Packers Inc. (CPKR.TO)](ESG%20Tearsheet%20Update/canada-packers-cpkr-esg-copy-paste-blocks.md) — **CPKR.TO (ESG Copy-Paste)** — 2026-12-23
 - [Project Briefing & AI Instructions: Canadian Equity ESG Tear Sheet System](ESG%20Tearsheet%20Update/esg-tearsheet-workflow-briefing.md) — **ESG Workflow** — 2026-12-23
