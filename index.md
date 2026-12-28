@@ -8,6 +8,7 @@ Notes and research on consumer and materials equities. More coming soon.
 
 ## Published Reports
 
+- [TSX Relative ESG Rankings: Consumer Discretionary](ESG%20Tearsheet%20Update/canadian-consumer-discretionary-relative-esg-rankings-2026.md) — **Consumer Discretionary (ESG Rankings)** — 2026-12-28
 - [Canadian Consumer Staples — Relative ESG Rankings (2026)](ESG%20Tearsheet%20Update/canadian-consumer-staples-relative-esg-rankings-2026.md) — **Consumer Staples (ESG Rankings)** — 2026-12-28
 - [ESG Reference Assessment: The North West Company Inc. (NWC.TO)](ESG%20Tearsheet%20Update/north-west-company-nwc-esg-tearsheet.md) — **NWC.TO (ESG)** — 2026-12-27
 - [ESG Tear Sheet Copy-Paste Comments: The North West Company Inc. (NWC.TO)](ESG%20Tearsheet%20Update/north-west-company-nwc-esg-copy-paste-blocks.md) — **NWC.TO (ESG Copy-Paste)** — 2026-12-27
